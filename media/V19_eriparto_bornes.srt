@@ -1,0 +1,532 @@
+1
+00:00:00,000 --> 00:00:05,606
+Cette vidéo est consacrée au menu Charging Stations d'eRiparto, le cœur de la gestion du parc.
+
+2
+00:00:05,606 --> 00:00:10,915
+Vous apprendrez à lire la liste des bornes, à déclarer et approuver une nouvelle borne, à
+
+3
+00:00:10,915 --> 00:00:16,760
+renseigner correctement sa fiche et ses connecteurs, à utiliser les commandes à distance, la liste
+
+4
+00:00:16,760 --> 00:00:22,128
+blanche et la réservation, et à diagnostiquer une borne avec l'onglet des données O C P P.
+
+5
+00:00:22,728 --> 00:00:26,223
+Elle s'adresse en priorité aux administrateurs et aux superviseurs.
+
+6
+00:00:26,823 --> 00:00:32,521
+Le menu Charging Stations affiche la liste des bornes, avec une recherche par identifiant et des
+
+7
+00:00:32,521 --> 00:00:36,320
+filtres par Région, par Direction de Distribution et par réseau.
+
+8
+00:00:36,920 --> 00:00:43,279
+Pour chaque borne, on lit son identifiant O C P P, son libellé, son adresse, le modèle transmis par
+
+9
+00:00:43,279 --> 00:00:49,573
+la borne elle-même lors de sa connexion, son statut d'enregistrement, son état, son activation, la
+
+10
+00:00:49,573 --> 00:00:52,849
+date du dernier message reçu, et l'état du réseau :
+
+11
+00:00:52,849 --> 00:00:57,795
+connectée depuis telle date, ou déconnectée depuis telle date, avec le motif.
+
+12
+00:00:58,395 --> 00:01:04,515
+Sous chaque borne, une ligne par connecteur indique sa puissance, son type de courant, son type de
+
+13
+00:01:04,515 --> 00:01:05,639
+câble et son état.
+
+14
+00:01:06,239 --> 00:01:07,643
+Quelques clés de lecture.
+
+15
+00:01:07,643 --> 00:01:12,808
+Une date de dernier message ancienne, avec l'état déconnecté, signale une borne hors ligne :
+
+16
+00:01:12,808 --> 00:01:15,447
+on applique l'arbre de dépannage correspondant.
+
+17
+00:01:15,447 --> 00:01:20,836
+Un statut d'enregistrement en attente signifie que la borne s'est connectée, mais n'a pas encore
+
+18
+00:01:20,836 --> 00:01:21,622
+été approuvée.
+
+19
+00:01:22,222 --> 00:01:25,200
+Le modèle affiché est celui que transmet le T C U.
+
+20
+00:01:25,200 --> 00:01:31,692
+Aujourd'hui, la borne se présente sous un nom du fournisseur de l'électronique plutôt que sous le nom SAIEG :
+
+21
+00:01:31,692 --> 00:01:34,193
+c'est une décision qui appartient à SAIEG.
+
+22
+00:01:34,193 --> 00:01:35,444
+Enfin, deux boutons :
+
+23
+00:01:35,444 --> 00:01:41,518
+New, pour créer une borne, et Generate QR Codes, pour produire les codes Q R à apposer sur les bornes.
+
+24
+00:01:42,118 --> 00:01:47,322
+Le parcours recommandé, suivi sur le terrain, laisse la borne se connecter d'abord.
+
+25
+00:01:47,322 --> 00:01:47,573
+Un :
+
+26
+00:01:47,573 --> 00:01:50,143
+on paramètre la borne et on la redémarre.
+
+27
+00:01:50,143 --> 00:01:50,519
+Deux :
+
+28
+00:01:50,519 --> 00:01:56,287
+la borne apparaît, non approuvée, dans le panneau des bornes à approuver du tableau de bord.
+
+29
+00:01:56,287 --> 00:01:56,726
+Trois :
+
+30
+00:01:56,726 --> 00:02:00,362
+on ouvre sa fiche avec le bouton crayon et on la complète.
+
+31
+00:02:00,362 --> 00:02:00,864
+Quatre :
+
+32
+00:02:00,864 --> 00:02:07,196
+dans l'onglet des données O C P P, on passe le statut d'enregistrement à accepté, puis on enregistre.
+
+33
+00:02:07,796 --> 00:02:08,120
+Cinq :
+
+34
+00:02:08,120 --> 00:02:13,469
+on vérifie que l'enregistrement est accepté, que le réseau est connecté, que l'état est disponible,
+
+35
+00:02:13,469 --> 00:02:19,034
+que les trois connecteurs sont disponibles, et que la borne a quitté le panneau des bornes à approuver.
+
+36
+00:02:19,634 --> 00:02:23,577
+L'onglet Location porte l'identité et l'adresse de la borne.
+
+37
+00:02:23,577 --> 00:02:26,270
+Le libellé reprend le numéro de la borne.
+
+38
+00:02:26,270 --> 00:02:30,147
+On saisit l'adresse, la ville, le code postal et la wilaya.
+
+39
+00:02:30,147 --> 00:02:31,790
+Pour le pays, attention :
+
+40
+00:02:31,790 --> 00:02:37,572
+la valeur proposée par défaut est l'Italie, il faut choisir l'Algérie à chaque création.
+
+41
+00:02:38,172 --> 00:02:40,906
+Les coordonnées G P S doivent être réelles.
+
+42
+00:02:40,906 --> 00:02:46,692
+Avec des coordonnées à zéro, la borne apparaît en plein océan sur la carte des conducteurs.
+
+43
+00:02:46,692 --> 00:02:52,860
+On renseigne toujours la Région et la Direction de Distribution, on active la borne, et on saisit
+
+44
+00:02:52,860 --> 00:02:54,577
+sa date de mise en service.
+
+45
+00:02:55,177 --> 00:02:58,347
+Le même onglet précise l'accessibilité de la borne :
+
+46
+00:02:58,347 --> 00:03:03,346
+publique et gratuite d'accès, ou à accès restreint, sur voirie, et ainsi de suite.
+
+47
+00:03:03,346 --> 00:03:06,211
+Deux options dépendent de la politique de S D :
+
+48
+00:03:06,211 --> 00:03:11,941
+Public, qui gouverne probablement la visibilité sur la carte des conducteurs, et Bookable, qui
+
+49
+00:03:11,941 --> 00:03:13,404
+autorise la réservation.
+
+50
+00:03:14,004 --> 00:03:17,459
+On saisit ensuite le responsable du site et ses coordonnées.
+
+51
+00:03:17,459 --> 00:03:18,093
+Attention :
+
+52
+00:03:18,093 --> 00:03:21,663
+ces numéros sont affichés aux conducteurs pendant leur charge.
+
+53
+00:03:21,663 --> 00:03:26,442
+On saisit donc toujours un numéro de service, jamais un numéro de mobile personnel.
+
+54
+00:03:26,442 --> 00:03:32,027
+Enfin, on peut renseigner le coût d'achat de l'énergie, utilisé probablement pour le calcul de la
+
+55
+00:03:32,027 --> 00:03:35,425
+marge, et l'ouverture vingt-quatre heures sur vingt-quatre.
+
+56
+00:03:36,025 --> 00:03:41,559
+L'onglet OCPP Data contient le nom logique, c'est-à-dire l'identifiant O C P P de la borne.
+
+57
+00:03:41,559 --> 00:03:47,459
+Il doit être strictement identique au numéro de borne paramétré dans le T C U, un nombre de douze
+
+58
+00:03:47,459 --> 00:03:49,648
+chiffres dans les exemples observés.
+
+59
+00:03:49,648 --> 00:03:52,081
+Il n'est plus modifiable après création.
+
+60
+00:03:52,681 --> 00:03:56,953
+Le statut d'enregistrement passe d'en attente à accepté pour autoriser la borne.
+
+61
+00:03:56,953 --> 00:04:01,865
+L'intervalle de liaison, 900 secondes, correspond probablement à l'intervalle des Heartbeat.
+
+62
+00:04:01,865 --> 00:04:05,069
+Le champ Product rattache la borne à un modèle du catalogue.
+
+63
+00:04:05,669 --> 00:04:09,385
+Le reste de l'onglet est rempli par la borne elle-même :
+
+64
+00:04:09,385 --> 00:04:15,756
+fabricant, modèle, version du logiciel, numéros de série, identifiants de la carte SIM, dernière
+
+65
+00:04:15,756 --> 00:04:20,135
+information et dernière erreur signalées, et état de la connexion.
+
+66
+00:04:20,735 --> 00:04:27,714
+L'onglet Connectors se remplit avec le bouton New Connector, une fois par connecteur, puis Confirm.
+
+67
+00:04:27,714 --> 00:04:29,899
+Le connecteur 1 est le Type 2 :
+
+68
+00:04:29,899 --> 00:04:35,539
+connexion par câble, type Mennekes, énergie alternative triphasée, puissance 22.
+
+69
+00:04:35,539 --> 00:04:38,077
+Le connecteur 2 est le CCS Combo 2 :
+
+70
+00:04:38,077 --> 00:04:38,993
+continu, 240.
+
+71
+00:04:38,993 --> 00:04:41,249
+Le connecteur 3 est le Chadémo :
+
+72
+00:04:41,249 --> 00:04:42,095
+continu, 60.
+
+73
+00:04:42,095 --> 00:04:48,228
+Le libellé du champ puissance indique kilowattheures, mais il s'agit bien de kilowatts.
+
+74
+00:04:48,828 --> 00:04:54,172
+Le numéro de chaque connecteur doit correspondre au gun id du paramétrage de la borne.
+
+75
+00:04:54,172 --> 00:04:56,782
+Et attention au type d'énergie du Type 2 :
+
+76
+00:04:56,782 --> 00:05:00,448
+déclaré en monophasé, il serait facturé au tarif monophasé.
+
+77
+00:05:00,448 --> 00:05:02,934
+Choisissez toujours alternatif triphasé.
+
+78
+00:05:03,534 --> 00:05:06,348
+En modification, la fiche compte sept onglets.
+
+79
+00:05:06,348 --> 00:05:10,447
+L'onglet Map permet de vérifier la position du repère sur la carte.
+
+80
+00:05:10,447 --> 00:05:14,057
+Les onglets QR Code et Logo and Photo restent à documenter.
+
+81
+00:05:14,057 --> 00:05:17,972
+L'onglet White List gère la liste blanche, que nous allons voir.
+
+82
+00:05:17,972 --> 00:05:21,459
+Enfin, le bouton rouge Delete Station supprime la borne :
+
+83
+00:05:21,459 --> 00:05:27,332
+il est réservé à l'administrateur, et son effet sur l'historique des sessions reste à confirmer.
+
+84
+00:05:27,332 --> 00:05:29,412
+Dans le doute, on ne supprime pas.
+
+85
+00:05:30,012 --> 00:05:34,818
+La liste blanche contient des cartes qui chargent gratuitement sur la borne.
+
+86
+00:05:34,818 --> 00:05:41,077
+Pour en ajouter une, on clique sur New Card, on saisit l'identifiant de la carte, puis on confirme.
+
+87
+00:05:41,677 --> 00:05:44,858
+Une liste blanche mal tenue est une perte de recettes.
+
+88
+00:05:44,858 --> 00:05:47,921
+D'où des règles proposées, à faire valider par S D :
+
+89
+00:05:47,921 --> 00:05:53,635
+inscription par l'administrateur seulement, sur demande écrite, par exemple pour des véhicules de
+
+90
+00:05:53,635 --> 00:05:55,932
+service, des essais ou la maintenance ;
+
+91
+00:05:55,932 --> 00:06:01,469
+tenue d'un registre, revu périodiquement, avec retrait des cartes dès que le motif disparaît ;
+
+92
+00:06:01,469 --> 00:06:07,301
+et vérification que ces charges restent enregistrées dans la liste des sessions, à zéro dinar, pour
+
+93
+00:06:07,301 --> 00:06:08,833
+suivre l'énergie délivrée.
+
+94
+00:06:09,433 --> 00:06:15,105
+Dans l'onglet Connectors, le bouton Commands de chaque ligne donne accès aux commandes à distance.
+
+95
+00:06:15,105 --> 00:06:18,172
+Unlock Connector libère un pistolet resté verrouillé.
+
+96
+00:06:18,172 --> 00:06:23,381
+Change Availability to Inoperative met le connecteur hors service, par exemple pendant une
+
+97
+00:06:23,381 --> 00:06:25,928
+maintenance ou si le pistolet est endommagé.
+
+98
+00:06:25,928 --> 00:06:28,995
+Change Availability to Operative le remet en service.
+
+99
+00:06:29,595 --> 00:06:32,198
+Start Charge démarre une charge à distance.
+
+100
+00:06:32,198 --> 00:06:32,863
+Attention :
+
+101
+00:06:32,863 --> 00:06:37,584
+la charge est lancée sur le compte de l'administrateur qui envoie la commande.
+
+102
+00:06:37,584 --> 00:06:40,852
+Elle est donc réservée aux essais et à la maintenance.
+
+103
+00:06:40,852 --> 00:06:45,209
+Ne l'utilisez jamais pour dépanner un client dont la carte est refusée :
+
+104
+00:06:45,209 --> 00:06:47,448
+l'énergie ne lui serait pas facturée.
+
+105
+00:06:47,448 --> 00:06:48,961
+Vérifiez plutôt sa carte.
+
+106
+00:06:49,561 --> 00:06:54,617
+Get Status in Hubject concerne l'itinérance entre opérateurs, qui n'est pas configurée :
+
+107
+00:06:54,617 --> 00:06:56,341
+cette commande est sans objet.
+
+108
+00:06:56,941 --> 00:07:02,128
+La réservation permet à un client de bloquer un connecteur pendant quelques minutes, le temps
+
+109
+00:07:02,128 --> 00:07:03,299
+d'arriver à la borne.
+
+110
+00:07:03,299 --> 00:07:08,598
+S'il est en retard, la réservation est annulée et le connecteur redevient disponible pour tous.
+
+111
+00:07:09,198 --> 00:07:14,852
+Elle s'active borne par borne, par le champ Bookable, et les connecteurs réservés sont comptés dans
+
+112
+00:07:14,852 --> 00:07:16,794
+la tuile jaune du tableau de bord.
+
+113
+00:07:16,794 --> 00:07:22,220
+La durée de réservation, son réglage et son éventuel coût restent à préciser, et la décision de
+
+114
+00:07:22,220 --> 00:07:25,533
+proposer ou non la réservation au public appartient à S D.
+
+115
+00:07:26,133 --> 00:07:29,340
+L'onglet OCPP Data est aussi un outil de diagnostic.
+
+116
+00:07:29,340 --> 00:07:33,904
+Le champ dernier défaut signalé affiche le code d'erreur O C P P standard.
+
+117
+00:07:33,904 --> 00:07:38,160
+Le code précis, de la famille A ou B, se lit sur l'écran de la borne.
+
+118
+00:07:38,160 --> 00:07:44,019
+Le bloc Connection indique l'état, la date et le motif de la dernière connexion ou déconnexion,
+
+119
+00:07:44,019 --> 00:07:45,807
+ainsi que l'adresse distante.
+
+120
+00:07:45,807 --> 00:07:49,631
+La version du logiciel permet de suivre l'homogénéité du parc.
+
+121
+00:07:50,231 --> 00:07:55,318
+Pour aller plus loin, on ouvre le journal des messages O C P P, filtré sur la borne.
+
+122
+00:07:55,318 --> 00:07:57,801
+Nous le verrons dans une prochaine vidéo.
+
+123
+00:07:58,401 --> 00:07:59,185
+Récapitulons.
+
+124
+00:07:59,185 --> 00:08:04,494
+La borne se connecte d'elle-même, et l'administrateur complète sa fiche puis l'approuve.
+
+125
+00:08:04,494 --> 00:08:08,838
+Le nom logique est identique au numéro de borne et n'est pas modifiable.
+
+126
+00:08:08,838 --> 00:08:13,845
+On choisit l'Algérie, on saisit des coordonnées réelles, la Région et la Direction.
+
+127
+00:08:13,845 --> 00:08:18,309
+Les connecteurs portent les numéros 1, 2 et 3, avec le Type 2 en triphasé.
+
+128
+00:08:18,309 --> 00:08:21,265
+Les contacts du site sont des numéros de service.
+
+129
+00:08:21,265 --> 00:08:27,057
+Les commandes à distance permettent de déverrouiller et de mettre hors service ou en service, et
+
+130
+00:08:27,057 --> 00:08:29,229
+Start Charge est réservé aux essais.
+
+131
+00:08:29,229 --> 00:08:31,823
+Enfin, la liste blanche donne la gratuité :
+
+132
+00:08:31,823 --> 00:08:33,452
+elle se tient avec rigueur.
+
+133
+00:08:34,052 --> 00:08:40,008
+Dans la prochaine vidéo, nous verrons la tarification, les cartes R F I D, le crédit et les paiements.
+

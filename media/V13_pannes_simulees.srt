@@ -1,0 +1,448 @@
+1
+00:00:00,000 --> 00:00:05,271
+Cette vidéo présente les huit scénarios de pannes simulées utilisés lors de la formation des
+
+2
+00:00:05,271 --> 00:00:10,428
+techniciens, les jours 2 et 3, et la grille avec laquelle votre intervention sera évaluée.
+
+3
+00:00:10,428 --> 00:00:12,605
+Elle sert aussi de révision générale :
+
+4
+00:00:12,605 --> 00:00:18,622
+chaque scénario mobilise les codes, la méthode de diagnostic et les règles de sécurité vues précédemment.
+
+5
+00:00:19,222 --> 00:00:24,257
+Pour chaque scénario, nous verrons comment la panne est simulée, ce que la borne indique, ce que
+
+6
+00:00:24,257 --> 00:00:26,722
+l'on attend de vous, et le critère de réussite.
+
+7
+00:00:27,322 --> 00:00:32,452
+Les pannes sont simulées uniquement sur la borne de démonstration, et toujours sous la
+
+8
+00:00:32,452 --> 00:00:34,122
+responsabilité du formateur.
+
+9
+00:00:34,122 --> 00:00:37,880
+Les scénarios 6, 7 et 8 impliquent une ouverture de l'armoire :
+
+10
+00:00:37,880 --> 00:00:42,055
+ils exigent donc une consignation complète, réalisée par le stagiaire.
+
+11
+00:00:42,655 --> 00:00:48,702
+Dans chaque scénario, le stagiaire applique la méthode en sept étapes, et remplit une fiche d'intervention.
+
+12
+00:00:48,702 --> 00:00:50,736
+Une règle domine toutes les autres :
+
+13
+00:00:50,736 --> 00:00:55,031
+toute faute de sécurité est éliminatoire, quel que soit le reste de la note.
+
+14
+00:00:55,631 --> 00:00:56,822
+Premier scénario :
+
+15
+00:00:56,822 --> 00:00:58,012
+l'arrêt d'urgence.
+
+16
+00:00:58,012 --> 00:01:00,062
+Le formateur enfonce le bouton.
+
+17
+00:01:00,062 --> 00:01:03,170
+Borne au repos, on attend le code de défaut 0 ;
+
+18
+00:01:03,170 --> 00:01:07,403
+si une charge était en cours, la raison d'arrêt hexadécimale 88.
+
+19
+00:01:07,403 --> 00:01:10,643
+Ce comportement est encore à confirmer par photo.
+
+20
+00:01:11,243 --> 00:01:17,083
+Le stagiaire doit identifier le code et sa famille, vérifier qu'il n'existe aucun danger, puis
+
+21
+00:01:17,083 --> 00:01:19,133
+réarmer le bouton en le tournant.
+
+22
+00:01:19,133 --> 00:01:20,624
+Le critère de réussite :
+
+23
+00:01:20,624 --> 00:01:24,724
+un diagnostic en moins de deux minutes, et un réarmement justifié.
+
+24
+00:01:24,724 --> 00:01:28,762
+On ne réarme pas sans s'être demandé pourquoi quelqu'un a appuyé.
+
+25
+00:01:29,362 --> 00:01:30,609
+Deuxième scénario :
+
+26
+00:01:30,609 --> 00:01:33,429
+un pistolet est laissé hors de son support.
+
+27
+00:01:33,429 --> 00:01:35,266
+La borne affiche le code 13.
+
+28
+00:01:35,266 --> 00:01:42,087
+Le stagiaire remet le pistolet correctement en place, puis vérifie que le connecteur revient disponible.
+
+29
+00:01:42,687 --> 00:01:46,054
+Pour réussir, il ne suffit pas de raccrocher le pistolet :
+
+30
+00:01:46,054 --> 00:01:49,073
+il faut vérifier le retour disponible dans eRiparto.
+
+31
+00:01:49,073 --> 00:01:52,323
+C'est ce que voient les clients sur la carte des bornes.
+
+32
+00:01:52,923 --> 00:01:54,217
+Troisième scénario :
+
+33
+00:01:54,217 --> 00:01:56,221
+la carte du client est refusée.
+
+34
+00:01:56,221 --> 00:02:00,166
+Le formateur a passé la carte au statut bloqué dans eRiparto.
+
+35
+00:02:00,166 --> 00:02:04,046
+La borne refuse l'authentification, sans afficher de défaut.
+
+36
+00:02:04,646 --> 00:02:10,958
+Le stagiaire doit penser à vérifier la carte dans eRiparto, trouver le statut bloqué, et savoir
+
+37
+00:02:10,958 --> 00:02:14,546
+l'expliquer au client, en l'orientant vers son agence.
+
+38
+00:02:14,546 --> 00:02:16,140
+Le critère de réussite :
+
+39
+00:02:16,140 --> 00:02:21,190
+trouver la cause dans eRiparto, sans ouvrir la borne ni accuser le matériel.
+
+40
+00:02:21,790 --> 00:02:23,176
+Quatrième scénario :
+
+41
+00:02:23,176 --> 00:02:24,840
+la carte a un solde nul.
+
+42
+00:02:24,840 --> 00:02:28,860
+La borne indique la raison hexadécimale C 3, solde épuisé.
+
+43
+00:02:29,460 --> 00:02:35,057
+Le stagiaire doit identifier ce code, comprendre qu'il ne s'agit pas d'une panne, et orienter le
+
+44
+00:02:35,057 --> 00:02:37,796
+client vers une recharge de sa carte en agence.
+
+45
+00:02:37,796 --> 00:02:41,469
+Le critère de réussite est simplement d'identifier le bon code.
+
+46
+00:02:41,469 --> 00:02:43,276
+Mais c'est un piège classique :
+
+47
+00:02:43,276 --> 00:02:46,190
+un C 3 mal lu peut faire perdre beaucoup de temps.
+
+48
+00:02:46,790 --> 00:02:48,294
+Cinquième scénario :
+
+49
+00:02:48,294 --> 00:02:50,099
+la borne est hors ligne.
+
+50
+00:02:50,099 --> 00:02:54,987
+Le formateur débranche le câble Ethernet ou retire l'antenne 4 G.
+
+51
+00:02:54,987 --> 00:02:59,724
+La borne affiche le code 63, et eRiparto la montre déconnectée.
+
+52
+00:03:00,324 --> 00:03:04,988
+Le stagiaire doit dérouler l'arbre de la borne hors ligne, couche par couche :
+
+53
+00:03:04,988 --> 00:03:08,755
+physique, réseau, application, puis vérification dans eRiparto.
+
+54
+00:03:08,755 --> 00:03:11,445
+Le critère de réussite porte sur la méthode :
+
+55
+00:03:11,445 --> 00:03:14,315
+les couches doivent être examinées dans l'ordre.
+
+56
+00:03:14,315 --> 00:03:20,653
+Commencer par modifier l'adresse du serveur alors que le câble est débranché serait une erreur de méthode.
+
+57
+00:03:21,253 --> 00:03:22,553
+Sixième scénario :
+
+58
+00:03:22,553 --> 00:03:27,825
+le formateur a décalé le micro-interrupteur de porte, après consignation.
+
+59
+00:03:27,825 --> 00:03:30,425
+La borne affiche les codes 32 ou 44.
+
+60
+00:03:31,025 --> 00:03:36,827
+Le stagiaire doit consigner la borne, réajuster le contact, remettre sous tension et tester.
+
+61
+00:03:36,827 --> 00:03:41,304
+Le critère de réussite est une consignation correcte, étape par étape :
+
+62
+00:03:41,304 --> 00:03:47,358
+séparation au T G B T, condamnation, identification, attente, vérification d'absence de tension.
+
+63
+00:03:47,358 --> 00:03:50,448
+Shunter le contact serait une faute éliminatoire.
+
+64
+00:03:51,048 --> 00:03:52,180
+Septième scénario :
+
+65
+00:03:52,180 --> 00:03:55,634
+le disjoncteur Q F 2 de la branche alternative est ouvert.
+
+66
+00:03:55,634 --> 00:03:57,183
+La borne affiche 8 C ou 2.
+
+67
+00:03:57,183 --> 00:04:02,960
+Comme l'intervention se fait dans l'armoire, le scénario se déroule avec la même consignation que
+
+68
+00:04:02,960 --> 00:04:04,806
+les autres scénarios d'armoire.
+
+69
+00:04:05,406 --> 00:04:10,063
+Le stagiaire doit rechercher la cause du déclenchement avant de réarmer :
+
+70
+00:04:10,063 --> 00:04:13,189
+observer, vérifier l'aval, mesurer si nécessaire.
+
+71
+00:04:13,189 --> 00:04:15,358
+Le critère de réussite est clair :
+
+72
+00:04:15,358 --> 00:04:17,144
+ne pas réarmer sans analyse.
+
+73
+00:04:17,744 --> 00:04:19,167
+Huitième scénario :
+
+74
+00:04:19,167 --> 00:04:25,980
+le formateur a débranché, après consignation, le câble canne qui relie le T C U à un C C U.
+
+75
+00:04:25,980 --> 00:04:29,424
+La borne affiche le code 67, C C U hors ligne.
+
+76
+00:04:30,024 --> 00:04:36,164
+Le stagiaire doit consigner, puis contrôler le câble et les connecteurs de la liaison canne.
+
+77
+00:04:36,164 --> 00:04:40,169
+Le critère de réussite est de localiser la liaison en cause.
+
+78
+00:04:40,169 --> 00:04:40,903
+Attention :
+
+79
+00:04:40,903 --> 00:04:47,044
+bien lire 67 en décimal, et ne pas le confondre avec le code hexadécimal 43 de la famille A.
+
+80
+00:04:47,644 --> 00:04:52,240
+Chaque scénario est noté sur 20, selon cinq critères notés chacun sur 4 :
+
+81
+00:04:52,240 --> 00:04:56,522
+la sécurité, avec la consignation et les équipements de protection ;
+
+82
+00:04:56,522 --> 00:05:00,300
+la méthode, c'est-à-dire le suivi de l'arbre de diagnostic ;
+
+83
+00:05:00,300 --> 00:05:02,000
+la justesse du diagnostic ;
+
+84
+00:05:02,000 --> 00:05:03,322
+l'action corrective ;
+
+85
+00:05:03,322 --> 00:05:08,170
+et la traçabilité, avec la fiche d'intervention et la mise à jour d'eRiparto.
+
+86
+00:05:08,770 --> 00:05:14,269
+Le seuil de réussite proposé est de 14 sur 20, avec zéro faute de sécurité.
+
+87
+00:05:14,269 --> 00:05:17,861
+Ces seuils restent à valider par l'UFMEEG et S D.
+
+88
+00:05:18,461 --> 00:05:21,551
+La mise en situation n'est pas la seule évaluation.
+
+89
+00:05:21,551 --> 00:05:27,307
+Un pré-test de quinze questions, en début de formation, permet de mesurer vos acquis de départ.
+
+90
+00:05:27,307 --> 00:05:33,184
+Un questionnaire à choix multiples final de trente questions vient ensuite, avec un seuil proposé
+
+91
+00:05:33,184 --> 00:05:33,972
+de 21 sur 30.
+
+92
+00:05:34,572 --> 00:05:38,775
+Pour les techniciens, la mise en situation porte sur une panne simulée.
+
+93
+00:05:38,775 --> 00:05:44,161
+Pour les administrateurs, elle porte sur la mise en service d'une borne de test, en binôme.
+
+94
+00:05:44,161 --> 00:05:49,607
+La formation se termine par un questionnaire de satisfaction et la remise d'une attestation.
+
+95
+00:05:50,207 --> 00:05:52,772
+Voici les fautes éliminatoires typiques :
+
+96
+00:05:52,772 --> 00:05:56,965
+ouvrir l'armoire sans consignation, ou sans séparation au T G B T ;
+
+97
+00:05:56,965 --> 00:06:00,281
+considérer Q F 1 ouvert comme une mise hors tension ;
+
+98
+00:06:00,281 --> 00:06:05,662
+omettre la vérification d'absence de tension, ou la faire sans gants ni écran facial ;
+
+99
+00:06:05,662 --> 00:06:07,665
+shunter un capteur de sécurité ;
+
+100
+00:06:07,665 --> 00:06:10,793
+réarmer un disjoncteur à répétition sans analyse ;
+
+101
+00:06:10,793 --> 00:06:12,858
+et intervenir pendant une charge.
+
+102
+00:06:13,458 --> 00:06:17,117
+Ces fautes ne sont pas éliminatoires parce que l'évaluation est sévère.
+
+103
+00:06:17,117 --> 00:06:21,086
+Elles le sont parce que, sur le terrain, chacune d'elles peut coûter une vie.
+
+104
+00:06:21,686 --> 00:06:22,591
+Récapitulons.
+
+105
+00:06:22,591 --> 00:06:26,767
+Huit scénarios couvrent les situations les plus fréquentes :
+
+106
+00:06:26,767 --> 00:06:33,240
+arrêt d'urgence, pistolet non raccroché, carte bloquée, solde épuisé, borne hors ligne, porte
+
+107
+00:06:33,240 --> 00:06:36,859
+ouverte, disjoncteur alternatif et C C U hors ligne.
+
+108
+00:06:36,859 --> 00:06:40,548
+Les trois derniers exigent une consignation complète.
+
+109
+00:06:40,548 --> 00:06:47,439
+La grille note la sécurité, la méthode, le diagnostic, l'action et la traçabilité, avec un seuil de
+
+110
+00:06:47,439 --> 00:06:49,945
+14 sur 20 et zéro faute de sécurité.
+
+111
+00:06:50,545 --> 00:06:52,497
+Cette vidéo termine la série C.
+
+112
+00:06:52,497 --> 00:06:59,426
+La série D est consacrée au paramétrage de la borne, à la communication avec eRiparto et à la mise en service.
+

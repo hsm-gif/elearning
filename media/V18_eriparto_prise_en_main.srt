@@ -1,0 +1,508 @@
+1
+00:00:00,000 --> 00:00:03,944
+Bienvenue dans la série E, consacrée à la plateforme eRiparto.
+
+2
+00:00:03,944 --> 00:00:10,242
+eRiparto est le système central qui supervise les bornes de Sonelgaz Distribution, gère les clients
+
+3
+00:00:10,242 --> 00:00:13,931
+et leurs cartes, enregistre les sessions et les paiements.
+
+4
+00:00:14,532 --> 00:00:17,714
+Cette première vidéo vous fait découvrir la plateforme :
+
+5
+00:00:17,714 --> 00:00:23,283
+ses deux portails, la connexion avec double authentification, l'interface, le tableau de bord, les
+
+6
+00:00:23,283 --> 00:00:26,295
+rôles des utilisateurs et le référentiel territorial.
+
+7
+00:00:26,295 --> 00:00:27,773
+Une précision importante :
+
+8
+00:00:27,773 --> 00:00:28,966
+la plateforme évolue.
+
+9
+00:00:28,966 --> 00:00:32,035
+Nous présentons l'état actuel observé sur les écrans ;
+
+10
+00:00:32,035 --> 00:00:37,605
+les évolutions demandées par S D sont présentées dans la dernière vidéo de la série, et ne doivent
+
+11
+00:00:37,605 --> 00:00:40,503
+pas être confondues avec des fonctions disponibles.
+
+12
+00:00:41,103 --> 00:00:43,606
+eRiparto comporte deux portails web.
+
+13
+00:00:43,606 --> 00:00:47,152
+Le portail administrateurs est destiné aux agents :
+
+14
+00:00:47,152 --> 00:00:50,002
+administrateurs, superviseurs et agences.
+
+15
+00:00:50,002 --> 00:00:56,399
+On y gère les bornes, les tarifs, les cartes, les recharges de crédit, les utilisateurs, les
+
+16
+00:00:56,399 --> 00:00:59,249
+sessions, les journaux et les paramètres.
+
+17
+00:00:59,849 --> 00:01:02,464
+Le portail conducteurs est destiné aux clients.
+
+18
+00:01:02,464 --> 00:01:08,139
+Ils y trouvent la carte des bornes, le suivi de leur charge en cours, leurs cartes et leurs paiements.
+
+19
+00:01:08,739 --> 00:01:13,812
+La plateforme est hébergée par la D C D S I, et elle existe en deux environnements :
+
+20
+00:01:13,812 --> 00:01:19,611
+la production, utilisée pour l'exploitation réelle, et un environnement de test, utilisé pour la
+
+21
+00:01:19,611 --> 00:01:21,060
+formation et les essais.
+
+22
+00:01:21,060 --> 00:01:24,865
+Les adresses vous seront communiquées par votre administrateur.
+
+23
+00:01:25,465 --> 00:01:31,170
+Pour vous connecter au portail administrateurs, ouvrez son adresse, saisissez votre adresse e-mail
+
+24
+00:01:31,170 --> 00:01:33,906
+et votre mot de passe, puis cliquez sur Log In.
+
+25
+00:01:34,506 --> 00:01:37,522
+Un deuxième écran apparaît, intitulé CHECKACCESS.
+
+26
+00:01:37,522 --> 00:01:43,616
+Vous devez y saisir un code à six chiffres, envoyé à l'instant à votre adresse e-mail, puis cliquer
+
+27
+00:01:43,616 --> 00:01:44,293
+sur Verify.
+
+28
+00:01:44,293 --> 00:01:46,325
+C'est la double authentification.
+
+29
+00:01:46,925 --> 00:01:52,690
+Si vous ne recevez pas le code, regardez dans votre courrier indésirable, puis cliquez sur ReSend
+
+30
+00:01:52,690 --> 00:01:54,652
+Code pour en recevoir un nouveau.
+
+31
+00:01:54,652 --> 00:01:56,910
+Le bouton Exit abandonne la connexion.
+
+32
+00:01:56,910 --> 00:01:59,347
+Le code est valable environ cinq minutes.
+
+33
+00:01:59,947 --> 00:02:04,004
+La double authentification ne concerne que le portail administrateurs.
+
+34
+00:02:04,004 --> 00:02:06,553
+Les conducteurs n'ont pas de deuxième étape.
+
+35
+00:02:06,553 --> 00:02:12,232
+Le code est envoyé à l'adresse e-mail du compte, par le serveur de messagerie interne de Sonelgaz.
+
+36
+00:02:12,232 --> 00:02:17,794
+Chaque agent doit donc disposer d'une adresse professionnelle valide, et pouvoir la consulter au
+
+37
+00:02:17,794 --> 00:02:19,127
+moment de se connecter.
+
+38
+00:02:19,727 --> 00:02:24,262
+Après cinq échecs de connexion, l'adresse I P est bloquée pendant cinq minutes.
+
+39
+00:02:24,262 --> 00:02:27,419
+C'est une protection contre les tentatives d'intrusion.
+
+40
+00:02:27,419 --> 00:02:32,068
+En cas d'oubli, le lien Forgot password permet de réinitialiser son mot de passe.
+
+41
+00:02:32,068 --> 00:02:37,177
+Et lors de la première connexion, c'est l'utilisateur lui-même qui crée son mot de passe.
+
+42
+00:02:37,777 --> 00:02:38,924
+Rappel essentiel :
+
+43
+00:02:38,924 --> 00:02:44,406
+on ne partage jamais ses identifiants, et on verrouille son poste dès qu'on s'absente.
+
+44
+00:02:45,006 --> 00:02:47,217
+L'interface se compose de trois zones.
+
+45
+00:02:47,217 --> 00:02:52,917
+En haut, le bandeau affiche le logo, le choix de la langue par drapeau, dont le français, mais pas
+
+46
+00:02:52,917 --> 00:02:58,211
+encore l'arabe, les icônes de messagerie et de notifications, et votre nom avec votre rôle.
+
+47
+00:02:58,211 --> 00:02:59,781
+Vérifiez toujours ce rôle :
+
+48
+00:02:59,781 --> 00:03:01,992
+il détermine ce que vous pouvez faire.
+
+49
+00:03:02,592 --> 00:03:06,531
+À gauche, le menu latéral donne accès à toutes les fonctions :
+
+50
+00:03:06,531 --> 00:03:12,440
+le tableau de bord, le référentiel territorial, les bornes, les sessions et les statistiques,
+
+51
+00:03:12,440 --> 00:03:19,302
+l'historique des tarifs, les recharges de crédit, les paiements, les cartes, et le sous-menu Administration.
+
+52
+00:03:19,302 --> 00:03:25,847
+En bas, le pied de page indique le numéro de version de l'application, utile pour signaler un problème.
+
+53
+00:03:26,447 --> 00:03:30,313
+Le sous-menu Administration regroupe les fonctions d'administration.
+
+54
+00:03:30,313 --> 00:03:32,758
+Users gère les utilisateurs et les clients.
+
+55
+00:03:32,758 --> 00:03:36,283
+OCPP Messages affiche le journal des échanges avec les bornes.
+
+56
+00:03:36,283 --> 00:03:39,809
+Application Log affiche le journal technique de l'application.
+
+57
+00:03:39,809 --> 00:03:42,197
+Ip Locked liste les adresses I P bloquées.
+
+58
+00:03:42,197 --> 00:03:45,040
+Settings regroupe les paramètres de la plateforme.
+
+59
+00:03:45,040 --> 00:03:48,224
+Et Products contient le catalogue des modèles de bornes.
+
+60
+00:03:48,224 --> 00:03:51,408
+Ces rubriques sont détaillées dans les vidéos suivantes.
+
+61
+00:03:52,008 --> 00:03:54,349
+Le tableau de bord est la page d'accueil.
+
+62
+00:03:54,349 --> 00:03:58,232
+Il affiche quatre tuiles, chacune avec un lien pour voir le détail :
+
+63
+00:03:58,232 --> 00:04:03,599
+Free en vert pour les connecteurs libres, In Charging en bleu pour ceux en charge, Reserved en
+
+64
+00:04:03,599 --> 00:04:07,368
+jaune pour ceux réservés, et Faulted en rouge pour ceux en défaut.
+
+65
+00:04:07,968 --> 00:04:11,896
+Attention, ces tuiles comptent des connecteurs, pas des bornes.
+
+66
+00:04:11,896 --> 00:04:15,700
+Avec trois bornes de trois connecteurs, le total est de neuf.
+
+67
+00:04:16,300 --> 00:04:18,058
+Sous les tuiles, quatre panneaux.
+
+68
+00:04:18,058 --> 00:04:23,224
+Le panneau des bornes hors ligne indique, pour chaque borne déconnectée, son identifiant, la date
+
+69
+00:04:23,224 --> 00:04:24,822
+et le motif de la déconnexion.
+
+70
+00:04:24,822 --> 00:04:27,751
+C'est le point de départ de la supervision quotidienne.
+
+71
+00:04:27,751 --> 00:04:32,544
+Le panneau des bornes à approuver liste les bornes qui se sont connectées d'elles-mêmes et
+
+72
+00:04:32,544 --> 00:04:34,888
+attendent l'approbation d'un administrateur.
+
+73
+00:04:35,488 --> 00:04:39,454
+Le panneau des charges en cours permet le suivi en temps réel.
+
+74
+00:04:39,454 --> 00:04:43,484
+Le panneau des informations système indique l'état du serveur :
+
+75
+00:04:43,484 --> 00:04:45,978
+processeur, mémoire, disque et latence.
+
+76
+00:04:45,978 --> 00:04:48,665
+Il relève de la D C D S I et de l'éditeur.
+
+77
+00:04:49,265 --> 00:04:50,843
+Et voici le piège à retenir :
+
+78
+00:04:50,843 --> 00:04:54,759
+les connecteurs d'une borne déconnectée gardent leur dernier état connu.
+
+79
+00:04:54,759 --> 00:04:58,241
+Une borne hors ligne peut donc apparaître libre dans les tuiles.
+
+80
+00:04:58,241 --> 00:05:00,852
+Lisez toujours le panneau des bornes hors ligne.
+
+81
+00:05:01,452 --> 00:05:04,759
+Pour un superviseur, la routine quotidienne est simple.
+
+82
+00:05:04,759 --> 00:05:06,322
+Ouvrir le tableau de bord.
+
+83
+00:05:06,322 --> 00:05:11,493
+Lire le panneau des bornes hors ligne, et pour chacune, noter le motif de déconnexion.
+
+84
+00:05:11,493 --> 00:05:14,139
+Vérifier la tuile des connecteurs en défaut.
+
+85
+00:05:14,139 --> 00:05:19,790
+Contrôler l'apparition de codes de défaut de modules, même sur les bornes qui chargent, car un
+
+86
+00:05:19,790 --> 00:05:22,676
+module isolé sur le CCS2 passe souvent inaperçu.
+
+87
+00:05:22,676 --> 00:05:27,006
+Puis ouvrir un ticket ou alerter la Direction de Distribution concernée.
+
+88
+00:05:27,606 --> 00:05:34,309
+Pour une borne hors ligne avec le motif Peer not responding, code 1006, la liaison est tombée brutalement :
+
+89
+00:05:34,309 --> 00:05:38,194
+on commence par vérifier l'alimentation et la couche physique.
+
+90
+00:05:38,794 --> 00:05:42,491
+Chaque utilisateur a un rôle, qui définit son périmètre.
+
+91
+00:05:42,491 --> 00:05:45,264
+L'administrateur a un périmètre national :
+
+92
+00:05:45,264 --> 00:05:49,555
+paramétrage global, sécurité, facturation et gestion des comptes.
+
+93
+00:05:49,555 --> 00:05:56,685
+Le superviseur Sonelgaz Distribution supervise aussi au niveau national, avec les bilans et les indicateurs.
+
+94
+00:05:57,285 --> 00:06:02,848
+Le superviseur de Région pilote les bornes de sa région et appuie les Directions de Distribution.
+
+95
+00:06:02,848 --> 00:06:08,297
+Le superviseur de Direction de Distribution assure l'exploitation sur le terrain, le diagnostic
+
+96
+00:06:08,297 --> 00:06:10,706
+local et la maintenance de premier niveau.
+
+97
+00:06:10,706 --> 00:06:16,557
+Le rôle agence est prévu pour l'accueil des clients, la création des comptes et la gestion des cartes.
+
+98
+00:06:16,557 --> 00:06:19,367
+Le rôle Driver, enfin, est celui des conducteurs.
+
+99
+00:06:19,967 --> 00:06:25,484
+Les droits réellement ouverts à chaque rôle, écran par écran, restent à relever, et une matrice des
+
+100
+00:06:25,484 --> 00:06:28,605
+privilèges fait partie des évolutions demandées par S D.
+
+101
+00:06:29,205 --> 00:06:33,322
+eRiparto reprend l'organisation territoriale de Sonelgaz Distribution :
+
+102
+00:06:33,322 --> 00:06:39,006
+six pôles, appelés Régions dans la plateforme, soixante-seize Directions de Distribution, et trois
+
+103
+00:06:39,006 --> 00:06:40,919
+cent quatre-vingt-treize agences.
+
+104
+00:06:41,519 --> 00:06:48,407
+Pour créer une Région, on ouvre Distribution Regions, on clique sur New, on saisit le nom, puis on enregistre.
+
+105
+00:06:48,407 --> 00:06:54,480
+Pour créer une Direction de Distribution, on ouvre Directions of Distribution, on clique sur New,
+
+106
+00:06:54,480 --> 00:06:59,301
+on saisit le nom et on choisit la Région de rattachement, puis on enregistre.
+
+107
+00:06:59,301 --> 00:07:02,244
+Les modifications se font par le bouton crayon.
+
+108
+00:07:02,244 --> 00:07:04,623
+Il n'y a pas de bouton de suppression.
+
+109
+00:07:05,223 --> 00:07:08,559
+Ce référentiel alimente les filtres de toutes les listes.
+
+110
+00:07:08,559 --> 00:07:12,773
+Aujourd'hui, il est incomplet et certains rattachements sont à corriger.
+
+111
+00:07:12,773 --> 00:07:16,167
+Son chargement complet fait partie des évolutions prévues.
+
+112
+00:07:16,167 --> 00:07:19,562
+En attendant, ne le prenez pas comme exemple de référence.
+
+113
+00:07:20,162 --> 00:07:22,940
+Une règle découle directement du référentiel.
+
+114
+00:07:22,940 --> 00:07:29,609
+Les listes de bornes, de sessions et d'utilisateurs se filtrent par Région et par Direction de Distribution.
+
+115
+00:07:29,609 --> 00:07:35,105
+Une borne ou un utilisateur créé sans ces informations échappe aux filtres, et donc, très
+
+116
+00:07:35,105 --> 00:07:38,192
+probablement, à la vue des superviseurs concernés.
+
+117
+00:07:38,792 --> 00:07:39,649
+D'où la règle :
+
+118
+00:07:39,649 --> 00:07:45,245
+renseignez toujours la Région et la Direction de Distribution, même si le formulaire ne les marque
+
+119
+00:07:45,245 --> 00:07:46,559
+pas comme obligatoires.
+
+120
+00:07:47,159 --> 00:07:47,926
+Récapitulons.
+
+121
+00:07:47,926 --> 00:07:54,063
+eRiparto comporte un portail administrateurs pour les agents et un portail conducteurs pour les clients.
+
+122
+00:07:54,063 --> 00:08:00,141
+Les agents se connectent avec leur e-mail, leur mot de passe et un code à six chiffres reçu par e-mail.
+
+123
+00:08:00,141 --> 00:08:03,209
+Cinq échecs bloquent l'adresse pendant cinq minutes.
+
+124
+00:08:03,209 --> 00:08:08,992
+Le tableau de bord compte des connecteurs, et le panneau des bornes hors ligne se lit chaque jour.
+
+125
+00:08:08,992 --> 00:08:14,598
+Enfin, le référentiel compte six pôles, soixante-seize Directions de Distribution et trois cent
+
+126
+00:08:14,598 --> 00:08:19,319
+quatre-vingt-treize agences, et on renseigne toujours la Région et la Direction.
+
+127
+00:08:19,919 --> 00:08:24,911
+Dans la prochaine vidéo, nous verrons comment gérer les bornes dans eRiparto.
+

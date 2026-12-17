@@ -1,0 +1,548 @@
+1
+00:00:00,000 --> 00:00:05,335
+Une charge en courant continu dure quelques minutes à peine pour le client, mais elle enchaîne en
+
+2
+00:00:05,335 --> 00:00:09,625
+réalité neuf étapes techniques, dont chacune peut échouer avec un code précis.
+
+3
+00:00:09,625 --> 00:00:15,510
+Connaître cette séquence, c'est savoir où chercher quand une charge ne démarre pas ou s'arrête brutalement.
+
+4
+00:00:16,110 --> 00:00:21,696
+Dans cette vidéo, nous suivons une charge CCS2 ou Chadémo du branchement jusqu'au déverrouillage,
+
+5
+00:00:21,696 --> 00:00:27,686
+en indiquant à chaque étape ce qui se passe dans la borne, et les codes qui apparaissent en cas d'échec.
+
+6
+00:00:28,286 --> 00:00:29,911
+Voici les neuf étapes.
+
+7
+00:00:29,911 --> 00:00:31,315
+Un, le branchement.
+
+8
+00:00:31,315 --> 00:00:33,826
+Deux, le verrouillage du pistolet.
+
+9
+00:00:33,826 --> 00:00:36,486
+Trois, l'authentification du client.
+
+10
+00:00:36,486 --> 00:00:39,220
+Quatre, le dialogue avec le véhicule.
+
+11
+00:00:39,220 --> 00:00:41,140
+Cinq, le test d'isolement.
+
+12
+00:00:41,140 --> 00:00:42,544
+Six, la pré-charge.
+
+13
+00:00:42,544 --> 00:00:44,908
+Sept, la charge proprement dite.
+
+14
+00:00:44,908 --> 00:00:45,942
+Huit, l'arrêt.
+
+15
+00:00:45,942 --> 00:00:49,636
+Neuf, la décharge du circuit et le déverrouillage.
+
+16
+00:00:50,236 --> 00:00:53,234
+Une remarque sur l'écriture des codes dans cette vidéo.
+
+17
+00:00:53,234 --> 00:00:59,120
+Les raisons d'échec ou d'arrêt de session sont des codes hexadécimaux, que nous écrivons précédés de zéro x.
+
+18
+00:00:59,120 --> 00:01:02,935
+Les défauts d'équipement sont des codes décimaux, écrits sans préfixe.
+
+19
+00:01:02,935 --> 00:01:07,895
+La vidéo de la série C sur les familles de codes reviendra en détail sur cette distinction.
+
+20
+00:01:08,495 --> 00:01:09,566
+Première étape :
+
+21
+00:01:09,566 --> 00:01:11,574
+le client branche le pistolet.
+
+22
+00:01:11,574 --> 00:01:17,933
+La borne détecte le véhicule grâce au signal pilote et au contact de proximité pour le CCS2, ou
+
+23
+00:01:17,933 --> 00:01:20,677
+grâce aux signaux spécifiques du Chadémo.
+
+24
+00:01:20,677 --> 00:01:26,166
+L'écran affiche alors connecté, et la borne envoie à eRiparto le statut Preparing.
+
+25
+00:01:26,766 --> 00:01:32,349
+Si la détection échoue, la borne indique le code hexadécimal 08, véhicule non connecté.
+
+26
+00:01:32,349 --> 00:01:36,135
+Le premier réflexe est de rebrancher fermement le pistolet.
+
+27
+00:01:36,735 --> 00:01:37,608
+Deuxième étape :
+
+28
+00:01:37,608 --> 00:01:41,320
+le verrou électronique bloque le pistolet dans la prise du véhicule.
+
+29
+00:01:41,320 --> 00:01:43,067
+C'est une sécurité essentielle :
+
+30
+00:01:43,067 --> 00:01:47,706
+on ne doit jamais pouvoir retirer un pistolet pendant que la sortie est sous tension.
+
+31
+00:01:48,306 --> 00:01:54,336
+Si le verrou ne fonctionne pas, la borne peut afficher le code 5, défaut du verrou électronique.
+
+32
+00:01:54,336 --> 00:02:00,555
+Le véhicule peut aussi signaler lui-même un défaut de verrouillage, avec le code hexadécimal 1 C 2.
+
+33
+00:02:01,155 --> 00:02:02,428
+Un point d'attention :
+
+34
+00:02:02,428 --> 00:02:08,101
+dans le paramétrage de la carte de contrôle, le retour d'information du verrou peut être réglé sur
+
+35
+00:02:08,101 --> 00:02:10,763
+sans retour, ce qui serait le réglage d'usine.
+
+36
+00:02:10,763 --> 00:02:14,178
+Dans ce cas, les défauts de verrou ne remonteraient jamais.
+
+37
+00:02:14,178 --> 00:02:17,072
+Le réglage réel des bornes de S D reste à relever.
+
+38
+00:02:17,672 --> 00:02:18,894
+Troisième étape :
+
+39
+00:02:18,894 --> 00:02:20,259
+l'authentification.
+
+40
+00:02:20,259 --> 00:02:26,079
+Le client présente sa carte, et la borne envoie une requête Authorize à eRiparto.
+
+41
+00:02:26,079 --> 00:02:27,659
+La plateforme répond :
+
+42
+00:02:27,659 --> 00:02:30,246
+accepté, bloqué, expiré ou invalide.
+
+43
+00:02:30,846 --> 00:02:37,715
+Les échecs typiques sont une carte refusée, parce qu'elle est bloquée, expirée ou sans solde suffisant.
+
+44
+00:02:37,715 --> 00:02:44,184
+Mais il peut aussi s'agir d'un problème matériel, comme une erreur du module de lecture de carte,
+
+45
+00:02:44,184 --> 00:02:47,986
+code hexadécimal C F, ou d'un problème de communication :
+
+46
+00:02:47,986 --> 00:02:52,521
+code 63, réseau hors ligne, ou code hexadécimal C 7, réseau anormal.
+
+47
+00:02:52,521 --> 00:02:57,723
+Dans ce dernier cas, la borne ne peut tout simplement pas interroger eRiparto.
+
+48
+00:02:58,323 --> 00:02:59,525
+Quatrième étape :
+
+49
+00:02:59,525 --> 00:03:04,331
+la borne et le véhicule se présentent et échangent leurs paramètres.
+
+50
+00:03:04,331 --> 00:03:08,926
+En CCS2, ce dialogue passe par le fil pilote, en courant porteur.
+
+51
+00:03:08,926 --> 00:03:15,923
+Il commence par l'association, appelée SLAC, puis la découverte du service, appelée S D P, puis les
+
+52
+00:03:15,923 --> 00:03:18,115
+échanges de la norme DIN 70121.
+
+53
+00:03:18,115 --> 00:03:21,437
+En Chadémo, le dialogue passe par le bus canne.
+
+54
+00:03:21,437 --> 00:03:27,162
+Si nécessaire, la borne fournit une alimentation auxiliaire au B M S du véhicule.
+
+55
+00:03:27,762 --> 00:03:31,629
+C'est l'étape où les échecs sont les plus fréquents.
+
+56
+00:03:31,629 --> 00:03:35,050
+Code 14, échec de communication avec le B M S.
+
+57
+00:03:35,050 --> 00:03:37,875
+Code 10, défaut du pilote de contrôle.
+
+58
+00:03:37,875 --> 00:03:41,519
+Code hexadécimal 12, délai dépassé avec le B M S.
+
+59
+00:03:41,519 --> 00:03:47,468
+Codes hexadécimaux 62 à 67, délais dépassés sur des messages précis du dialogue.
+
+60
+00:03:47,468 --> 00:03:54,830
+Et codes hexadécimaux de 121 à 160, erreurs du convertisseur de protocole pendant l'association, la
+
+61
+00:03:54,830 --> 00:03:57,135
+découverte ou les échanges DIN.
+
+62
+00:03:57,735 --> 00:04:04,017
+Vous vous demandez peut-être pourquoi les codes 62 à 67 parlent de messages B R M, B C P ou B R O,
+
+63
+00:04:04,017 --> 00:04:06,516
+qui n'existent ni en CCS ni en Chadémo.
+
+64
+00:04:06,516 --> 00:04:10,426
+Ce sont les noms des messages du protocole chinois de charge.
+
+65
+00:04:10,426 --> 00:04:14,848
+La carte de contrôle de la borne travaille en interne dans ce format.
+
+66
+00:04:15,448 --> 00:04:21,641
+C'est le convertisseur de protocole, le G Q E V S E, qui traduit les échanges CCS2 et Chadémo vers
+
+67
+00:04:21,641 --> 00:04:22,778
+ce format interne.
+
+68
+00:04:22,778 --> 00:04:29,666
+Ses propres erreurs portent le préfixe G Q tiret bas, et correspondent aux codes hexadécimaux de 101 à 1 C 9.
+
+69
+00:04:29,666 --> 00:04:34,721
+Le détail de son fonctionnement interne n'est pas documenté par le constructeur.
+
+70
+00:04:35,321 --> 00:04:36,396
+Cinquième étape :
+
+71
+00:04:36,396 --> 00:04:41,520
+avant d'envoyer la puissance, la borne vérifie l'isolement de la sortie continue.
+
+72
+00:04:41,520 --> 00:04:47,466
+Le contrôleur d'isolement, l'I M D, s'assure qu'il n'existe aucun défaut entre les conducteurs
+
+73
+00:04:47,466 --> 00:04:52,399
+continus et la terre, ni dans le câble, ni dans le pistolet, ni côté véhicule.
+
+74
+00:04:52,999 --> 00:04:59,385
+En cas de problème, la borne affiche le code 8, défaut d'isolement, ou 34, alarme d'isolement.
+
+75
+00:04:59,385 --> 00:05:05,771
+Le code hexadécimal 5 D signale qu'une tension de 10 volts ou plus est déjà présente en sortie
+
+76
+00:05:05,771 --> 00:05:08,081
+avant le test, ce qui est anormal.
+
+77
+00:05:08,681 --> 00:05:11,405
+Un défaut d'isolement est un défaut de sécurité.
+
+78
+00:05:11,405 --> 00:05:14,640
+On n'insiste pas, on ne relance pas la charge en boucle :
+
+79
+00:05:14,640 --> 00:05:19,861
+c'est une intervention de niveau 2, avec mesure d'isolement du câble et contrôle de l'I M D.
+
+80
+00:05:20,461 --> 00:05:21,337
+Sixième étape :
+
+81
+00:05:21,337 --> 00:05:22,155
+la pré-charge.
+
+82
+00:05:22,155 --> 00:05:27,062
+La borne ajuste sa tension de sortie pour qu'elle soit égale à celle de la batterie.
+
+83
+00:05:27,062 --> 00:05:32,728
+Ce n'est qu'ensuite que les contacteurs se ferment, ce qui évite un arc électrique et un appel de
+
+84
+00:05:32,728 --> 00:05:33,604
+courant brutal.
+
+85
+00:05:34,204 --> 00:05:40,242
+En cas d'échec, le véhicule peut signaler une tension hors plage, code hexadécimal 1 C 5.
+
+86
+00:05:40,242 --> 00:05:47,230
+La borne peut aussi détecter une surtension, une sous-tension ou une surintensité sur son bus continu :
+
+87
+00:05:47,230 --> 00:05:48,519
+codes 17, 18 et 19.
+
+88
+00:05:49,119 --> 00:05:50,115
+Septième étape :
+
+89
+00:05:50,115 --> 00:05:51,733
+la charge proprement dite.
+
+90
+00:05:51,733 --> 00:05:57,771
+Le B M S du véhicule demande en permanence un courant, et la borne le lui fournit, dans la limite
+
+91
+00:05:57,771 --> 00:05:58,829
+de ses capacités.
+
+92
+00:05:58,829 --> 00:06:04,183
+Le compteur mesure l'énergie, et la borne envoie régulièrement des relevés à eRiparto.
+
+93
+00:06:04,183 --> 00:06:07,544
+Le statut est Charging, et le voyant rouge est allumé.
+
+94
+00:06:08,144 --> 00:06:12,185
+Pendant cette phase, plusieurs défauts peuvent survenir :
+
+95
+00:06:12,185 --> 00:06:15,304
+une surchauffe du pistolet, codes 12 ou 37 ;
+
+96
+00:06:15,304 --> 00:06:18,920
+un défaut d'un module de puissance, codes 20 à 30 ;
+
+97
+00:06:18,920 --> 00:06:23,173
+un défaut signalé par le B M S du véhicule, codes 55 et 56 ;
+
+98
+00:06:23,173 --> 00:06:27,498
+ou un courant resté nul trop longtemps, code hexadécimal C D.
+
+99
+00:06:28,098 --> 00:06:29,068
+Huitième étape :
+
+100
+00:06:29,068 --> 00:06:29,554
+l'arrêt.
+
+101
+00:06:29,554 --> 00:06:34,831
+Il peut avoir de nombreuses causes, et la borne enregistre toujours une raison d'arrêt.
+
+102
+00:06:35,431 --> 00:06:38,539
+Les arrêts normaux sont les plus fréquents :
+
+103
+00:06:38,539 --> 00:06:43,412
+arrêt par l'usager avec sa carte ou à l'écran, code hexadécimal C 5 ;
+
+104
+00:06:43,412 --> 00:06:45,743
+arrêt depuis l'application, C 6 ;
+
+105
+00:06:45,743 --> 00:06:47,721
+valeur cible atteinte, C 2 ;
+
+106
+00:06:47,721 --> 00:06:49,063
+solde épuisé, C 3 ;
+
+107
+00:06:49,063 --> 00:06:54,077
+et arrêt normal demandé par le B M S quand la batterie est pleine, A A.
+
+108
+00:06:54,677 --> 00:06:57,473
+D'autres arrêts doivent être analysés :
+
+109
+00:06:57,473 --> 00:06:59,910
+arrêt anormal du B M S, code A B ;
+
+110
+00:06:59,910 --> 00:07:02,418
+pistolet retiré par l'usager, C A ;
+
+111
+00:07:02,418 --> 00:07:06,217
+ou appui sur l'arrêt d'urgence pendant la charge, 88.
+
+112
+00:07:06,817 --> 00:07:08,432
+Neuvième et dernière étape :
+
+113
+00:07:08,432 --> 00:07:14,142
+la borne ouvre ses contacteurs de sortie, puis décharge le circuit de sortie pour qu'aucune tension
+
+114
+00:07:14,142 --> 00:07:16,218
+dangereuse ne reste sur le pistolet.
+
+115
+00:07:16,218 --> 00:07:18,236
+Le pistolet est alors déverrouillé.
+
+116
+00:07:18,236 --> 00:07:22,677
+Le statut passe à Finishing, puis à Available une fois le pistolet raccroché.
+
+117
+00:07:23,277 --> 00:07:29,515
+Si cette étape échoue, on peut voir le code 35, défaut du circuit de décharge, le code hexadécimal
+
+118
+00:07:29,515 --> 00:07:34,990
+1 B, erreur de boucle de décharge, ou les codes 3 et 33, contacteurs de sortie collés.
+
+119
+00:07:34,990 --> 00:07:39,318
+Ces défauts concernent directement la sécurité de l'usager suivant :
+
+120
+00:07:39,318 --> 00:07:43,838
+ils justifient une mise hors service du connecteur et une intervention.
+
+121
+00:07:44,438 --> 00:07:46,124
+Dernière notion importante :
+
+122
+00:07:46,124 --> 00:07:50,941
+un même événement peut produire plusieurs codes, selon le moment où il survient.
+
+123
+00:07:50,941 --> 00:07:52,506
+Prenons l'arrêt d'urgence.
+
+124
+00:07:52,506 --> 00:07:55,095
+Comme défaut d'équipement, c'est le code 0.
+
+125
+00:07:55,095 --> 00:08:00,634
+Comme raison d'échec ou d'arrêt, c'est le code hexadécimal 09 s'il survient au lancement, 43
+
+126
+00:08:00,634 --> 00:08:04,187
+pendant la séquence de démarrage, et 88 en cours de charge.
+
+127
+00:08:04,787 --> 00:08:10,763
+C'est pourquoi, en diagnostic, il faut toujours noter le code, sa famille, sa base, et l'étape de
+
+128
+00:08:10,763 --> 00:08:12,426
+la charge où il est apparu.
+
+129
+00:08:13,026 --> 00:08:13,783
+Récapitulons.
+
+130
+00:08:13,783 --> 00:08:18,212
+Une charge continue passe par neuf étapes, du branchement au déverrouillage.
+
+131
+00:08:18,212 --> 00:08:22,583
+Le dialogue avec le véhicule concentre la majorité des échecs au démarrage.
+
+132
+00:08:22,583 --> 00:08:26,778
+Un défaut d'isolement est un défaut de sécurité, qui relève du niveau 2.
+
+133
+00:08:26,778 --> 00:08:32,547
+Les arrêts par l'usager, par l'application, par cible atteinte, par solde épuisé ou par fin normale
+
+134
+00:08:32,547 --> 00:08:33,829
+du B M S sont normaux.
+
+135
+00:08:33,829 --> 00:08:37,326
+Et l'on note toujours le code avec le moment où il apparaît.
+
+136
+00:08:37,926 --> 00:08:40,154
+Cette vidéo termine la série A.
+
+137
+00:08:40,154 --> 00:08:46,552
+La série B est consacrée à la sécurité électrique, à la consignation et à la maintenance.
+

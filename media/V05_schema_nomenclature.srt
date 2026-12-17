@@ -1,0 +1,504 @@
+1
+00:00:00,000 --> 00:00:04,266
+Un technicien efficace sait faire le lien entre trois choses :
+
+2
+00:00:04,266 --> 00:00:11,080
+le code affiché à l'écran, le repère sur le schéma électrique, et le composant réel dans l'armoire.
+
+3
+00:00:11,080 --> 00:00:17,756
+Cette vidéo vous apprend à lire le schéma électrique de la SAIEGADCE1, schéma numéro 31600001108,
+
+4
+00:00:17,756 --> 00:00:20,990
+feuillets 3 à 5, et à repérer chaque composant.
+
+5
+00:00:21,590 --> 00:00:27,247
+Nous verrons les règles de repérage des fils, le code des sections et des couleurs, les entrées de
+
+6
+00:00:27,247 --> 00:00:32,616
+surveillance des cartes de contrôle, puis la nomenclature complète de l'armoire et de la face
+
+7
+00:00:32,616 --> 00:00:33,943
+intérieure de la porte.
+
+8
+00:00:34,543 --> 00:00:36,007
+Un avertissement d'abord.
+
+9
+00:00:36,007 --> 00:00:39,284
+Le contenu du schéma correspond bien à la borne livrée :
+
+10
+00:00:39,284 --> 00:00:43,147
+on y retrouve le Chadémo, les dix modules et le disjoncteur Q F 1.
+
+11
+00:00:43,147 --> 00:00:49,117
+Mais son cartouche porte encore une ancienne désignation de produit et le nom du concepteur d'origine.
+
+12
+00:00:49,117 --> 00:00:52,980
+Il doit être corrigé et validé par l'UFMEEG avant toute diffusion.
+
+13
+00:00:53,580 --> 00:00:59,128
+Quelques références de composants diffèrent aussi de ce qui est réellement installé, par exemple le
+
+14
+00:00:59,128 --> 00:01:02,491
+modèle de parafoudre ou la variante de l'alimentation U P 2.
+
+15
+00:01:02,491 --> 00:01:06,470
+Ce sont des équivalents, mais ces équivalences restent à faire valider.
+
+16
+00:01:06,470 --> 00:01:10,449
+En cas de doute, c'est l'étiquette de l'appareil installé qui fait foi.
+
+17
+00:01:11,049 --> 00:01:12,786
+Première règle de lecture :
+
+18
+00:01:12,786 --> 00:01:19,281
+sur cette borne, le repère d'un fil indique l'appareil et la borne situés à l'autre extrémité du fil.
+
+19
+00:01:19,881 --> 00:01:28,097
+Par exemple, le fil marqué Q F 2 tiret 1, que l'on trouve sur l'entrée de Q F 3, vient de la borne 1 de Q F 2.
+
+20
+00:01:28,097 --> 00:01:35,416
+Autre exemple, le fil marqué K A 5 tiret 8, sur la bobine du contacteur K M 3, vient de la borne 8
+
+21
+00:01:35,416 --> 00:01:36,611
+du relais K A 5.
+
+22
+00:01:37,211 --> 00:01:39,229
+C'est très pratique en dépannage :
+
+23
+00:01:39,229 --> 00:01:44,572
+pour suivre un circuit, il suffit de lire le repère du fil, qui vous dit où aller ensuite.
+
+24
+00:01:45,172 --> 00:01:46,157
+Deuxième règle :
+
+25
+00:01:46,157 --> 00:01:49,853
+le symbole placé à la fin du repère donne la section du fil.
+
+26
+00:01:49,853 --> 00:01:55,767
+Les sections sont exprimées en jauge américaine A W G, car tous les câbles de la borne sont à la
+
+27
+00:01:55,767 --> 00:01:57,060
+norme américaine U L.
+
+28
+00:01:57,660 --> 00:02:05,150
+Par exemple, une étoile signifie 0,52 millimètre carré, un arobase 0,81 millimètre carré, un dièse
+
+29
+00:02:05,150 --> 00:02:09,888
+3,33 millimètres carrés, et un dollar 8,37 millimètres carrés.
+
+30
+00:02:09,888 --> 00:02:17,377
+Les plus grosses sections, jusqu'à 33,62 millimètres carrés, sont notées par des symboles comme le
+
+31
+00:02:17,377 --> 00:02:22,726
+pourcentage, les deux points, le point d'exclamation ou l'esperluette.
+
+32
+00:02:23,326 --> 00:02:27,623
+Le point d'interrogation, le crochet et le chevron désignent des câbles blindés :
+
+33
+00:02:27,623 --> 00:02:33,299
+un ou trois conducteurs blindés, ou une paire torsadée blindée, utilisés pour les signaux de communication.
+
+34
+00:02:33,899 --> 00:02:35,029
+Troisième règle :
+
+35
+00:02:35,029 --> 00:02:35,893
+les couleurs.
+
+36
+00:02:35,893 --> 00:02:42,271
+Pour les câbles de 8 A W G et plus, la phase L 1 est jaune, L 2 verte, L 3 rouge, le neutre bleu
+
+37
+00:02:42,271 --> 00:02:44,397
+clair et la terre vert et jaune.
+
+38
+00:02:44,397 --> 00:02:47,852
+En continu, le plus est marron et le moins est bleu.
+
+39
+00:02:47,852 --> 00:02:53,567
+Parfois, la couleur n'est donnée que par des gaines thermorétractables aux extrémités.
+
+40
+00:02:54,167 --> 00:02:59,234
+Attention, ces couleurs de phases ne sont pas celles de la norme française habituelle :
+
+41
+00:02:59,234 --> 00:03:04,883
+ne vous fiez jamais à la seule couleur pour identifier un conducteur, utilisez toujours le repère
+
+42
+00:03:04,883 --> 00:03:07,213
+et la vérification d'absence de tension.
+
+43
+00:03:07,213 --> 00:03:11,814
+Enfin, tout appareil portant le symbole de terre est relié à la barre de terre.
+
+44
+00:03:12,414 --> 00:03:18,012
+Les cartes de contrôle A N 1 et A N 2 possèdent des entrées de surveillance, repérées D I, pour
+
+45
+00:03:18,012 --> 00:03:19,014
+entrée numérique.
+
+46
+00:03:19,014 --> 00:03:21,607
+Chacune est reliée au contact d'un appareil.
+
+47
+00:03:21,607 --> 00:03:27,147
+C'est ce que la borne voit de son propre état, et c'est l'origine de nombreux codes de défaut.
+
+48
+00:03:27,747 --> 00:03:31,592
+L'entrée 1 surveille les contacteurs de sortie continue :
+
+49
+00:03:31,592 --> 00:03:32,536
+codes 3 et 33.
+
+50
+00:03:32,536 --> 00:03:35,302
+L'entrée 2 surveille le fusible continu :
+
+51
+00:03:35,302 --> 00:03:35,775
+code 4.
+
+52
+00:03:35,775 --> 00:03:41,509
+L'entrée 3, prévue pour un contacteur de couplage, n'est pas câblée sur cette borne :
+
+53
+00:03:41,509 --> 00:03:44,477
+les codes 41 et 42 ne s'appliquent donc pas.
+
+54
+00:03:45,077 --> 00:03:48,086
+L'entrée 5 surveille le contact de porte :
+
+55
+00:03:48,086 --> 00:03:49,161
+codes 32 et 44.
+
+56
+00:03:49,161 --> 00:03:53,962
+L'entrée 7 surveille le contact auxiliaire du contacteur d'entrée :
+
+57
+00:03:53,962 --> 00:03:55,037
+codes 38 et 39.
+
+58
+00:03:55,037 --> 00:04:01,701
+L'entrée 8 surveille le parafoudre, l'entrée 9 le contact auxiliaire de Q F 1, et l'entrée 10
+
+59
+00:04:01,701 --> 00:04:02,991
+l'arrêt d'urgence.
+
+60
+00:04:03,591 --> 00:04:06,816
+La carte alternative A N 3 a ses propres entrées.
+
+61
+00:04:06,816 --> 00:04:13,332
+L'entrée 1 lit le contact auxiliaire de Q F 2, ce qui permet à la borne de savoir si ce disjoncteur
+
+62
+00:04:13,332 --> 00:04:14,056
+est ouvert.
+
+63
+00:04:14,056 --> 00:04:17,808
+L'entrée 2 lit le contact auxiliaire du contacteur K M 3.
+
+64
+00:04:17,808 --> 00:04:22,283
+L'entrée 4 lit l'arrêt d'urgence, et l'entrée 5 le contact de porte.
+
+65
+00:04:22,883 --> 00:04:29,559
+C'est aussi cette carte qui génère le signal pilote et lit le contact de proximité du pistolet Type 2.
+
+66
+00:04:30,159 --> 00:04:35,765
+Voici la nomenclature des appareils de puissance, telle que relevée sur les étiquettes.
+
+67
+00:04:35,765 --> 00:04:37,956
+Q F 1 est le Nader de 630 ampères.
+
+68
+00:04:37,956 --> 00:04:42,982
+Q F 2 et Q F 5 sont des disjoncteurs modulaires Nader, de 63 et de 32 ampères.
+
+69
+00:04:42,982 --> 00:04:49,233
+Q F 3 et Q F 4 sont de marque Aoelec et portent tous deux un bouton de test marqué Test Monthly :
+
+70
+00:04:49,233 --> 00:04:51,939
+le fabricant demande donc un test mensuel.
+
+71
+00:04:52,539 --> 00:04:59,542
+Les contacteurs d'entrée K M 1 et K M 2 sont des Zhaozheng de 450 et 150 ampères, avec une bobine
+
+72
+00:04:59,542 --> 00:05:03,801
+en 220 volts alternatif et un bloc de contacts auxiliaires.
+
+73
+00:05:03,801 --> 00:05:11,742
+Le contacteur K M 3 de la branche alternative est un contacteur modulaire Aoelec à quatre pôles de 40 ampères.
+
+74
+00:05:12,342 --> 00:05:18,846
+Les relais K A sont des relais Shenler à bobine 12 volts continus, avec une LED témoin et un bouton
+
+75
+00:05:18,846 --> 00:05:19,832
+de test manuel.
+
+76
+00:05:19,832 --> 00:05:22,657
+K A 1 et K A 2 commandent les ventilateurs.
+
+77
+00:05:22,657 --> 00:05:28,176
+K A 3, K A 4 et K A 5 commandent les bobines des contacteurs K M 1, K M 2 et K M 3 :
+
+78
+00:05:28,176 --> 00:05:32,184
+une LED allumée signifie qu'un ordre de fermeture est envoyé.
+
+79
+00:05:32,784 --> 00:05:33,415
+Attention :
+
+80
+00:05:33,415 --> 00:05:38,697
+ne jamais actionner le bouton de test manuel de ces relais sous tension, car il fermerait un
+
+81
+00:05:38,697 --> 00:05:40,075
+contacteur de puissance.
+
+82
+00:05:40,675 --> 00:05:44,587
+Les alimentations U P 1 et U P 2 sont des Delta 12 volts.
+
+83
+00:05:44,587 --> 00:05:51,106
+Leur voyant vert indique que la sortie est présente, et on peut mesurer 12 volts continus entre
+
+84
+00:05:51,106 --> 00:05:52,959
+leurs bornes plus et moins.
+
+85
+00:05:52,959 --> 00:05:58,793
+Enfin, les borniers X 10 et X 1 regroupent les signaux des pistolets Type 2 et CCS2 :
+
+86
+00:05:58,793 --> 00:06:03,871
+c'est là qu'on repère le fil pilote lors d'un diagnostic de défaut pilote.
+
+87
+00:06:04,471 --> 00:06:08,057
+En haut de l'armoire se trouvent les barres de sortie continue.
+
+88
+00:06:08,057 --> 00:06:11,016
+On distingue clairement la répartition des modules :
+
+89
+00:06:11,016 --> 00:06:16,537
+la paire de gauche reçoit huit câbles par barre, pour le CCS2, la paire de droite deux câbles par
+
+90
+00:06:16,537 --> 00:06:17,846
+barre, pour le Chadémo.
+
+91
+00:06:18,446 --> 00:06:24,696
+On y trouve les fusibles continus à voyant F U 11 et F U 21, les shunts de mesure R S 1 et R S 2,
+
+92
+00:06:24,696 --> 00:06:30,753
+et les contacteurs de sortie K 11, K 12, K 21 et K 22, qui connectent le plus et le moins vers
+
+93
+00:06:30,753 --> 00:06:31,784
+chaque pistolet.
+
+94
+00:06:31,784 --> 00:06:35,908
+Ce sont ces contacteurs qui s'ouvrent à la fin de chaque charge.
+
+95
+00:06:35,908 --> 00:06:39,065
+Des contacts collés provoquent les codes 3 et 33.
+
+96
+00:06:39,665 --> 00:06:44,806
+La face intérieure de la porte porte une partie importante de l'électronique.
+
+97
+00:06:44,806 --> 00:06:50,747
+En haut à droite, le boîtier étiqueté Log collection box, avec ses voyants Power et Run :
+
+98
+00:06:50,747 --> 00:06:52,149
+c'est le boîtier R Z.
+
+99
+00:06:52,149 --> 00:06:58,892
+En haut à gauche, le T C U, avec ses ports de débogage, réseau, U S B, son modem 4 G et sa carte SIM.
+
+100
+00:06:58,892 --> 00:07:02,363
+Au centre, l'écran, et dessous le lecteur de cartes.
+
+101
+00:07:02,963 --> 00:07:06,229
+Les voyants de façade sont repérés L A 1 à L A 5 :
+
+102
+00:07:06,229 --> 00:07:12,697
+L A 1 vert pour sous tension, L A 2 à L A 4 rouges pour la charge de chacun des trois pistolets, et
+
+103
+00:07:12,697 --> 00:07:14,461
+L A 5 jaune pour le défaut.
+
+104
+00:07:14,461 --> 00:07:18,903
+Enfin, le contact de porte S 1 est un micro-interrupteur à poussoir.
+
+105
+00:07:19,504 --> 00:07:25,519
+Les voyants du T C U, du boîtier R Z et les afficheurs des modules ne sont pas encore documentés
+
+106
+00:07:25,519 --> 00:07:26,834
+par le constructeur :
+
+107
+00:07:26,834 --> 00:07:31,659
+les photos d'une borne en bon état servent de référence, sans interprétation.
+
+108
+00:07:32,259 --> 00:07:35,797
+Pour compléter, voici les références des cartes.
+
+109
+00:07:35,797 --> 00:07:39,850
+Les deux C C U sont identiques, de référence A N D C 5.
+
+110
+00:07:39,850 --> 00:07:42,798
+La carte alternative est une A N A C 09.
+
+111
+00:07:42,798 --> 00:07:46,630
+Le convertisseur de protocole est un G Q E V S E 32.
+
+112
+00:07:46,630 --> 00:07:49,430
+Le lecteur de cartes est repéré F C R.
+
+113
+00:07:50,030 --> 00:07:55,023
+Le schéma prévoit aussi un terminal de paiement par carte bancaire, repéré Z F.
+
+114
+00:07:55,023 --> 00:07:59,889
+Il est optionnel et le paiement par carte bancaire n'est pas activé pour S D.
+
+115
+00:07:59,889 --> 00:08:06,461
+Les boîtiers blancs à borniers fixés sur les parois contiennent les cartes A N 1, A N 2, A N 3 et A X 1.
+
+116
+00:08:06,461 --> 00:08:10,568
+Leur affectation boîtier par boîtier reste à confirmer sur place.
+
+117
+00:08:11,168 --> 00:08:11,949
+Récapitulons.
+
+118
+00:08:11,949 --> 00:08:16,575
+Le repère d'un fil désigne l'appareil et la borne situés à l'autre extrémité.
+
+119
+00:08:16,575 --> 00:08:18,618
+Le symbole final donne la section.
+
+120
+00:08:18,618 --> 00:08:21,081
+Les couleurs de phases sont spécifiques :
+
+121
+00:08:21,081 --> 00:08:22,283
+on vérifie toujours.
+
+122
+00:08:22,283 --> 00:08:28,230
+Les entrées de surveillance des cartes sont à l'origine des codes de défaut équipement, et l'entrée
+
+123
+00:08:28,230 --> 00:08:31,654
+3 n'étant pas câblée, les codes 41 et 42 sont sans objet.
+
+124
+00:08:31,654 --> 00:08:36,641
+Et on n'actionne jamais les boutons de test des relais de contacteurs sous tension.
+
+125
+00:08:37,241 --> 00:08:42,546
+Dans la prochaine vidéo, nous suivrons pas à pas une charge en courant continu, en associant chaque
+
+126
+00:08:42,546 --> 00:08:44,636
+étape aux codes qui peuvent apparaître.
+

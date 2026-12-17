@@ -1,0 +1,588 @@
+1
+00:00:00,000 --> 00:00:01,997
+Connaître les codes ne suffit pas :
+
+2
+00:00:01,997 --> 00:00:03,139
+il faut une méthode.
+
+3
+00:00:03,139 --> 00:00:08,675
+Un technicien qui suit toujours la même démarche diagnostique plus vite, ne saute aucune étape de
+
+4
+00:00:08,675 --> 00:00:11,528
+sécurité, et ne remplace pas des pièces au hasard.
+
+5
+00:00:12,128 --> 00:00:18,862
+Cette vidéo présente la méthode de diagnostic en sept étapes, puis cinq arbres de décision, un par symptôme :
+
+6
+00:00:18,862 --> 00:00:24,917
+borne éteinte, voyant jaune avec un code, charge qui ne démarre pas, charge qui s'arrête en cours,
+
+7
+00:00:24,917 --> 00:00:27,079
+et puissance plus faible que prévu.
+
+8
+00:00:27,079 --> 00:00:32,701
+Le cas de la borne hors ligne fait l'objet d'un arbre spécifique, présenté dans la série D.
+
+9
+00:00:33,301 --> 00:00:35,519
+Voici la méthode en sept étapes.
+
+10
+00:00:35,519 --> 00:00:40,648
+Observer, identifier, sécuriser, diagnostiquer, réparer, tester, clôturer.
+
+11
+00:00:40,648 --> 00:00:43,628
+Ces sept verbes doivent devenir un réflexe.
+
+12
+00:00:43,628 --> 00:00:44,667
+Détaillons-les.
+
+13
+00:00:45,267 --> 00:00:46,794
+Première étape, observer.
+
+14
+00:00:46,794 --> 00:00:52,534
+On regarde les voyants, on lit le message et le code à l'écran, et on consulte le statut de la
+
+15
+00:00:52,534 --> 00:00:53,755
+borne dans eRiparto.
+
+16
+00:00:53,755 --> 00:00:56,320
+On ne touche à rien avant d'avoir observé.
+
+17
+00:00:56,920 --> 00:00:58,552
+Deuxième étape, identifier.
+
+18
+00:00:58,552 --> 00:01:04,414
+On note le code, sa famille et sa base, et on photographie l'écran, comme nous l'avons vu dans la
+
+19
+00:01:04,414 --> 00:01:06,347
+vidéo sur les familles de codes.
+
+20
+00:01:06,947 --> 00:01:08,821
+Troisième étape, sécuriser.
+
+21
+00:01:08,821 --> 00:01:16,110
+Si la situation l'exige, on appuie sur l'arrêt d'urgence ou on passe la borne indisponible dans eRiparto.
+
+22
+00:01:16,110 --> 00:01:19,858
+Et si l'on doit ouvrir l'armoire, on consigne d'abord.
+
+23
+00:01:20,458 --> 00:01:26,333
+Quatrième étape, diagnostiquer, à l'aide de l'arbre correspondant au symptôme et des tables de codes.
+
+24
+00:01:26,333 --> 00:01:31,336
+Cinquième étape, réparer, mais uniquement dans la limite de son niveau de maintenance.
+
+25
+00:01:31,936 --> 00:01:33,454
+Sixième étape, tester.
+
+26
+00:01:33,454 --> 00:01:40,215
+On utilise le menu Charge Test du mode administrateur de la borne, on vérifie le retour disponible
+
+27
+00:01:40,215 --> 00:01:45,044
+dans eRiparto et, si possible, on réalise une vraie session de charge.
+
+28
+00:01:45,644 --> 00:01:47,287
+Septième étape, clôturer :
+
+29
+00:01:47,287 --> 00:01:53,482
+on remplit la fiche d'intervention, on met à jour eRiparto, et si le problème n'est pas résolu, on
+
+30
+00:01:53,482 --> 00:01:55,315
+escalade au niveau supérieur.
+
+31
+00:01:55,915 --> 00:01:57,088
+Premier symptôme :
+
+32
+00:01:57,088 --> 00:01:59,824
+l'écran est éteint, la borne semble morte.
+
+33
+00:01:59,824 --> 00:02:03,929
+On vérifie d'abord la présence de tension au départ du T G B T.
+
+34
+00:02:03,929 --> 00:02:09,336
+S'il n'y en a pas, le problème vient du réseau ou du départ amont, pas de la borne.
+
+35
+00:02:09,936 --> 00:02:13,137
+Si la tension est présente, on vérifie Q F 4.
+
+36
+00:02:13,137 --> 00:02:16,623
+Rappelez-vous, Q F 4 alimente toute la commande :
+
+37
+00:02:16,623 --> 00:02:19,184
+alimentations, cartes, T C U, écran.
+
+38
+00:02:19,184 --> 00:02:25,870
+S'il est ouvert, on recherche la cause, par exemple un défaut d'isolement sur les auxiliaires,
+
+39
+00:02:25,870 --> 00:02:27,293
+avant de le réarmer.
+
+40
+00:02:27,893 --> 00:02:34,077
+Si Q F 4 est fermé mais que les voyants verts des alimentations 12 volts sont éteints, c'est une
+
+41
+00:02:34,077 --> 00:02:36,139
+alimentation en défaut, code 40.
+
+42
+00:02:36,139 --> 00:02:38,394
+On vérifie aussi l'arrêt d'urgence.
+
+43
+00:02:38,394 --> 00:02:42,452
+Si la borne reste éteinte malgré tout, on escalade au niveau 2.
+
+44
+00:02:43,052 --> 00:02:44,145
+Deuxième symptôme :
+
+45
+00:02:44,145 --> 00:02:48,285
+la borne est allumée, le voyant jaune est allumé et un code est affiché.
+
+46
+00:02:48,285 --> 00:02:52,827
+On lit le code et on détermine sa famille, en se méfiant des pièges de lecture.
+
+47
+00:02:52,827 --> 00:02:55,242
+Puis on applique la table correspondante :
+
+48
+00:02:55,242 --> 00:03:01,280
+celle des raisons d'échec et d'arrêt pour la famille A, celle des défauts d'équipement pour la famille B.
+
+49
+00:03:01,880 --> 00:03:06,646
+On réalise l'action corrective uniquement si elle relève de son niveau.
+
+50
+00:03:06,646 --> 00:03:12,956
+Et si le code ne figure dans aucune table, comme le code 71 observé sur la borne d'atelier, on
+
+51
+00:03:12,956 --> 00:03:17,588
+photographie l'écran, on extrait les logs et on escalade au niveau 3.
+
+52
+00:03:18,188 --> 00:03:20,843
+Troisième symptôme, le plus fréquent :
+
+53
+00:03:20,843 --> 00:03:22,590
+la charge ne démarre pas.
+
+54
+00:03:22,590 --> 00:03:23,918
+Première question :
+
+55
+00:03:23,918 --> 00:03:25,804
+la carte est-elle refusée ?
+
+56
+00:03:25,804 --> 00:03:33,351
+On vérifie dans eRiparto que la carte est enregistrée, acceptée, non expirée et que son solde est suffisant.
+
+57
+00:03:33,951 --> 00:03:35,148
+Deuxième question :
+
+58
+00:03:35,148 --> 00:03:38,676
+la borne est-elle hors ligne, avec les codes 63 ou C 7 ?
+
+59
+00:03:38,676 --> 00:03:41,512
+On suit alors l'arbre de la borne hors ligne.
+
+60
+00:03:41,512 --> 00:03:42,772
+Troisième question :
+
+61
+00:03:42,772 --> 00:03:45,670
+est-ce un échec de dialogue avec le véhicule ?
+
+62
+00:03:45,670 --> 00:03:49,262
+On rebranche fermement, puis on essaie un autre véhicule.
+
+63
+00:03:49,262 --> 00:03:53,421
+Si l'autre véhicule charge, le problème vient du premier véhicule.
+
+64
+00:03:53,421 --> 00:03:59,028
+Sinon, on vérifie le pistolet et l'alimentation auxiliaire, puis on escalade au niveau 2.
+
+65
+00:03:59,628 --> 00:04:00,800
+Quatrième question :
+
+66
+00:04:00,800 --> 00:04:02,559
+est-ce un défaut d'isolement ?
+
+67
+00:04:02,559 --> 00:04:04,669
+On n'insiste pas, c'est le niveau 2.
+
+68
+00:04:04,669 --> 00:04:05,841
+Cinquième question :
+
+69
+00:04:05,841 --> 00:04:07,482
+est-ce un défaut de verrou ?
+
+70
+00:04:07,482 --> 00:04:11,819
+On contrôle que le pistolet est bien inséré, puis on escalade au niveau 2.
+
+71
+00:04:12,419 --> 00:04:14,085
+Une astuce très efficace :
+
+72
+00:04:14,085 --> 00:04:15,943
+le test du deuxième véhicule.
+
+73
+00:04:15,943 --> 00:04:22,542
+Si le même pistolet charge normalement un autre véhicule, le problème est du côté du premier véhicule :
+
+74
+00:04:22,542 --> 00:04:24,976
+sa batterie, sa prise ou son logiciel.
+
+75
+00:04:24,976 --> 00:04:29,205
+Si aucun véhicule ne charge, le problème est du côté de la borne :
+
+76
+00:04:29,205 --> 00:04:33,305
+pistolet, alimentation auxiliaire ou convertisseur de protocole.
+
+77
+00:04:33,905 --> 00:04:38,078
+On peut aussi essayer l'autre pistolet continu, si le véhicule le permet.
+
+78
+00:04:38,078 --> 00:04:43,623
+Comme les deux groupes sont indépendants, cela permet d'isoler le pistolet ou le groupe en cause.
+
+79
+00:04:44,223 --> 00:04:45,359
+Quatrième symptôme :
+
+80
+00:04:45,359 --> 00:04:47,462
+la charge s'arrête en cours de route.
+
+81
+00:04:47,462 --> 00:04:50,701
+On classe d'abord la raison d'arrêt en quatre catégories.
+
+82
+00:04:51,301 --> 00:04:52,520
+Les arrêts normaux :
+
+83
+00:04:52,520 --> 00:04:58,796
+par l'usager, par l'application, cible atteinte, solde épuisé, ou fin normale demandée par la batterie.
+
+84
+00:04:58,796 --> 00:05:02,818
+Il n'y a rien à réparer, il faut simplement l'expliquer au client.
+
+85
+00:05:03,418 --> 00:05:05,093
+Les arrêts côté véhicule :
+
+86
+00:05:05,093 --> 00:05:09,730
+pistolet retiré, défaut ou arrêt anormal du B M S, ou refus du véhicule.
+
+87
+00:05:09,730 --> 00:05:11,984
+Les arrêts côté réseau électrique :
+
+88
+00:05:11,984 --> 00:05:16,879
+perte d'alimentation, ou tension d'entrée hors plage, à vérifier au T G B T.
+
+89
+00:05:16,879 --> 00:05:18,940
+Et enfin les arrêts côté borne :
+
+90
+00:05:18,940 --> 00:05:22,676
+surchauffe du pistolet ou de la borne, défaut d'un module.
+
+91
+00:05:22,676 --> 00:05:26,476
+Seuls ces derniers demandent une intervention sur la borne.
+
+92
+00:05:27,076 --> 00:05:28,365
+Cinquième symptôme :
+
+93
+00:05:28,365 --> 00:05:30,878
+la puissance est plus faible que prévu.
+
+94
+00:05:30,878 --> 00:05:33,456
+On vérifie d'abord les causes normales :
+
+95
+00:05:33,456 --> 00:05:39,836
+niveau de charge au-delà de 80 pour cent, véhicule de 400 volts limité vers 100 kilowatts, chargeur
+
+96
+00:05:39,836 --> 00:05:42,865
+embarqué limité en alternatif, batterie froide.
+
+97
+00:05:43,465 --> 00:05:46,064
+Puis on cherche les causes côté borne :
+
+98
+00:05:46,064 --> 00:05:52,260
+un module isolé, avec un code 20 à 30, une réduction de puissance thermique due à des filtres
+
+99
+00:05:52,260 --> 00:05:56,724
+encrassés, ou une limitation de puissance programmée dans eRiparto.
+
+100
+00:05:57,324 --> 00:06:03,808
+Retenez enfin qu'une charge en cours sur un autre pistolet n'explique pas une baisse de puissance.
+
+101
+00:06:03,808 --> 00:06:09,631
+Selon SAIEG, chaque pistolet conserve sa puissance maximale en fonctionnement simultané.
+
+102
+00:06:10,231 --> 00:06:12,300
+Prenons le cas d'un module isolé.
+
+103
+00:06:12,300 --> 00:06:18,321
+Sur le groupe CCS2, la perte d'un module sur huit fait passer la puissance maximale de 240 à 210
+
+104
+00:06:18,321 --> 00:06:20,829
+kilowatts, soit 12,5 pour cent de moins.
+
+105
+00:06:20,829 --> 00:06:26,850
+En pratique, l'usager ne voit généralement rien, car son véhicule est de toute façon limité vers
+
+106
+00:06:26,850 --> 00:06:31,930
+100 kilowatts s'il est en 400 volts, ou vers 200 kilowatts s'il est en 800 volts.
+
+107
+00:06:32,530 --> 00:06:39,010
+Sur le groupe Chadémo, en revanche, la perte d'un module sur deux divise la puissance par deux :
+
+108
+00:06:39,010 --> 00:06:40,427
+de 60 à 30 kilowatts.
+
+109
+00:06:40,427 --> 00:06:47,042
+Un véhicule de 400 volts passe d'environ 50 à 30 kilowatts, et l'usager le remarque immédiatement.
+
+110
+00:06:47,642 --> 00:06:50,493
+D'où ce message pour les superviseurs :
+
+111
+00:06:50,493 --> 00:06:54,515
+un module en défaut sur le CCS2 passe souvent inaperçu.
+
+112
+00:06:54,515 --> 00:07:01,168
+Surveillez les codes 20 à 30 dans eRiparto, même quand la borne semble charger normalement.
+
+113
+00:07:01,768 --> 00:07:03,626
+Déroulons un exemple complet.
+
+114
+00:07:03,626 --> 00:07:06,637
+Un client signale que la borne refuse sa carte.
+
+115
+00:07:06,637 --> 00:07:07,278
+Observer :
+
+116
+00:07:07,278 --> 00:07:13,877
+le voyant vert est allumé, aucun code de défaut n'est affiché, et la borne est connectée dans eRiparto.
+
+117
+00:07:13,877 --> 00:07:14,646
+Identifier :
+
+118
+00:07:14,646 --> 00:07:19,067
+il s'agit d'un refus d'authentification, pas d'une panne de la borne.
+
+119
+00:07:19,667 --> 00:07:20,578
+Diagnostiquer :
+
+120
+00:07:20,578 --> 00:07:24,040
+dans eRiparto, on recherche la carte par son identifiant.
+
+121
+00:07:24,040 --> 00:07:29,204
+On constate qu'elle est au statut bloqué, par exemple après une déclaration de perte.
+
+122
+00:07:29,204 --> 00:07:31,876
+Ce n'est pas au technicien de la débloquer :
+
+123
+00:07:31,876 --> 00:07:34,124
+on oriente le client vers son agence.
+
+124
+00:07:34,124 --> 00:07:36,797
+Enfin, on clôture en traçant l'intervention.
+
+125
+00:07:36,797 --> 00:07:40,198
+Aucune pièce n'a été remplacée, aucune armoire ouverte :
+
+126
+00:07:40,198 --> 00:07:43,479
+la méthode a permis un diagnostic en quelques minutes.
+
+127
+00:07:44,079 --> 00:07:45,189
+Deuxième exemple.
+
+128
+00:07:45,189 --> 00:07:49,500
+Un client se plaint que sa charge Chadémo plafonne à 30 kilowatts.
+
+129
+00:07:49,500 --> 00:07:50,153
+Observer :
+
+130
+00:07:50,153 --> 00:07:52,570
+la charge fonctionne, mais lentement.
+
+131
+00:07:52,570 --> 00:07:53,354
+Identifier :
+
+132
+00:07:53,354 --> 00:07:58,580
+dans l'historique, on trouve un code de défaut de module, dans la plage 20 à 30.
+
+133
+00:07:59,180 --> 00:07:59,878
+Sécuriser :
+
+134
+00:07:59,878 --> 00:08:06,859
+selon la politique de S D, on maintient le connecteur en service en mode dégradé, ou on le passe hors service.
+
+135
+00:08:06,859 --> 00:08:07,811
+Diagnostiquer :
+
+136
+00:08:07,811 --> 00:08:11,682
+l'un des deux modules du Chadémo, A U 9 ou A U 10, est isolé.
+
+137
+00:08:11,682 --> 00:08:17,902
+Comme le remplacement d'un module relève du niveau 2, on escalade, en joignant la photo de l'écran
+
+138
+00:08:17,902 --> 00:08:19,044
+et le code relevé.
+
+139
+00:08:19,644 --> 00:08:20,528
+Récapitulons.
+
+140
+00:08:20,528 --> 00:08:22,771
+La méthode tient en sept verbes :
+
+141
+00:08:22,771 --> 00:08:27,800
+observer, identifier, sécuriser, diagnostiquer, réparer, tester, clôturer.
+
+142
+00:08:27,800 --> 00:08:34,257
+Pour une borne morte, on remonte du T G B T vers Q F 4, les alimentations et l'arrêt d'urgence.
+
+143
+00:08:34,257 --> 00:08:41,462
+Pour une charge qui ne démarre pas, on vérifie la carte, le réseau, le véhicule, l'isolement et le verrou.
+
+144
+00:08:41,462 --> 00:08:44,996
+Pour un arrêt en cours, on classe la raison d'arrêt.
+
+145
+00:08:44,996 --> 00:08:49,482
+Pour une puissance faible, on élimine d'abord les causes normales.
+
+146
+00:08:50,082 --> 00:08:55,159
+Dans la prochaine vidéo, nous mettrons cette méthode en pratique avec les huit scénarios de pannes
+
+147
+00:08:55,159 --> 00:08:57,025
+simulées utilisés pour l'évaluation.
+

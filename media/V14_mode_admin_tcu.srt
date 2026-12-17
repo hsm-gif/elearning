@@ -1,0 +1,472 @@
+1
+00:00:00,000 --> 00:00:06,447
+Bienvenue dans la série D, consacrée au paramétrage, à la communication et à la mise en service.
+
+2
+00:00:06,447 --> 00:00:12,962
+Cette vidéo présente le mode administrateur de l'écran de la borne, puis le paramétrage du T C U,
+
+3
+00:00:12,962 --> 00:00:19,678
+l'unité qui gère l'écran, les cartes, le comptage, la facturation et la communication avec eRiparto.
+
+4
+00:00:20,278 --> 00:00:21,810
+Un avertissement d'emblée :
+
+5
+00:00:21,810 --> 00:00:26,406
+un mauvais paramètre peut mettre la borne hors service ou fausser la facturation.
+
+6
+00:00:26,406 --> 00:00:32,024
+Ne modifiez que les paramètres que votre rôle vous autorise à modifier, et notez toujours la valeur
+
+7
+00:00:32,024 --> 00:00:33,839
+d'origine avant tout changement.
+
+8
+00:00:33,839 --> 00:00:38,889
+Le périmètre de paramétrage autorisé pour chaque profil reste à définir par SAIEG et S D.
+
+9
+00:00:39,489 --> 00:00:45,354
+Pour accéder au mode administrateur, on touche le logo SAIEG, en haut à gauche de l'écran d'accueil.
+
+10
+00:00:45,354 --> 00:00:49,987
+Attention, une ancienne version de la fiche technique parlait d'une zone vide :
+
+11
+00:00:49,987 --> 00:00:54,327
+depuis une mise à jour du logiciel, c'est bien le logo qu'il faut toucher.
+
+12
+00:00:54,927 --> 00:01:00,281
+L'écran Admin passcode apparaît, avec un clavier numérique, une touche pour effacer, une touche OK
+
+13
+00:01:00,281 --> 00:01:02,358
+et un bouton pour revenir à l'accueil.
+
+14
+00:01:02,358 --> 00:01:08,313
+Le nombre affiché en haut à droite est probablement un compte à rebours avant retour automatique à l'accueil.
+
+15
+00:01:08,913 --> 00:01:12,353
+Le mot de passe n'apparaît dans aucun support de formation.
+
+16
+00:01:12,353 --> 00:01:14,976
+Il est remis séparément, de façon nominative.
+
+17
+00:01:14,976 --> 00:01:19,290
+Et le mot de passe par défaut doit être changé lors de la mise en service.
+
+18
+00:01:19,290 --> 00:01:25,353
+On ne sait pas encore s'il existe un seul niveau de mot de passe ou plusieurs niveaux selon les profils.
+
+19
+00:01:25,953 --> 00:01:29,829
+Une fois le mot de passe saisi, six menus sont disponibles.
+
+20
+00:01:29,829 --> 00:01:35,611
+Charge Test permet de lancer une charge de test, utilisée pour valider une intervention.
+
+21
+00:01:35,611 --> 00:01:40,407
+Settings donne accès aux paramètres du T C U, des C C U et des pistolets.
+
+22
+00:01:41,007 --> 00:01:47,228
+Set Rate permet de régler des tarifs locaux par plages horaires, appelées Sharp, Peak, Flat et
+
+23
+00:01:47,228 --> 00:01:51,066
+Valley, c'est-à-dire pointe aiguë, pointe, plein et creux.
+
+24
+00:01:51,066 --> 00:01:56,162
+Language permet de choisir la langue de l'écran, dont le français et l'arabe.
+
+25
+00:01:56,162 --> 00:02:00,133
+CCU Info affiche les informations et les versions des C C U.
+
+26
+00:02:00,133 --> 00:02:03,508
+Toolbox, enfin, regroupe les outils de maintenance.
+
+27
+00:02:04,108 --> 00:02:06,899
+La boîte à outils regroupe sept fonctions :
+
+28
+00:02:06,899 --> 00:02:13,131
+le changement du mot de passe, le redémarrage du système, la calibration de l'heure, l'accès aux
+
+29
+00:02:13,131 --> 00:02:19,557
+logs hors ligne, les informations sur la connexion 4 G, dont le niveau de signal, la mise à jour du
+
+30
+00:02:19,557 --> 00:02:21,894
+C C U, et la réinitialisation usine.
+
+31
+00:02:22,494 --> 00:02:25,114
+Les deux dernières fonctions sont sensibles :
+
+32
+00:02:25,114 --> 00:02:31,517
+une réinitialisation usine efface tout le paramétrage, et une mise à jour mal faite peut immobiliser la borne.
+
+33
+00:02:31,517 --> 00:02:34,835
+Elles sont réservées au niveau 3, sur procédure de SAIEG.
+
+34
+00:02:35,435 --> 00:02:38,093
+L'heure de la borne est un réglage critique.
+
+35
+00:02:38,093 --> 00:02:43,468
+Les tarifs par plages horaires, l'horodatage des sessions et celui des logs en dépendent.
+
+36
+00:02:43,468 --> 00:02:49,387
+Sur la borne d'atelier, l'horloge avait environ sept heures d'avance, car elle était réglée sur le
+
+37
+00:02:49,387 --> 00:02:51,562
+fuseau horaire de l'usine, en Chine.
+
+38
+00:02:52,162 --> 00:02:58,111
+On règle l'heure par la calibration de la boîte à outils, et le décalage horaire par le paramètre
+
+39
+00:02:58,111 --> 00:03:00,625
+timezone time offset, exprimé en minutes.
+
+40
+00:03:00,625 --> 00:03:06,145
+Pour l'Algérie, à plus une heure du temps universel et sans heure d'été, la valeur est 60.
+
+41
+00:03:06,145 --> 00:03:10,622
+Vérifiez la date et l'heure affichées en haut de l'écran à chaque visite.
+
+42
+00:03:11,222 --> 00:03:16,101
+Le paramétrage du T C U, appelé tcu param config, comporte six pages.
+
+43
+00:03:16,101 --> 00:03:20,061
+La page 1 regroupe l'identité, le comptage et le réseau.
+
+44
+00:03:20,061 --> 00:03:24,091
+La page 2 le lecteur de cartes, le matériel et le marché.
+
+45
+00:03:24,091 --> 00:03:27,768
+La page 3 les fonctions de charge et le redémarrage.
+
+46
+00:03:27,768 --> 00:03:32,577
+La page 4 la localisation, l'alimentation auxiliaire et le débogage.
+
+47
+00:03:32,577 --> 00:03:36,678
+La page 5 le contrôle de puissance, les logs et la caméra.
+
+48
+00:03:36,678 --> 00:03:39,790
+La page 6 les options réseau et d'affichage.
+
+49
+00:03:39,790 --> 00:03:43,184
+Voyons les paramètres essentiels de chaque page.
+
+50
+00:03:43,784 --> 00:03:46,792
+La page 1 contient les paramètres les plus importants.
+
+51
+00:03:46,792 --> 00:03:48,686
+Pile No est le numéro de la borne.
+
+52
+00:03:48,686 --> 00:03:52,641
+C'est aussi l'identifiant sous lequel la borne se présente à eRiparto :
+
+53
+00:03:52,641 --> 00:03:56,930
+il doit être strictement identique au nom logique déclaré dans la plateforme.
+
+54
+00:03:56,930 --> 00:03:59,102
+Gun number est le nombre de pistolets :
+
+55
+00:03:59,102 --> 00:03:59,214
+3.
+
+56
+00:03:59,814 --> 00:04:04,359
+Meter scale est le rapport du transformateur de mesure, 1 s'il n'y en a pas.
+
+57
+00:04:04,359 --> 00:04:07,050
+Meter protocol est le protocole du compteur :
+
+58
+00:04:07,050 --> 00:04:12,911
+la valeur standard est 2, mais elle doit correspondre aux compteurs réellement installés, sinon le
+
+59
+00:04:12,911 --> 00:04:13,928
+code 66 apparaît.
+
+60
+00:04:13,928 --> 00:04:17,995
+La valeur exacte pour les compteurs Acrel du parc reste à confirmer.
+
+61
+00:04:18,595 --> 00:04:25,310
+Server URL est l'adresse du serveur O C P P, fournie par l'administrateur de la plateforme.
+
+62
+00:04:25,310 --> 00:04:28,704
+Protocol type doit valoir 5, pour O C P P 1.6.
+
+63
+00:04:28,704 --> 00:04:31,360
+Enfin, network choisit l'interface :
+
+64
+00:04:31,360 --> 00:04:38,518
+0 pour Ethernet, 1 pour la 4 G, avec l'adresse I P, le masque, la passerelle et le serveur D N S.
+
+65
+00:04:39,118 --> 00:04:42,661
+La page 2 configure le lecteur de cartes et le matériel.
+
+66
+00:04:42,661 --> 00:04:45,066
+Card type définit le type de carte lu.
+
+67
+00:04:45,066 --> 00:04:51,204
+La fiche technique cite les cartes DESFire, valeur 4, alors que la procédure d'enregistrement des
+
+68
+00:04:51,204 --> 00:04:56,077
+cartes dans eRiparto repose sur la lecture de l'identifiant unique, valeur 5.
+
+69
+00:04:56,077 --> 00:04:59,621
+La valeur retenue pour le parc de S D reste à confirmer.
+
+70
+00:05:00,221 --> 00:05:06,947
+Reader port indique le port série du lecteur, debug level le niveau de détail des logs, 4 par défaut.
+
+71
+00:05:06,947 --> 00:05:09,344
+Pile type définit le type de borne :
+
+72
+00:05:09,344 --> 00:05:13,739
+2 pour une borne alternative et continue intégrée, comme la nôtre.
+
+73
+00:05:13,739 --> 00:05:15,803
+Market type définit le marché :
+
+74
+00:05:15,803 --> 00:05:17,668
+Chine, États-Unis ou Europe.
+
+75
+00:05:17,668 --> 00:05:22,396
+La valeur à appliquer pour S D, probablement Europe, reste à confirmer.
+
+76
+00:05:22,996 --> 00:05:25,578
+La page 3 regroupe les fonctions de charge.
+
+77
+00:05:25,578 --> 00:05:31,463
+On y trouve la charge par identification du véhicule, la charge en parallèle sur plusieurs unités,
+
+78
+00:05:31,463 --> 00:05:37,408
+la charge jusqu'à un niveau de batterie cible, la charge hors connexion, et le pilotage intelligent
+
+79
+00:05:37,408 --> 00:05:40,411
+qui permet à la plateforme d'ajuster la puissance.
+
+80
+00:05:41,011 --> 00:05:46,913
+On y règle aussi l'économiseur d'écran et le redémarrage périodique automatique, avec un intervalle
+
+81
+00:05:46,913 --> 00:05:47,688
+de 24 heures.
+
+82
+00:05:47,688 --> 00:05:51,325
+Ces fonctions ne se modifient pas sans instruction de SAIEG :
+
+83
+00:05:51,325 --> 00:05:56,452
+la charge hors connexion, par exemple, a des conséquences directes sur la facturation.
+
+84
+00:05:57,052 --> 00:05:59,786
+La page 4 contient le symbole monétaire :
+
+85
+00:05:59,786 --> 00:06:03,119
+la valeur 6 correspond à l'Algérie, avec le dinar.
+
+86
+00:06:03,119 --> 00:06:09,720
+On y trouve aussi l'activation du G P S, l'alimentation auxiliaire fournie au B M S du véhicule, en
+
+87
+00:06:09,720 --> 00:06:15,853
+12 ou 24 volts, des options de charge, le guidage vocal, et plusieurs paramètres réservés au
+
+88
+00:06:15,853 --> 00:06:21,654
+constructeur, comme l'adresse de débogage, le type de logo ou le numéro de fabrication.
+
+89
+00:06:22,254 --> 00:06:27,119
+La page 5 concerne le contrôle de puissance externe, les logs et la caméra.
+
+90
+00:06:27,119 --> 00:06:29,909
+Le paramètre log collection doit valoir 1 :
+
+91
+00:06:29,909 --> 00:06:33,542
+il active la carte de collecte des logs, le boîtier R Z.
+
+92
+00:06:33,542 --> 00:06:39,900
+On y trouve aussi le mot de passe d'authentification H T T P de la connexion O C P P, à renseigner
+
+93
+00:06:39,900 --> 00:06:46,971
+si la plateforme l'exige, la temporisation de l'écran de veille, et la configuration d'une éventuelle caméra.
+
+94
+00:06:47,571 --> 00:06:53,149
+La page 6, enfin, contient le décalage horaire, que nous avons déjà vu, à régler sur 60.
+
+95
+00:06:53,149 --> 00:06:59,043
+On y trouve aussi la bascule automatique entre réseaux, l'affichage d'un code Q R sur l'écran
+
+96
+00:06:59,043 --> 00:07:03,987
+d'accueil, et l'attribution automatique d'adresse en filaire, appelée D H C P.
+
+97
+00:07:03,987 --> 00:07:07,853
+Ce dernier paramètre est important pour le dépannage réseau :
+
+98
+00:07:07,853 --> 00:07:11,529
+s'il est activé, l'adresse I P est fournie par le réseau ;
+
+99
+00:07:11,529 --> 00:07:14,634
+sinon, elle doit être saisie à la main en page 1.
+
+100
+00:07:15,234 --> 00:07:20,012
+Voici, pour finir, les valeurs clés d'une borne du parc de S D.
+
+101
+00:07:20,012 --> 00:07:23,803
+Pile No égal au nom logique déclaré dans eRiparto.
+
+102
+00:07:23,803 --> 00:07:25,320
+Gun number égal à 3.
+
+103
+00:07:25,320 --> 00:07:27,064
+Protocol type égal à 5.
+
+104
+00:07:27,064 --> 00:07:30,931
+Server URL égale à l'adresse O C P P de production.
+
+105
+00:07:30,931 --> 00:07:34,268
+Network à 0 ou 1 selon le mode de connexion.
+
+106
+00:07:34,268 --> 00:07:35,557
+Money symbol à 6.
+
+107
+00:07:35,557 --> 00:07:36,619
+Timezone à 60.
+
+108
+00:07:36,619 --> 00:07:38,060
+Log collection à 1.
+
+109
+00:07:38,660 --> 00:07:41,884
+Trois paramètres restent à confirmer par SAIEG :
+
+110
+00:07:41,884 --> 00:07:46,183
+le type de carte, le protocole du compteur et le type de marché.
+
+111
+00:07:46,783 --> 00:07:47,623
+Récapitulons.
+
+112
+00:07:47,623 --> 00:07:53,697
+On accède au mode administrateur en touchant le logo SAIEG, avec un mot de passe nominatif qui
+
+113
+00:07:53,697 --> 00:07:55,636
+n'apparaît dans aucun support.
+
+114
+00:07:55,636 --> 00:08:01,323
+La boîte à outils permet de régler l'heure, de redémarrer et de consulter le signal 4 G.
+
+115
+00:08:01,323 --> 00:08:06,363
+La page 1 du paramétrage porte l'identité O C P P de la borne et sa connexion.
+
+116
+00:08:06,363 --> 00:08:11,468
+Le symbole monétaire vaut 6, le décalage horaire 60, et la collecte des logs 1.
+
+117
+00:08:11,468 --> 00:08:15,668
+Et on note toujours la valeur d'origine avant toute modification.
+
+118
+00:08:16,269 --> 00:08:22,515
+Dans la prochaine vidéo, nous verrons le paramétrage des C C U et des pistolets, et la collecte des logs.
+

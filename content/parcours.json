@@ -1,0 +1,506 @@
+{
+  "version": "1.0 — 17/12/2026",
+  "videos": {
+    "V01": { "fichier": "V01_presentation_borne", "titre": "Présentation du programme et de la borne SAIEGADCE1", "duree": 628, "serie": "A" },
+    "V02": { "fichier": "V02_fondamentaux_recharge", "titre": "Les fondamentaux de la recharge des véhicules électriques", "duree": 530, "serie": "A" },
+    "V03": { "fichier": "V03_utiliser_borne_client", "titre": "Utiliser la borne : le parcours du client", "duree": 505, "serie": "A" },
+    "V04": { "fichier": "V04_architecture_interne", "titre": "Architecture interne de la borne", "duree": 695, "serie": "A" },
+    "V05": { "fichier": "V05_schema_nomenclature", "titre": "Lire le schéma électrique et repérer les composants", "duree": 525, "serie": "A" },
+    "V06": { "fichier": "V06_sequence_charge_dc", "titre": "Une charge DC pas à pas, et les codes de chaque étape", "duree": 527, "serie": "A" },
+    "V07": { "fichier": "V07_securite_electrique", "titre": "Sécurité électrique sur la borne", "duree": 513, "serie": "B" },
+    "V08": { "fichier": "V08_consignation", "titre": "Consigner la borne SAIEGADCE1 et la remettre sous tension", "duree": 501, "serie": "B" },
+    "V09": { "fichier": "V09_maintenance", "titre": "Maintenance de la borne : niveaux, escalade et plan préventif", "duree": 441, "serie": "B" },
+    "V10": { "fichier": "V10_familles_codes", "titre": "Les codes d’erreur : deux familles, deux numérotations", "duree": 582, "serie": "C" },
+    "V11": { "fichier": "V11_referentiel_famille_B", "titre": "Le référentiel des défauts d’équipement (famille B, codes 0 à 70)", "duree": 558, "serie": "C" },
+    "V12": { "fichier": "V12_methode_diagnostic", "titre": "La méthode de diagnostic et les arbres par symptôme", "duree": 537, "serie": "C" },
+    "V13": { "fichier": "V13_pannes_simulees", "titre": "Les pannes simulées et l’évaluation pratique", "duree": 419, "serie": "C" },
+    "V14": { "fichier": "V14_mode_admin_tcu", "titre": "Le mode administrateur de la borne et le paramétrage du TCU", "duree": 503, "serie": "D" },
+    "V15": { "fichier": "V15_ccu_pistolets_logs", "titre": "Paramétrage des CCU et des pistolets, et collecte des logs", "duree": 453, "serie": "D" },
+    "V16": { "fichier": "V16_ocpp_raccordement", "titre": "OCPP, raccordement à eRiparto et dépannage d’une borne hors ligne", "duree": 584, "serie": "D" },
+    "V17": { "fichier": "V17_mise_en_service", "titre": "La mise en service d’une borne, phase par phase", "duree": 456, "serie": "D" },
+    "V18": { "fichier": "V18_eriparto_prise_en_main", "titre": "Prise en main de la plateforme eRiparto", "duree": 505, "serie": "E" },
+    "V19": { "fichier": "V19_eriparto_bornes", "titre": "Gérer les bornes dans eRiparto", "duree": 520, "serie": "E" },
+    "V20": { "fichier": "V20_eriparto_tarifs_cartes", "titre": "Tarifs, cartes RFID, crédit et paiements dans eRiparto", "duree": 491, "serie": "E" },
+    "V21": { "fichier": "V21_eriparto_utilisateurs_sessions_outils", "titre": "Utilisateurs, sessions de charge et outils d’administration", "duree": 538, "serie": "E" },
+    "V22": { "fichier": "V22_portail_conducteurs_agence", "titre": "Le portail conducteurs et l’accueil du client en agence", "duree": 460, "serie": "E" },
+    "V23": { "fichier": "V23_eriparto_evolutions", "titre": "eRiparto : les évolutions prévues (phase 1)", "duree": 512, "serie": "E" }
+  },
+  "parcours": [
+    {
+      "id": "agent",
+      "titre": "Agents d’agence",
+      "sousTitre": "Accueillir le client, gérer ses comptes et ses cartes dans eRiparto",
+      "modalite": "7 h en ligne sur 2 semaines, à votre rythme, avec l’environnement de test",
+      "dureeJours": 14,
+      "prerequis": "Un poste avec accès à l’intranet ou à internet.",
+      "evaluation": {
+        "pretest": { "nombre": 10 },
+        "final": { "nombre": 20, "dureeMinutes": 30, "seuil": 80, "tentatives": 2 }
+      },
+      "sequences": [
+        {
+          "id": "agent-s1",
+          "numero": 1,
+          "titre": "La borne côté client, la charge par carte RFID",
+          "duree": "1 h 30",
+          "objectifs": [
+            "Présenter la borne SAIEGADCE1 et ses trois pistolets à un client",
+            "Expliquer la différence entre une charge AC et une charge DC",
+            "Décrire le parcours de charge par carte RFID et les consignes de sécurité"
+          ],
+          "videos": ["V02", "V03"],
+          "pointsCles": [
+            "La borne SAIEGADCE1 est une borne 3-en-1 de 322 kW, conçue et fabriquée en Algérie : un pistolet Type 2 en courant alternatif (22 kW), un pistolet CCS2 en courant continu (jusqu’à 240 kW) et un pistolet CHAdeMO en courant continu (jusqu’à 60 kW). Elle charge trois véhicules en même temps.",
+            "En charge AC, c’est le chargeur embarqué du véhicule qui convertit le courant : un véhicule équipé d’un chargeur de 7,4 kW ne dépassera jamais 7,4 kW, même sur une borne de 22 kW. Ce n’est pas une panne.",
+            "En charge DC, la conversion se fait dans la borne. La puissance baisse nettement au-delà d’environ 80 % de charge, et un véhicule à batterie 400 V reste vers 100 kW. Là encore, ce n’est pas une panne.",
+            "Le client charge avec sa carte RFID prépayée : il branche le pistolet, présente sa carte, la borne vérifie la carte auprès d’eRiparto, puis la charge démarre. Il arrête la charge avec sa carte, attend la fin, débranche et raccroche le pistolet.",
+            "Consignes de sécurité à rappeler : ne jamais utiliser un câble ou un pistolet abîmé, ne pas forcer le débranchement, ne pas utiliser de rallonge ni d’adaptateur, et en cas de fumée ou d’odeur de brûlé, appuyer sur le bouton d’arrêt d’urgence, s’éloigner et alerter."
+          ],
+          "evolutions": [],
+          "exercice": {
+            "titre": "Expliquer la charge à un client",
+            "contexte": "Un client se présente à l’agence : il vient d’acheter un véhicule électrique et ne sait pas quel pistolet utiliser ni pourquoi sa voiture charge « moins vite que prévu ».",
+            "environnementTest": false,
+            "etapes": [
+              { "titre": "Identifier le pistolet", "detail": "Repérez sur l’image de la borne (vidéo V03) le pistolet adapté à un véhicule muni d’une prise CCS2, puis d’une prise Type 2." },
+              { "titre": "Expliquer la puissance", "detail": "Préparez une phrase simple qui explique pourquoi une charge AC est limitée par le véhicule." },
+              { "titre": "Décrire le parcours", "detail": "Listez les étapes de la charge par carte, du branchement au raccrochage du pistolet." },
+              { "titre": "Rappeler la sécurité", "detail": "Citez au client deux consignes de sécurité." }
+            ],
+            "preuve": "Rédigez en deux ou trois phrases ce que vous diriez au client."
+          },
+          "quiz": ["Q-A01", "Q-A02", "Q-A03", "Q-A04"]
+        },
+        {
+          "id": "agent-s2",
+          "numero": 2,
+          "titre": "Connexion et navigation dans le profil agence",
+          "duree": "1 h",
+          "objectifs": [
+            "Distinguer le portail administrateurs et le portail conducteurs",
+            "Se connecter en toute sécurité",
+            "Se repérer dans les menus utiles à l’agence"
+          ],
+          "videos": ["V18"],
+          "pointsCles": [
+            "eRiparto a deux portails : le portail administrateurs, utilisé par les administrateurs, les superviseurs et les agences, et le portail conducteurs, utilisé par les clients sur leur téléphone.",
+            "La connexion au portail administrateurs est protégée par une double authentification : après le mot de passe, un code à usage unique, valable 5 minutes, est envoyé sur la messagerie interne.",
+            "Après 5 échecs de connexion, l’accès est bloqué pendant 5 minutes.",
+            "Le tableau de bord donne l’état du parc en temps réel : bornes libres, en charge, en défaut ou hors ligne.",
+            "Les menus utiles à l’agence : la liste des utilisateurs et des clients (Users), les cartes (Rfid Cards), le rechargement du crédit (Cards Refill) et l’historique des charges (Vehicle Charges).",
+            "Ne partagez jamais vos identifiants et verrouillez votre poste dès que vous vous absentez."
+          ],
+          "evolutions": [
+            "Le référentiel couvrira les 6 pôles, les 76 DD et les 393 agences : l’agent sera rattaché automatiquement à son agence, et les clients qu’il crée aussi.",
+            "Les droits de chaque catégorie d’utilisateurs seront réglés dans une matrice par l’administrateur, sans développement."
+          ],
+          "exercice": {
+            "titre": "Première connexion à l’environnement de test",
+            "contexte": "Vous disposez d’un compte sur l’environnement de test eRiparto. Les données y sont fictives : vous pouvez vous exercer sans risque.",
+            "environnementTest": true,
+            "etapes": [
+              { "titre": "Se connecter", "detail": "Ouvrez l’environnement de test, saisissez vos identifiants puis le code reçu par messagerie." },
+              { "titre": "Lire le tableau de bord", "detail": "Relevez le nombre de bornes disponibles et le nombre de bornes hors ligne." },
+              { "titre": "Parcourir les menus", "detail": "Ouvrez successivement Users, Rfid Cards, Cards Refill et Vehicle Charges." },
+              { "titre": "Se déconnecter", "detail": "Fermez votre session avec le bouton de déconnexion." }
+            ],
+            "preuve": "Indiquez le nombre de bornes disponibles et hors ligne relevés sur le tableau de bord."
+          },
+          "quiz": ["Q-B01", "Q-B02", "Q-B03"]
+        },
+        {
+          "id": "agent-s3",
+          "numero": 3,
+          "titre": "Comptes clients (particulier, entreprise, flotte) et cartes",
+          "duree": "1 h 30",
+          "objectifs": [
+            "Créer le compte d’un client",
+            "Lire l’identifiant d’une carte RFID et l’enregistrer",
+            "Créditer une carte",
+            "Connaître le circuit d’encaissement des avances et le compte flotte"
+          ],
+          "videos": ["V20", "V21"],
+          "pointsCles": [
+            "Créer un client : menu Users, bouton « + New ». Renseignez l’e-mail, le nom et le prénom, choisissez le rôle Driver, la région et la DD. L’e-mail est l’identifiant de connexion du client.",
+            "Lire la carte : posez la carte sur le lecteur relié au poste et relevez son identifiant (UID), une suite de caractères hexadécimaux.",
+            "Enregistrer la carte : menu Rfid Cards, « + New ». Saisissez l’UID dans Serial Card, la date d’expiration, le statut Accepted, le type Physical, puis rattachez la carte au client dans Holder.",
+            "Créditer la carte : menu Cards Refill, choisissez la carte et le montant correspondant à l’encaissement, puis validez. Le solde est mis à jour immédiatement.",
+            "Ne créditez jamais une carte sans encaissement préalable."
+          ],
+          "evolutions": [
+            "Type de client : particulier, ou entreprise et administration. Le NIN est facultatif ; s’il est saisi, il compte exactement 18 chiffres.",
+            "Circuit de l’avance en espèces : l’accueil saisit l’avance et imprime un bon de confirmation, la caisse encaisse sur GTC et remet un ticket, puis l’accueil valide le rechargement en saisissant le numéro du ticket. Le bon n’est valable que le jour même.",
+            "Chèque et virement : l’agence saisit l’avance, qui reste « en instance » jusqu’à la confirmation par le service finance de la DD, avec la pièce jointe en PDF. Le solde n’est crédité qu’à cette confirmation.",
+            "Compte flotte : une entreprise détient plusieurs cartes, dont une carte principale. Le client répartit le solde entre ses cartes ; chaque charge est débitée sur la carte utilisée, et une carte épuisée arrête la charge."
+          ],
+          "exercice": {
+            "titre": "Créer un client et sa carte",
+            "contexte": "Un client particulier fictif, M. Karim Test, demande une carte de recharge et verse 2 000 DA en espèces.",
+            "environnementTest": true,
+            "etapes": [
+              { "titre": "Ouvrir Users › + New", "detail": "Créez le compte avec un e-mail fictif, le nom, le prénom et le rôle Driver." },
+              { "titre": "Lire l’UID", "detail": "Posez la carte de test sur le lecteur et relevez son UID." },
+              { "titre": "Enregistrer la carte", "detail": "Dans Rfid Cards, créez la carte : Serial Card, expiration, Accepted, Physical, Holder = le client créé." },
+              { "titre": "Créditer et vérifier le solde", "detail": "Dans Cards Refill, créditez la carte du montant encaissé, puis vérifiez le nouveau solde." }
+            ],
+            "preuve": "Indiquez l’UID de la carte créée et le solde affiché après le rechargement."
+          },
+          "quiz": ["Q-C01", "Q-C02", "Q-C03", "Q-C04"]
+        },
+        {
+          "id": "agent-s4",
+          "numero": 4,
+          "titre": "Édition et export des états",
+          "duree": "1 h 30",
+          "objectifs": [
+            "Retrouver les charges d’un client ou d’une borne",
+            "Lire une session de charge",
+            "Connaître les six états prévus et la règle d’imputation"
+          ],
+          "videos": ["V21", "V23"],
+          "pointsCles": [
+            "L’historique des charges se consulte dans Vehicle Charges : il se filtre par région, par borne et par période.",
+            "Chaque session indique l’énergie délivrée (kWh), la durée et le coût : ce sont les éléments à vérifier en cas de question d’un client.",
+            "Les statistiques (Trend) donnent l’évolution de l’activité sur une période.",
+            "Avant toute communication d’un historique à un client, vérifiez son identité."
+          ],
+          "evolutions": [
+            "Six états seront disponibles, exportables en Excel, PDF et CSV : rechargements détaillés (agence), rechargements par mode de paiement (DD), état par utilisateur, soldes des avances, prestations de recharge et consommation des avances.",
+            "L’état des rechargements détaillés de l’agence doit correspondre exactement aux encaissements de la caisse pour les rechargements de cartes. Les PDF des états d’agence portent un emplacement pour la signature du directeur d’agence.",
+            "Règle d’imputation : la prestation de recharge est imputée à la DD de la borne ; la consommation est imputée à la DD où l’avance a été versée, en épuisant d’abord l’avance la plus ancienne (règle FIFO)."
+          ],
+          "exercice": {
+            "titre": "Retrouver les charges d’un client",
+            "contexte": "Un client demande le détail de ses charges du mois.",
+            "environnementTest": true,
+            "etapes": [
+              { "titre": "Ouvrir Vehicle Charges", "detail": "Affichez l’historique des charges." },
+              { "titre": "Filtrer", "detail": "Filtrez sur une borne de test et sur la période du mois en cours." },
+              { "titre": "Lire une session", "detail": "Relevez l’énergie, la durée et le coût d’une session." },
+              { "titre": "Appliquer la règle FIFO", "detail": "Un client verse 1 000 DA à la DD Tipaza le 05/01, puis 500 DA à la DD El Harrach le 08/01. Le 10/01, il consomme 1 200 DA sur une borne de la DD Belouizdad. Calculez ce qui est imputé à chaque DD." }
+            ],
+            "preuve": "Donnez l’énergie et le coût de la session relevée, puis le résultat du calcul FIFO."
+          },
+          "quiz": ["Q-D01", "Q-D02", "Q-D03"]
+        },
+        {
+          "id": "agent-s5",
+          "numero": 5,
+          "titre": "Carte perdue, suspension, réclamations, confidentialité",
+          "duree": "1 h",
+          "objectifs": [
+            "Bloquer une carte perdue et en remettre une nouvelle",
+            "Traiter une réclamation avec méthode",
+            "Protéger les données personnelles des clients"
+          ],
+          "videos": ["V22"],
+          "pointsCles": [
+            "Carte perdue ou volée : passez la carte au statut Blocked dans Rfid Cards, puis enregistrez une nouvelle carte pour le client.",
+            "Traitement d’une réclamation : 1) enregistrer la réclamation (client, carte, borne, date, heure, motif) ; 2) retrouver la session dans Vehicle Charges ; 3) si besoin, demander l’analyse à la DD ; 4) répondre au client ou escalader (DD, puis région, puis support SAIEG) ; 5) tracer la réponse et la clôture.",
+            "Le client peut aussi joindre le centre de contacts 3303.",
+            "Les données des clients sont protégées par la loi n° 18-07 du 10 juin 2018, modifiée et complétée par la loi n° 25-11 du 24 juillet 2025.",
+            "Collectez uniquement les informations nécessaires, ne communiquez aucune donnée (historique, solde) sans vérifier l’identité du demandeur, n’exportez jamais de fichier client sur un support personnel."
+          ],
+          "evolutions": [
+            "Transfert de solde : en cas de perte, l’ancienne carte est bloquée, puis son solde est transféré vers la nouvelle carte du client (pour une flotte, vers la carte principale). Le transfert est tracé.",
+            "Les comptes clients ne seront plus supprimés mais désactivés : le solde est conservé et les cartes rattachées sont bloquées automatiquement. Le compte peut être réactivé.",
+            "Remboursement d’un solde : bon de décaissement imprimé en 3 exemplaires, avec motif et pièce jointe obligatoires.",
+            "Toutes les actions seront tracées dans un journal, sans limite de durée et sans possibilité de suppression."
+          ],
+          "exercice": {
+            "titre": "Carte perdue et réclamation",
+            "contexte": "La cliente fictive Mme Amel Test signale la perte de sa carte. Elle conteste aussi le montant d’une charge de la semaine dernière.",
+            "environnementTest": true,
+            "etapes": [
+              { "titre": "Vérifier l’identité", "detail": "Avant toute action, vérifiez l’identité de la cliente." },
+              { "titre": "Bloquer la carte", "detail": "Dans Rfid Cards, passez la carte de test au statut Blocked." },
+              { "titre": "Retrouver la session contestée", "detail": "Dans Vehicle Charges, retrouvez la session et relevez l’énergie et le coût." },
+              { "titre": "Tracer la réclamation", "detail": "Rédigez la fiche de réclamation : client, carte, borne, date, motif, réponse ou escalade." }
+            ],
+            "preuve": "Résumez la fiche de réclamation et la suite donnée."
+          },
+          "quiz": ["Q-E01", "Q-E02", "Q-E03", "Q-E04"]
+        }
+      ],
+      "satisfaction": true
+    },
+    {
+      "id": "admin",
+      "titre": "Administrateurs DD",
+      "sousTitre": "Maîtriser la plateforme eRiparto et la borne",
+      "modalite": "3 jours (21 h) en présentiel à l’UFMEEG El Eulma, avec une borne de démonstration",
+      "dureeJours": 21,
+      "prerequis": "Être désigné administrateur par sa DD (2 par DD).",
+      "evaluation": {
+        "pretest": { "nombre": 10 },
+        "final": { "nombre": 20, "dureeMinutes": 30, "seuil": 80, "tentatives": 2 }
+      },
+      "pratique": {
+        "titre": "Mise en service d’une borne de test en binôme",
+        "seuil": 70,
+        "criteres": [
+          { "id": "A", "libelle": "Génie civil : socle, ancrages, passage de câble, ventilation", "max": 2 },
+          { "id": "B", "libelle": "Raccordement : sections, serrage, terre, ordre des phases", "max": 2 },
+          { "id": "C", "libelle": "Vérifications hors tension : continuité de terre, isolement", "max": 2 },
+          { "id": "D", "libelle": "Mise sous tension dans l’ordre QF4, QF5, QF1, QF3, QF2", "max": 2 },
+          { "id": "E", "libelle": "Configuration du TCU : mot de passe, date, pistolets, réseau, fuseau", "max": 3 },
+          { "id": "F", "libelle": "Raccordement à eRiparto : BootNotification acceptée, Heartbeat, statuts", "max": 3 },
+          { "id": "G", "libelle": "Essais fonctionnels : charge test, arrêt d’urgence, carte acceptée et bloquée", "max": 3 },
+          { "id": "H", "libelle": "Procès-verbal de mise en service complet", "max": 3 }
+        ]
+      },
+      "sequences": [
+        {
+          "id": "admin-j1",
+          "numero": 1,
+          "titre": "Jour 1 · Utiliser la borne 3-en-1 et administrer eRiparto",
+          "duree": "7 h",
+          "objectifs": [
+            "Utiliser la borne SAIEGADCE1 comme un client",
+            "Gérer les utilisateurs, les rôles et les droits",
+            "Régler les tarifs et consulter les journaux"
+          ],
+          "videos": ["V01", "V03", "V18", "V20", "V21"],
+          "pointsCles": [
+            "La borne SAIEGADCE1 délivre 322 kW sur trois pistolets utilisables en même temps : Type 2 22 kW, CCS2 240 kW, CHAdeMO 60 kW.",
+            "eRiparto pilote les bornes en temps réel par le protocole OCPP 1.6 ; la plateforme a deux portails, administrateurs et conducteurs.",
+            "La double authentification est obligatoire pour les administrateurs : code à usage unique de 5 minutes reçu sur la messagerie interne.",
+            "Rôles : administrateur (national), superviseurs SD, région, DD et agence, et conducteur (Driver). Chaque rôle a son périmètre territorial.",
+            "Tarifs : un tarif global par kWh pour chaque catégorie (DC, AC triphasé, AC monophasé) dans Rates History › Change Rates, et un tarif par connecteur (par kWh et par heure) dans la fiche de la borne.",
+            "Journaux : le journal des messages OCPP et le journal de l’application servent au diagnostic ; les adresses bloquées se gèrent dans Ip Locked."
+          ],
+          "evolutions": [
+            "Matrice des privilèges réglée par l’administrateur : chaque action (saisir une avance, confirmer un encaissement, régler la TVA…) est cochée par catégorie d’utilisateurs.",
+            "Tarif saisi TTC ; le taux de TVA est paramétré par le super-administrateur avec sa date d’effet.",
+            "Journal des actions : toutes les créations et modifications, avec ancienne et nouvelle valeur, conservées sans limite."
+          ],
+          "exercice": {
+            "titre": "Créer un utilisateur d’agence et régler un tarif de test",
+            "contexte": "Sur l’environnement de test, préparez l’accueil d’une nouvelle agence de votre DD.",
+            "environnementTest": true,
+            "etapes": [
+              { "titre": "Créer l’utilisateur", "detail": "Dans Users, créez un utilisateur de rôle agence rattaché à votre région et à votre DD." },
+              { "titre": "Vérifier ses droits", "detail": "Connectez-vous avec ce compte et vérifiez les menus visibles." },
+              { "titre": "Régler un tarif", "detail": "Dans la fiche d’une borne de test, modifiez le tarif d’un connecteur, puis rétablissez-le." },
+              { "titre": "Consulter les journaux", "detail": "Retrouvez votre modification et les derniers messages OCPP de la borne." }
+            ],
+            "preuve": "Indiquez le rôle attribué et le tarif modifié puis rétabli."
+          },
+          "quiz": ["Q-F01", "Q-F02", "Q-F03", "Q-F04"]
+        },
+        {
+          "id": "admin-j2",
+          "numero": 2,
+          "titre": "Jour 2 · Volet agence, architecture et paramétrage",
+          "duree": "7 h",
+          "objectifs": [
+            "Superviser le travail des agences : clients, cartes RFID, états",
+            "Comprendre l’architecture de la borne et de la plateforme",
+            "Raccorder une borne à eRiparto"
+          ],
+          "videos": ["V20", "V22", "V23", "V04", "V14", "V16"],
+          "pointsCles": [
+            "Le volet agence comprend la création des clients, l’enregistrement et le crédit des cartes RFID et la consultation des états : l’administrateur doit pouvoir accompagner ses agences sur chaque geste.",
+            "Dans le protocole OCPP 1.6, la borne est le client : elle ouvre une connexion WebSocket vers eRiparto, en ajoutant son identifiant à la fin de l’adresse du serveur.",
+            "Connecteurs : 0 = la borne entière, 1 = Type 2, 2 = CCS2, 3 = CHAdeMO.",
+            "Paramétrage du TCU pour le raccordement : identifiant de la borne (pile No) identique à celui déclaré dans eRiparto, 3 pistolets, adresse du serveur OCPP, protocole 5 (OCPP 1.6), réseau, symbole monétaire 6 (DA), fuseau horaire +60 minutes.",
+            "Après redémarrage, vérifiez dans les messages OCPP : BootNotification acceptée, Heartbeat réguliers, puis StatusNotification « Available » pour les connecteurs 1, 2 et 3."
+          ],
+          "evolutions": [
+            "Circuit de l’avance en agence avec bon de confirmation et ticket de caisse GTC ; chèque et virement confirmés par le service finance de la DD.",
+            "Cycle de vie des cartes (en stock, remise, bloquée), comptes flotte et transfert de solde.",
+            "Six états exportables en Excel, PDF et CSV, dont les fichiers destinés à la comptabilité (CTC)."
+          ],
+          "exercice": {
+            "titre": "Déclarer et raccorder une borne de test",
+            "contexte": "La borne de démonstration doit apparaître dans eRiparto sous l’identifiant attribué par le formateur.",
+            "environnementTest": true,
+            "etapes": [
+              { "titre": "Déclarer la borne", "detail": "Dans Charging Stations, déclarez la borne, sa région, sa DD et ses 3 connecteurs." },
+              { "titre": "Paramétrer le TCU", "detail": "Sur la borne, réglez pile No, gun number, server URL, protocol type, money symbol et timezone." },
+              { "titre": "Redémarrer", "detail": "Redémarrez la borne depuis la Toolbox." },
+              { "titre": "Vérifier les messages", "detail": "Contrôlez BootNotification, Heartbeat et StatusNotification dans les messages OCPP." }
+            ],
+            "preuve": "Indiquez l’identifiant de la borne et l’heure de la BootNotification acceptée."
+          },
+          "quiz": ["Q-G01", "Q-G02", "Q-G03", "Q-G04"]
+        },
+        {
+          "id": "admin-j3",
+          "numero": 3,
+          "titre": "Jour 3 · Supervision, alarmes et dépannage de la communication",
+          "duree": "7 h",
+          "objectifs": [
+            "Superviser le parc et lire les statuts des connecteurs",
+            "Hiérarchiser les alarmes",
+            "Dépanner une borne hors ligne, couche par couche",
+            "Mener une mise en service complète"
+          ],
+          "videos": ["V19", "V16", "V17"],
+          "pointsCles": [
+            "Statuts OCPP d’un connecteur : Available (libre), Preparing (branché, authentification), Charging (en charge), SuspendedEV ou SuspendedEVSE (charge suspendue), Finishing, Reserved, Unavailable (maintenance), Faulted (en défaut).",
+            "Commandes à distance : démarrage et arrêt de session, redémarrage (Reset), déverrouillage d’un pistolet, mise hors service (ChangeAvailability), récupération des logs.",
+            "Borne hors ligne : contrôlez dans l’ordre la couche physique (carte SIM, antenne 4G ou câble Ethernet), la couche réseau (adresse IP, passerelle, DNS, VPN), la couche application (adresse du serveur, protocole 5, identifiant identique), puis la réception de BootNotification et des Heartbeat.",
+            "La mise en service suit huit phases : génie civil, raccordement, vérifications hors tension, mise sous tension, configuration du TCU, raccordement à eRiparto, essais fonctionnels, procès-verbal."
+          ],
+          "evolutions": [
+            "EVCharge Alarm Center : toutes les anomalies remontées par les bornes, en temps réel, classées en quatre priorités (critique, majeure, mineure, avertissement). Une borne hors ligne ou un défaut électrique est critique.",
+            "Fiche de la borne enrichie de son raccordement électrique (source, poste, départ) : plusieurs bornes d’un même départ hors ligne donnent une seule alarme « perte d’alimentation probable »."
+          ],
+          "exercice": {
+            "titre": "Dépanner une borne hors ligne",
+            "contexte": "Le formateur a provoqué une coupure de communication sur la borne de démonstration.",
+            "environnementTest": true,
+            "etapes": [
+              { "titre": "Constater", "detail": "Relevez le statut de la borne dans eRiparto et le code affiché à l’écran de la borne." },
+              { "titre": "Couche physique", "detail": "Contrôlez la carte SIM, l’antenne ou le câble Ethernet." },
+              { "titre": "Couches réseau et application", "detail": "Contrôlez les paramètres réseau, l’adresse du serveur et l’identifiant." },
+              { "titre": "Vérifier le retour", "detail": "Constatez la BootNotification acceptée et le retour des Heartbeat." }
+            ],
+            "preuve": "Indiquez la cause trouvée et la couche concernée."
+          },
+          "quiz": ["Q-H01", "Q-H02", "Q-H03", "Q-H04"]
+        }
+      ],
+      "satisfaction": true
+    },
+    {
+      "id": "technicien",
+      "titre": "Techniciens",
+      "sousTitre": "Intervenir en sécurité et diagnostiquer la borne",
+      "modalite": "3 jours (21 h) dans chaque région, avec une borne de démonstration",
+      "dureeJours": 21,
+      "prerequis": "Habilitation électrique valide (obligatoire).",
+      "habilitationObligatoire": true,
+      "evaluation": {
+        "pretest": { "nombre": 10 },
+        "final": { "nombre": 20, "dureeMinutes": 30, "seuil": 80, "tentatives": 2 }
+      },
+      "pratique": {
+        "titre": "Mise en situation sur une panne simulée",
+        "seuil": 70,
+        "eliminatoire": "S",
+        "criteres": [
+          { "id": "S", "libelle": "Sécurité : consignation et équipements de protection (une faute de sécurité est éliminatoire)", "max": 4 },
+          { "id": "M", "libelle": "Méthode : suivi de l’arbre de diagnostic dans l’ordre", "max": 4 },
+          { "id": "D", "libelle": "Diagnostic juste : code, famille, cause", "max": 4 },
+          { "id": "A", "libelle": "Action corrective dans la limite de son niveau", "max": 4 },
+          { "id": "T", "libelle": "Traçabilité : fiche d’intervention et clôture dans eRiparto", "max": 4 }
+        ]
+      },
+      "sequences": [
+        {
+          "id": "tech-j1",
+          "numero": 1,
+          "titre": "Jour 1 · Bases de la recharge, borne 3-en-1, sécurité et consignation",
+          "duree": "7 h",
+          "objectifs": [
+            "Expliquer la recharge AC et DC",
+            "Décrire l’architecture interne de la borne",
+            "Appliquer les règles de sécurité et consigner la borne"
+          ],
+          "videos": ["V01", "V02", "V04", "V05", "V06", "V07", "V08"],
+          "pointsCles": [
+            "Charge AC (mode 3, Type 2) : la conversion se fait dans le véhicule. Charge DC (mode 4, CCS2 et CHAdeMO) : la conversion se fait dans la borne, par ses modules de puissance.",
+            "Risques propres à la borne : 400 V triphasé en entrée, jusqu’à 1 000 V en continu en sortie, et une énergie résiduelle dans les condensateurs après la coupure.",
+            "Consignation : séparer (arrêt d’urgence, disjoncteurs internes, puis départ au TGBT), condamner (cadenas et pancarte), identifier, attendre au moins 1 minute la décharge des condensateurs, puis vérifier l’absence de tension.",
+            "QF1 ouvert ne suffit pas : la branche AC, les auxiliaires et le parafoudre restent sous tension tant que le départ au TGBT est fermé.",
+            "Remise sous tension dans l’ordre QF4, QF5, QF1, QF3, QF2.",
+            "Règles d’or : jamais d’intervention pendant une charge, ne jamais shunter le contact de porte, ne pas réarmer un disjoncteur à répétition sans rechercher la cause, ne jamais ouvrir la borne sous la pluie."
+          ],
+          "evolutions": [],
+          "exercice": {
+            "titre": "Préparer une consignation",
+            "contexte": "Vous devez ouvrir l’armoire de la borne de démonstration pour un contrôle.",
+            "environnementTest": false,
+            "etapes": [
+              { "titre": "Pré-identifier", "detail": "Relevez l’identifiant de la borne et le repère de son départ au TGBT ; prévenez la DD." },
+              { "titre": "Séparer et condamner", "detail": "Listez dans l’ordre les organes à ouvrir, puis la condamnation à poser." },
+              { "titre": "Attendre et vérifier", "detail": "Indiquez le temps d’attente et les points de vérification d’absence de tension côté AC et côté DC." },
+              { "titre": "Contrôler les EPI", "detail": "Listez les équipements de protection et l’outillage nécessaires." }
+            ],
+            "preuve": "Recopiez votre séquence de consignation, étape par étape."
+          },
+          "quiz": ["Q-I01", "Q-I02", "Q-I03", "Q-I04"]
+        },
+        {
+          "id": "tech-j2",
+          "numero": 2,
+          "titre": "Jour 2 · Voyants, codes défaut, diagnostic et maintenance",
+          "duree": "7 h",
+          "objectifs": [
+            "Lire les voyants et identifier la famille d’un code",
+            "Appliquer la méthode de diagnostic en 7 étapes",
+            "Réaliser la maintenance de niveau 1 et escalader à bon escient"
+          ],
+          "videos": ["V10", "V11", "V12", "V13", "V09"],
+          "pointsCles": [
+            "Voyants : vert = disponible, rouge = en charge, jaune = en défaut.",
+            "Deux familles de codes : la famille A (raison d’échec ou d’arrêt d’une session) et la famille B (défaut d’équipement, codes 0 à 70). Repérez toujours la famille et la base (hexadécimale ou décimale) avant de chercher la cause.",
+            "Méthode en 7 étapes : observer, identifier, sécuriser, diagnostiquer, réparer dans la limite de son niveau, tester, clôturer.",
+            "Codes fréquents : 13 = pistolet non raccroché ; 0xC3 = solde épuisé ; 63 = borne hors ligne ; 67 = CCU hors ligne ; 88 = arrêt d’urgence pendant une session.",
+            "Niveaux : N1 technicien DD (constat, réarmement après analyse, nettoyage, filtres), N2 référent région (remplacement de modules, contacteurs, mesures d’isolement), N3 support SAIEG (cartes électroniques, logiciel, défauts récurrents).",
+            "Un module isolé sur le groupe CCS2 passe souvent inaperçu pour le client : surveillez les codes 20 à 30 même si la borne charge."
+          ],
+          "evolutions": [],
+          "exercice": {
+            "titre": "Diagnostiquer une panne simulée",
+            "contexte": "Le formateur simule une panne sur la borne de démonstration (pistolet non raccroché, carte bloquée, solde nul ou arrêt d’urgence).",
+            "environnementTest": false,
+            "etapes": [
+              { "titre": "Observer et identifier", "detail": "Relevez le voyant, le message et le code ; déterminez sa famille." },
+              { "titre": "Sécuriser", "detail": "Décidez si un arrêt d’urgence, une mise hors service ou une consignation est nécessaire." },
+              { "titre": "Diagnostiquer et réparer", "detail": "Suivez l’arbre adapté au symptôme et agissez dans la limite du niveau 1." },
+              { "titre": "Tester et clôturer", "detail": "Faites une charge test, vérifiez le retour Available et remplissez la fiche d’intervention." }
+            ],
+            "preuve": "Indiquez le code relevé, sa famille, la cause et l’action menée."
+          },
+          "quiz": ["Q-J01", "Q-J02", "Q-J03", "Q-J04"]
+        },
+        {
+          "id": "tech-j3",
+          "numero": 3,
+          "titre": "Jour 3 · Alarmes eRiparto, paramétrage et communication",
+          "duree": "7 h",
+          "objectifs": [
+            "Lire les alarmes et les statuts dans eRiparto",
+            "Paramétrer le TCU, les CCU et les pistolets",
+            "Collecter les logs et dépanner la communication"
+          ],
+          "videos": ["V14", "V15", "V16", "V17"],
+          "pointsCles": [
+            "Accès au mode administrateur de la borne : appui sur le logo SAIEG, puis code administrateur. Changez le mot de passe par défaut à la mise en service.",
+            "Paramètres clés : pile No = identifiant déclaré dans eRiparto, gun number = 3, protocol type = 5 (OCPP 1.6), money symbol = 6 (DA), timezone = 60.",
+            "Collecte des logs : sur clé USB avec le fichier prévu, ou à distance depuis eRiparto.",
+            "Borne hors ligne (code 63) : physique, réseau, application, puis vérification des messages OCPP. Code 67 : liaison interne entre le TCU et le CCU, à traiter après consignation.",
+            "Avant de mettre une borne en service, suivez la check-list complète et remplissez le procès-verbal avec les index des compteurs et les numéros des scellés."
+          ],
+          "evolutions": [
+            "EVCharge Alarm Center : alarmes classées par priorité ; une borne hors ligne et un défaut électrique sont critiques, un défaut de compteur est majeur car il touche la facturation."
+          ],
+          "exercice": {
+            "titre": "Vérifier le paramétrage et collecter les logs",
+            "contexte": "La borne de démonstration vient d’être réinitialisée.",
+            "environnementTest": false,
+            "etapes": [
+              { "titre": "Entrer en mode administrateur", "detail": "Accédez au paramétrage du TCU." },
+              { "titre": "Contrôler les paramètres", "detail": "Vérifiez pile No, gun number, protocol type, money symbol et timezone." },
+              { "titre": "Collecter les logs", "detail": "Récupérez les logs sur clé USB." },
+              { "titre": "Contrôler dans eRiparto", "detail": "Vérifiez la BootNotification et les statuts des trois connecteurs." }
+            ],
+            "preuve": "Recopiez les valeurs des cinq paramètres contrôlés."
+          },
+          "quiz": ["Q-K01", "Q-K02", "Q-K03", "Q-K04"]
+        }
+      ],
+      "satisfaction": true
+    }
+  ],
+  "satisfaction": [
+    { "id": "s1", "libelle": "Les objectifs de la formation étaient clairs" },
+    { "id": "s2", "libelle": "Les vidéos et les supports étaient utiles" },
+    { "id": "s3", "libelle": "Les exercices m’ont aidé à pratiquer" },
+    { "id": "s4", "libelle": "Je me sens capable d’appliquer ce que j’ai appris" },
+    { "id": "s5", "libelle": "Je recommanderais cette formation à un collègue" }
+  ]
+}

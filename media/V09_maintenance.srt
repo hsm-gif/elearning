@@ -1,0 +1,412 @@
+1
+00:00:00,000 --> 00:00:04,203
+Une borne de recharge publique doit être disponible le plus souvent possible.
+
+2
+00:00:04,203 --> 00:00:07,096
+Cela suppose une organisation de maintenance claire :
+
+3
+00:00:07,096 --> 00:00:12,392
+qui intervient, sur quoi, quand passer la main, et quelles opérations réaliser régulièrement pour
+
+4
+00:00:12,392 --> 00:00:13,374
+éviter les pannes.
+
+5
+00:00:13,974 --> 00:00:19,200
+Cette vidéo présente les trois niveaux de maintenance, les règles d'escalade, le plan de
+
+6
+00:00:19,200 --> 00:00:24,367
+maintenance préventive, les pièces de rechange recommandées et la fiche d'intervention.
+
+7
+00:00:24,367 --> 00:00:29,950
+Il s'agit d'une proposition, construite à partir des documents du constructeur, et qui reste à
+
+8
+00:00:29,950 --> 00:00:31,494
+valider avec SAIEG et S D.
+
+9
+00:00:32,094 --> 00:00:34,890
+La maintenance est organisée en trois niveaux.
+
+10
+00:00:34,890 --> 00:00:39,327
+Le niveau 1 est assuré par le technicien de la Direction de Distribution.
+
+11
+00:00:39,327 --> 00:00:44,981
+Il fait le constat, lit les codes à l'écran et dans eRiparto, réarme l'arrêt d'urgence et les
+
+12
+00:00:44,981 --> 00:00:50,938
+disjoncteurs après analyse, nettoie, remplace les filtres, redémarre la borne à distance, contrôle
+
+13
+00:00:50,938 --> 00:00:54,524
+la carte SIM et le réseau, et remet en place les pistolets.
+
+14
+00:00:55,124 --> 00:00:59,428
+Le niveau 2 est assuré par un technicien référent au niveau de la Région.
+
+15
+00:00:59,428 --> 00:01:04,145
+Il remplace les composants, réalise les mesures d'isolement et extrait les logs.
+
+16
+00:01:04,745 --> 00:01:08,925
+Le niveau 3, c'est le service après-vente de SAIEG et de l'UFMEEG.
+
+17
+00:01:08,925 --> 00:01:15,195
+Il intervient sur les cartes électroniques, met à jour les logiciels, traite les défauts récurrents
+
+18
+00:01:15,195 --> 00:01:18,108
+et les cas sous garantie, et analyse les logs.
+
+19
+00:01:18,708 --> 00:01:22,385
+Pour fixer les idées, voici des exemples de codes par niveau.
+
+20
+00:01:22,385 --> 00:01:28,170
+Le niveau 1 traite l'arrêt d'urgence, le pistolet non raccroché, l'arrêt normal par l'usager, la
+
+21
+00:01:28,170 --> 00:01:33,534
+couche physique d'une borne hors ligne, et les surchauffes liées à des filtres encrassés.
+
+22
+00:01:34,134 --> 00:01:40,483
+Le niveau 2 traite les défauts de parafoudre, de modules de puissance, de contacteurs continus, de
+
+23
+00:01:40,483 --> 00:01:43,852
+verrou, de ventilateurs, de compteur et d'isolement.
+
+24
+00:01:43,852 --> 00:01:49,683
+Le niveau 3 traite le C C U hors ligne, les incohérences entre T C U et C C U, les défauts
+
+25
+00:01:49,683 --> 00:01:54,347
+d'alimentation auxiliaire et tout ce qui n'a pas été résolu au niveau 2.
+
+26
+00:01:54,947 --> 00:01:56,202
+Quand passer la main ?
+
+27
+00:01:56,202 --> 00:02:01,794
+Le niveau 1 escalade vers le niveau 2 si le défaut persiste après son action, ou si l'armoire doit
+
+28
+00:02:01,794 --> 00:02:03,620
+être ouverte au-delà de l'écran.
+
+29
+00:02:04,220 --> 00:02:09,412
+Le niveau 2 escalade vers le niveau 3 si une carte électronique est en cause, si le même défaut
+
+30
+00:02:09,412 --> 00:02:13,183
+revient trois fois en trente jours, ou si la borne est sous garantie.
+
+31
+00:02:13,783 --> 00:02:19,714
+Les délais d'intervention cibles pour chaque niveau doivent encore être fixés dans le contrat entre
+
+32
+00:02:19,714 --> 00:02:20,493
+SAIEG et S D.
+
+33
+00:02:21,093 --> 00:02:26,818
+Chaque mois, le technicien de niveau 1 réalise une inspection visuelle complète :
+
+34
+00:02:26,818 --> 00:02:32,967
+carrosserie, écran, voyants, câbles, pistolets et leurs supports, et propreté générale.
+
+35
+00:02:32,967 --> 00:02:37,278
+Il vérifie dans eRiparto que la borne communique normalement.
+
+36
+00:02:37,878 --> 00:02:42,875
+Il teste les boutons marqués Test Monthly des différentiels Q F 3 et Q F 4.
+
+37
+00:02:42,875 --> 00:02:47,139
+La périodicité mensuelle est indiquée par le fabricant lui-même.
+
+38
+00:02:47,139 --> 00:02:51,403
+Pendant ce test, la borne est passée indisponible dans eRiparto.
+
+39
+00:02:51,403 --> 00:02:54,468
+Enfin, il contrôle les témoins du parafoudre :
+
+40
+00:02:54,468 --> 00:02:56,001
+ils doivent être verts.
+
+41
+00:02:56,601 --> 00:03:02,522
+Chaque trimestre, le niveau 1 nettoie ou remplace les filtres à air et contrôle le fonctionnement
+
+42
+00:03:02,522 --> 00:03:03,560
+des ventilateurs.
+
+43
+00:03:03,560 --> 00:03:05,879
+Il teste le bouton d'arrêt d'urgence :
+
+44
+00:03:05,879 --> 00:03:12,288
+borne au repos, on attend le code de défaut 0, ce qui reste à confirmer par une photographie de l'écran ;
+
+45
+00:03:12,288 --> 00:03:16,744
+pendant une session de test, on attend la raison d'arrêt hexadécimale 88.
+
+46
+00:03:17,344 --> 00:03:23,207
+Il teste aussi le bouton de test différentiel de Q F 1, et contrôle les serrures de la porte.
+
+47
+00:03:23,807 --> 00:03:29,055
+Tous les six mois, le niveau 2 resserre les connexions de puissance, hors tension et après
+
+48
+00:03:29,055 --> 00:03:33,603
+consignation, aux couples indiqués par le constructeur, qui restent à obtenir.
+
+49
+00:03:33,603 --> 00:03:38,267
+Il réalise une thermographie pendant une charge, pour repérer les points chauds.
+
+50
+00:03:38,267 --> 00:03:43,282
+Il contrôle les joints de porte, garants de l'indice I P 54, ainsi que les voyants des
+
+51
+00:03:43,282 --> 00:03:44,914
+alimentations et des relais.
+
+52
+00:03:45,514 --> 00:03:50,947
+Une fois par an, il mesure l'isolement, la continuité de la terre et la résistance de terre.
+
+53
+00:03:50,947 --> 00:03:56,735
+Attention, avant tout essai au mégohmmètre, il faut appliquer les précautions du constructeur, car
+
+54
+00:03:56,735 --> 00:04:02,581
+l'étiquette de Q F 1 avertit qu'un essai diélectrique mal réalisé peut endommager son électronique.
+
+55
+00:04:03,181 --> 00:04:08,957
+Il vérifie aussi la cohérence entre l'énergie comptée par la borne et celle enregistrée dans
+
+56
+00:04:08,957 --> 00:04:12,473
+eRiparto, et que les scellés des compteurs sont intacts.
+
+57
+00:04:12,473 --> 00:04:18,123
+Il met à jour le logiciel si nécessaire, sauvegarde la configuration, et extrait les logs.
+
+58
+00:04:18,723 --> 00:04:24,830
+Dans les régions de Béchar et d'Ouargla, le sable et la chaleur mettent les bornes à rude épreuve.
+
+59
+00:04:24,830 --> 00:04:31,061
+On y double la fréquence de nettoyage des filtres, et on surveille de près les codes de surchauffe :
+
+60
+00:04:31,061 --> 00:04:33,616
+90, température de la borne trop élevée ;
+
+61
+00:04:33,616 --> 00:04:35,859
+11 et 36, surchauffe de la station ;
+
+62
+00:04:35,859 --> 00:04:37,729
+et 29, surchauffe d'un module.
+
+63
+00:04:38,329 --> 00:04:44,122
+Des filtres encrassés réduisent la ventilation, provoquent une réduction de puissance, puis des arrêts.
+
+64
+00:04:44,122 --> 00:04:45,921
+C'est une panne facile à éviter.
+
+65
+00:04:46,521 --> 00:04:50,754
+Le stock de pièces de rechange recommandé comprend les consommables :
+
+66
+00:04:50,754 --> 00:04:53,821
+filtres, ventilateurs et cartouches de parafoudre.
+
+67
+00:04:53,821 --> 00:04:54,802
+Côté puissance :
+
+68
+00:04:54,802 --> 00:05:00,813
+fusibles et contacteurs continus, contacteurs d'entrée avec leurs blocs auxiliaires, et contacteur
+
+69
+00:05:00,813 --> 00:05:02,408
+de la branche alternative.
+
+70
+00:05:02,408 --> 00:05:03,328
+Côté commande :
+
+71
+00:05:03,328 --> 00:05:07,745
+relais, alimentations 12 volts, verrou de pistolet et lecteur de cartes.
+
+72
+00:05:08,345 --> 00:05:10,148
+Deux pièces sont prioritaires.
+
+73
+00:05:10,148 --> 00:05:14,537
+Le compteur continu, parce qu'il est commun aux deux pistolets continus :
+
+74
+00:05:14,537 --> 00:05:16,281
+sa panne immobilise les deux.
+
+75
+00:05:16,281 --> 00:05:22,112
+Et le module de puissance de 30 kilowatts, parce que la perte d'un seul module divise par deux la
+
+76
+00:05:22,112 --> 00:05:23,375
+puissance du Chadémo.
+
+77
+00:05:23,375 --> 00:05:25,179
+Les quantités restent à fixer.
+
+78
+00:05:25,179 --> 00:05:31,251
+Le remplacement d'un compteur se fait au niveau 2, avec remise des scellés selon la procédure de S D.
+
+79
+00:05:31,851 --> 00:05:35,514
+Toute intervention est tracée sur une fiche d'intervention.
+
+80
+00:05:35,514 --> 00:05:41,412
+Elle comporte au minimum la date et l'heure, l'intervenant et son habilitation, la Direction de
+
+81
+00:05:41,412 --> 00:05:46,131
+Distribution, le site et le numéro de la borne, et l'origine de la demande :
+
+82
+00:05:46,131 --> 00:05:49,173
+eRiparto, un client ou la maintenance préventive.
+
+83
+00:05:49,773 --> 00:05:51,192
+On y note le constat :
+
+84
+00:05:51,192 --> 00:05:54,482
+codes affichés, statut dans eRiparto, observations.
+
+85
+00:05:54,482 --> 00:05:58,223
+On indique si une consignation a été réalisée, et par qui.
+
+86
+00:05:58,223 --> 00:06:04,866
+On décrit les actions effectuées et les pièces remplacées, avec leur référence et leur numéro de série.
+
+87
+00:06:05,466 --> 00:06:08,669
+On consigne les essais de remise en service :
+
+88
+00:06:08,669 --> 00:06:14,008
+charge de test, test de l'arrêt d'urgence, retour disponible dans eRiparto.
+
+89
+00:06:14,008 --> 00:06:20,698
+Enfin, on indique l'éventuelle escalade, on signe, et on reporte le numéro de ticket eRiparto.
+
+90
+00:06:21,298 --> 00:06:24,493
+La traçabilité n'est pas une formalité administrative.
+
+91
+00:06:24,493 --> 00:06:29,402
+Elle permet de détecter les récidives, qui déclenchent l'escalade vers le niveau 3.
+
+92
+00:06:29,402 --> 00:06:33,010
+Elle permet de suivre la garantie et l'historique des pièces.
+
+93
+00:06:33,010 --> 00:06:35,317
+Elle justifie la disponibilité du parc.
+
+94
+00:06:35,317 --> 00:06:37,920
+Et elle alimente l'analyse du constructeur :
+
+95
+00:06:37,920 --> 00:06:44,367
+un code accompagné d'une photo de l'écran, des logs et d'une fiche bien remplie se résout beaucoup plus vite.
+
+96
+00:06:44,967 --> 00:06:45,786
+Récapitulons.
+
+97
+00:06:45,786 --> 00:06:49,879
+Trois niveaux de maintenance, avec des règles d'escalade claires.
+
+98
+00:06:49,879 --> 00:06:55,988
+Chaque mois, on inspecte, on teste les différentiels Q F 3 et Q F 4 et on contrôle le parafoudre.
+
+99
+00:06:55,988 --> 00:07:00,396
+Chaque trimestre, on traite les filtres et on teste l'arrêt d'urgence.
+
+100
+00:07:00,396 --> 00:07:04,363
+Les opérations semestrielles et annuelles relèvent du niveau 2.
+
+101
+00:07:04,363 --> 00:07:09,842
+Le compteur continu et le module de puissance sont les pièces de rechange prioritaires.
+
+102
+00:07:09,842 --> 00:07:14,817
+Et chaque intervention fait l'objet d'une fiche et d'une clôture dans eRiparto.
+
+103
+00:07:15,417 --> 00:07:21,373
+La série C, qui commence avec la prochaine vidéo, est consacrée aux codes d'erreur et au diagnostic.
+

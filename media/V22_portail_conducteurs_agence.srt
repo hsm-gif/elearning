@@ -1,0 +1,472 @@
+1
+00:00:00,000 --> 00:00:04,745
+Cette vidéo s'adresse d'abord aux agents des agences commerciales, et à tous ceux qui sont en
+
+2
+00:00:04,745 --> 00:00:06,020
+contact avec les clients.
+
+3
+00:00:06,020 --> 00:00:10,918
+Elle présente le portail conducteurs, c'est-à-dire ce que le client voit sur son téléphone, puis
+
+4
+00:00:10,918 --> 00:00:15,715
+les questions les plus fréquentes avec l'endroit où trouver la réponse, la trame de traitement
+
+5
+00:00:15,715 --> 00:00:19,388
+d'une réclamation, et les règles de protection des données personnelles.
+
+6
+00:00:19,988 --> 00:00:25,503
+Pour bien servir un client, il faut savoir à la fois où il regarde, et où vous-même pouvez vérifier.
+
+7
+00:00:26,103 --> 00:00:29,583
+Le portail conducteurs est un site web adapté au téléphone.
+
+8
+00:00:29,583 --> 00:00:32,826
+Le client l'ouvre dans le navigateur de son téléphone :
+
+9
+00:00:32,826 --> 00:00:35,245
+il n'y a pas d'application à télécharger.
+
+10
+00:00:35,245 --> 00:00:40,612
+Il s'y connecte avec son compte, de rôle Driver, créé par l'agence ou par l'administrateur.
+
+11
+00:00:40,612 --> 00:00:45,271
+Contrairement aux agents, les conducteurs n'ont pas de double authentification.
+
+12
+00:00:45,871 --> 00:00:51,688
+Le portail est proposé dans plusieurs langues, dont le français, mais pas encore en arabe.
+
+13
+00:00:52,288 --> 00:00:58,365
+Le menu du portail, accessible par l'icône à trois traits, comprend la carte des bornes, la charge
+
+14
+00:00:58,365 --> 00:01:04,505
+en cours, l'historique des charges, les paiements, les cartes eRiparto, et les rubriques de contact
+
+15
+00:01:04,505 --> 00:01:05,559
+et d'information.
+
+16
+00:01:05,559 --> 00:01:11,698
+Un bouton WhatsApp flottant, présent sur toutes les pages, ouvre une conversation avec le numéro du
+
+17
+00:01:11,698 --> 00:01:14,985
+support, défini dans les paramètres de la plateforme.
+
+18
+00:01:15,585 --> 00:01:22,085
+La carte des bornes permet de rechercher une adresse, de choisir le fond de carte, de filtrer et d'actualiser.
+
+19
+00:01:22,085 --> 00:01:28,289
+Chaque borne est représentée par un repère vert, placé selon les coordonnées G P S saisies dans sa fiche.
+
+20
+00:01:28,289 --> 00:01:32,247
+Un bouton permet de centrer la carte sur la position du conducteur.
+
+21
+00:01:32,247 --> 00:01:35,615
+Un bouton QR Code permet de scanner le code d'une borne ;
+
+22
+00:01:35,615 --> 00:01:37,447
+ce parcours reste à documenter.
+
+23
+00:01:38,047 --> 00:01:43,703
+Si un client signale qu'une borne apparaît au mauvais endroit, c'est que ses coordonnées sont erronées :
+
+24
+00:01:43,703 --> 00:01:46,151
+transmettez l'information à l'administrateur.
+
+25
+00:01:46,751 --> 00:01:52,379
+La rubrique charge en cours affiche la borne, le site, la ville et les téléphones du site, le
+
+26
+00:01:52,379 --> 00:01:58,129
+connecteur utilisé, l'heure de début et la durée, les tarifs appliqués, l'énergie chargée et le
+
+27
+00:01:58,129 --> 00:02:03,515
+coût, ainsi que le moyen de paiement, par exemple la carte physique avec son identifiant.
+
+28
+00:02:04,115 --> 00:02:09,383
+Le bouton Stop Charge permet au client d'arrêter sa charge à distance, depuis son téléphone.
+
+29
+00:02:09,383 --> 00:02:14,193
+Cela fonctionne même si la charge a été démarrée à la borne avec une carte physique.
+
+30
+00:02:14,193 --> 00:02:17,571
+C'est très utile pour un client qui a dû quitter les lieux.
+
+31
+00:02:18,171 --> 00:02:24,127
+La rubrique cartes affiche la carte digitale du conducteur, avec son solde, son statut et sa date
+
+32
+00:02:24,127 --> 00:02:26,890
+d'expiration, ainsi que ses cartes physiques.
+
+33
+00:02:26,890 --> 00:02:33,029
+La rubrique paiements liste les recharges de crédit, avec le canal, la date, le montant et la carte.
+
+34
+00:02:33,029 --> 00:02:35,853
+Les recharges faites en agence y apparaissent.
+
+35
+00:02:36,453 --> 00:02:42,384
+Enfin, après chaque charge, le conducteur reçoit l'e-mail récapitulatif Charge Detail, environ
+
+36
+00:02:42,384 --> 00:02:44,088
+trois minutes après la fin.
+
+37
+00:02:44,088 --> 00:02:48,505
+C'est un relevé de sa charge, mais ce n'est ni un reçu ni une facture.
+
+38
+00:02:49,105 --> 00:02:53,981
+Plusieurs fonctions apparaissent dans le portail mais ne sont pas opérationnelles :
+
+39
+00:02:53,981 --> 00:02:59,386
+la recharge en ligne, le paiement d'une charge par carte bancaire, la demande de facture, la
+
+40
+00:02:59,386 --> 00:03:04,674
+demande de carte physique, et la réservation, dont les règles doivent être fixées par S D.
+
+41
+00:03:05,274 --> 00:03:06,962
+Ne les présentez pas aux clients.
+
+42
+00:03:06,962 --> 00:03:11,617
+Si un client les découvre, expliquez-lui qu'elles ne sont pas encore disponibles, et que la
+
+43
+00:03:11,617 --> 00:03:13,714
+recharge de son crédit se fait en agence.
+
+44
+00:03:14,314 --> 00:03:20,675
+Voici les questions les plus fréquentes, avec l'endroit où le client regarde, et celui où vous vérifiez.
+
+45
+00:03:20,675 --> 00:03:21,898
+Quel est mon solde ?
+
+46
+00:03:21,898 --> 00:03:24,039
+Le client le voit dans ses cartes ;
+
+47
+00:03:24,039 --> 00:03:27,342
+vous le voyez dans Rfid Cards, colonne crédit restant.
+
+48
+00:03:27,342 --> 00:03:29,666
+Ma recharge en agence n'apparaît pas ?
+
+49
+00:03:29,666 --> 00:03:31,685
+Le client regarde ses paiements ;
+
+50
+00:03:31,685 --> 00:03:34,376
+vous vérifiez dans Cards Refill et Payments.
+
+51
+00:03:34,976 --> 00:03:36,977
+Ma carte est refusée à la borne ?
+
+52
+00:03:36,977 --> 00:03:41,403
+Le client peut vérifier le statut, l'expiration et le solde de sa carte ;
+
+53
+00:03:41,403 --> 00:03:47,285
+vous vérifiez la même chose dans Rfid Cards, en pensant au piège de la date d'expiration fixée au
+
+54
+00:03:47,285 --> 00:03:48,316
+jour de création.
+
+55
+00:03:48,916 --> 00:03:51,159
+Je suis parti et la charge continue ?
+
+56
+00:03:51,159 --> 00:03:53,401
+Le client peut utiliser Stop Charge ;
+
+57
+00:03:53,401 --> 00:03:59,341
+vous pouvez consulter la session, et un superviseur peut déverrouiller le pistolet à distance s'il
+
+58
+00:03:59,341 --> 00:04:00,129
+reste bloqué.
+
+59
+00:04:00,129 --> 00:04:01,463
+Où trouver une borne ?
+
+60
+00:04:01,463 --> 00:04:02,918
+Sur la carte du portail.
+
+61
+00:04:03,518 --> 00:04:04,865
+J'ai perdu ma carte ?
+
+62
+00:04:04,865 --> 00:04:08,265
+Vous passez immédiatement la carte au statut bloqué ;
+
+63
+00:04:08,265 --> 00:04:11,537
+le report du solde suit la procédure fixée par S D.
+
+64
+00:04:11,537 --> 00:04:12,884
+Je veux une facture ?
+
+65
+00:04:12,884 --> 00:04:15,771
+La fonction n'est pas encore opérationnelle :
+
+66
+00:04:15,771 --> 00:04:18,402
+appliquez la consigne transitoire de S D.
+
+67
+00:04:19,002 --> 00:04:21,686
+La charge n'a pas démarré, ai-je été débité ?
+
+68
+00:04:21,686 --> 00:04:27,412
+Dans la liste des sessions, une session à zéro kilowattheure avec le motif Other confirme que la
+
+69
+00:04:27,412 --> 00:04:28,784
+charge n'a pas démarré.
+
+70
+00:04:28,784 --> 00:04:31,051
+Combien m'a coûté ma dernière charge ?
+
+71
+00:04:31,051 --> 00:04:33,199
+Le client a l'e-mail récapitulatif ;
+
+72
+00:04:33,199 --> 00:04:36,300
+vous retrouvez la même session dans Vehicle Charges.
+
+73
+00:04:36,900 --> 00:04:39,923
+Je n'ai pas reçu l'e-mail pour créer mon mot de passe ?
+
+74
+00:04:39,923 --> 00:04:45,090
+Le client vérifie son courrier indésirable, et vous vérifiez l'adresse saisie dans son compte.
+
+75
+00:04:45,090 --> 00:04:48,058
+Une seule lettre fausse suffit à bloquer l'activation.
+
+76
+00:04:48,658 --> 00:04:52,845
+Pour traiter une réclamation, suivez cette trame en cinq étapes.
+
+77
+00:04:52,845 --> 00:04:53,107
+Un :
+
+78
+00:04:53,107 --> 00:04:59,388
+enregistrer la réclamation, avec le client, la carte, la borne, la date et l'heure, et le motif.
+
+79
+00:04:59,388 --> 00:04:59,780
+Deux :
+
+80
+00:04:59,780 --> 00:05:05,341
+retrouver la session dans Vehicle Charges, avec son énergie, sa durée et son montant.
+
+81
+00:05:05,941 --> 00:05:06,378
+Trois :
+
+82
+00:05:06,378 --> 00:05:12,490
+si nécessaire, analyser, en consultant le journal O C P P ou en demandant l'analyse à la Direction
+
+83
+00:05:12,490 --> 00:05:13,488
+de Distribution.
+
+84
+00:05:13,488 --> 00:05:13,987
+Quatre :
+
+85
+00:05:13,987 --> 00:05:20,661
+répondre au client, ou escalader, de la Direction vers la Région puis vers le service après-vente de SAIEG.
+
+86
+00:05:20,661 --> 00:05:21,035
+Cinq :
+
+87
+00:05:21,035 --> 00:05:23,031
+tracer la réponse et la clôture.
+
+88
+00:05:23,631 --> 00:05:28,368
+Les délais de réponse et le circuit de validation des remboursements restent à fixer par S D.
+
+89
+00:05:28,968 --> 00:05:32,079
+Les agents manipulent des données personnelles :
+
+90
+00:05:32,079 --> 00:05:35,773
+nom, e-mail, téléphone, cartes et historique de recharge.
+
+91
+00:05:35,773 --> 00:05:41,606
+Le cadre légal de référence est la loi 18-07 du 10 juin 2018, relative à la protection des
+
+92
+00:05:41,606 --> 00:05:48,022
+personnes physiques dans le traitement des données à caractère personnel, modifiée et complétée par
+
+93
+00:05:48,022 --> 00:05:50,096
+la loi 25-11 du 24 juillet 2025.
+
+94
+00:05:50,096 --> 00:05:56,124
+Depuis cette réforme, les organismes doivent désigner un délégué à la protection des données.
+
+95
+00:05:56,724 --> 00:06:02,622
+Ce volet doit être validé par le délégué à la protection des données ou par le service juridique de S D.
+
+96
+00:06:03,222 --> 00:06:05,720
+Concrètement, voici les règles à appliquer.
+
+97
+00:06:05,720 --> 00:06:10,134
+On collecte uniquement les informations nécessaires à la création du compte.
+
+98
+00:06:10,134 --> 00:06:15,595
+On ne communique aucune donnée d'un client, ni son historique ni son solde, sans avoir vérifié
+
+99
+00:06:15,595 --> 00:06:19,777
+l'identité de la personne qui la demande, au guichet comme au téléphone.
+
+100
+00:06:20,377 --> 00:06:25,178
+On ne partage jamais ses identifiants, et on verrouille son poste dès qu'on s'absente.
+
+101
+00:06:25,178 --> 00:06:29,254
+Les administrateurs utilisent obligatoirement la double authentification.
+
+102
+00:06:29,254 --> 00:06:33,775
+Et on n'exporte jamais de fichiers clients sur une clé ou un téléphone personnel.
+
+103
+00:06:34,375 --> 00:06:39,910
+Pour les agents d'agence, la formation à distance comprend cinq séquences, pour un total de sept
+
+104
+00:06:39,910 --> 00:06:41,351
+heures sur deux semaines.
+
+105
+00:06:41,351 --> 00:06:47,116
+Le tableau à l'écran indique, pour chaque séquence, les vidéos de cette série qui lui correspondent.
+
+106
+00:06:47,116 --> 00:06:52,593
+La séquence 1 porte sur la borne côté client, la séquence 2 sur la navigation dans eRiparto, la
+
+107
+00:06:52,593 --> 00:06:57,897
+séquence 3 sur les comptes et les cartes, la séquence 4 sur les états de consommation, et la
+
+108
+00:06:57,897 --> 00:07:02,164
+séquence 5 sur les cartes perdues, les réclamations et la confidentialité.
+
+109
+00:07:02,164 --> 00:07:06,314
+La formation se termine par un questionnaire en ligne de trente minutes.
+
+110
+00:07:06,914 --> 00:07:07,677
+Récapitulons.
+
+111
+00:07:07,677 --> 00:07:13,427
+Le portail conducteurs offre la carte des bornes, le suivi de la charge avec arrêt à distance, les
+
+112
+00:07:13,427 --> 00:07:15,481
+cartes et soldes, et les paiements.
+
+113
+00:07:15,481 --> 00:07:19,177
+Certaines fonctions ne doivent pas être présentées aux clients.
+
+114
+00:07:19,177 --> 00:07:23,284
+Pour chaque question, sachez où le client regarde et où vous vérifiez.
+
+115
+00:07:23,284 --> 00:07:26,452
+Traitez les réclamations avec la trame en cinq étapes.
+
+116
+00:07:26,452 --> 00:07:28,682
+Et protégez les données personnelles :
+
+117
+00:07:28,682 --> 00:07:33,199
+le minimum nécessaire, l'identité vérifiée, des identifiants jamais partagés.
+
+118
+00:07:33,799 --> 00:07:40,104
+La dernière vidéo de la série présente les évolutions prévues de la plateforme eRiparto.
+

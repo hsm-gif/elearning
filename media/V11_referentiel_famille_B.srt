@@ -1,0 +1,516 @@
+1
+00:00:00,000 --> 00:00:05,901
+Cette vidéo passe en revue le référentiel des défauts d'équipement, la famille B, numérotée en
+
+2
+00:00:05,901 --> 00:00:07,031
+décimal de 0 à 70.
+
+3
+00:00:07,031 --> 00:00:12,995
+Pour chaque code, vous verrez la cause probable, l'action corrective, et, quand c'est utile, le
+
+4
+00:00:12,995 --> 00:00:14,942
+niveau de maintenance concerné.
+
+5
+00:00:15,542 --> 00:00:17,859
+Les codes sont regroupés par organe :
+
+6
+00:00:17,859 --> 00:00:23,308
+sécurité, protections et réseau, sortie continue, modules de puissance, températures et
+
+7
+00:00:23,308 --> 00:00:25,751
+ventilation, communication et comptage.
+
+8
+00:00:25,751 --> 00:00:31,701
+Gardez à l'esprit que cette table est générique, commune à plusieurs produits du fournisseur de
+
+9
+00:00:31,701 --> 00:00:32,703
+l'électronique :
+
+10
+00:00:32,703 --> 00:00:36,649
+certains codes concernent des organes absents de la SAIEGADCE1.
+
+11
+00:00:37,248 --> 00:00:39,797
+Avant d'entrer dans le détail, une précaution.
+
+12
+00:00:39,797 --> 00:00:45,616
+Cette table vient du fournisseur de l'électronique de commande, et elle est commune à plusieurs produits.
+
+13
+00:00:45,616 --> 00:00:50,990
+Elle s'affiche bien sur l'écran de la SAIEGADCE1, mais cela ne veut pas dire que tous les organes
+
+14
+00:00:50,990 --> 00:00:53,096
+qu'elle cite existent sur notre borne.
+
+15
+00:00:53,696 --> 00:01:00,243
+Par exemple, les codes d'armoire de charge séparée, d'inondation, de modules de contrôle de
+
+16
+00:01:00,243 --> 00:01:08,012
+puissance et de commutation, ou de pistolet esclave, visent des organes qui n'existent probablement pas ici.
+
+17
+00:01:08,012 --> 00:01:15,853
+Les codes 41 et 42, contacteur de couplage, sont sans objet puisque l'entrée correspondante n'est pas câblée.
+
+18
+00:01:15,853 --> 00:01:21,177
+Enfin, les codes 59 à 61 et 68 à 70 sont absents ou sans cause documentée.
+
+19
+00:01:21,777 --> 00:01:22,472
+La règle :
+
+20
+00:01:22,472 --> 00:01:26,779
+on n'applique que les codes dont l'organe existe sur la borne.
+
+21
+00:01:26,779 --> 00:01:30,322
+La liste définitive doit être validée par l'UFMEEG.
+
+22
+00:01:30,922 --> 00:01:33,199
+Commençons par les organes de sécurité.
+
+23
+00:01:33,199 --> 00:01:35,767
+Le code 0 signale l'arrêt d'urgence enfoncé.
+
+24
+00:01:35,767 --> 00:01:41,605
+On vérifie qu'il n'y a pas de danger, puis on tourne le bouton vers la droite pour le déverrouiller.
+
+25
+00:01:41,605 --> 00:01:43,298
+C'est une action de niveau 1.
+
+26
+00:01:43,898 --> 00:01:47,267
+Les codes 1 et 46 signalent une détection de fumée :
+
+27
+00:01:47,267 --> 00:01:51,413
+un composant a brûlé, ou le capteur est défaillant ou mal câblé.
+
+28
+00:01:51,413 --> 00:01:57,438
+On sécurise d'abord, selon la conduite à tenir en cas de fumée, puis le niveau 2 remplace les
+
+29
+00:01:57,438 --> 00:01:59,316
+pièces brûlées ou le capteur.
+
+30
+00:01:59,916 --> 00:02:06,541
+Les codes 32 et 44 signalent un défaut du contrôle d'accès, c'est-à-dire du contact de porte :
+
+31
+00:02:06,541 --> 00:02:09,289
+micro-interrupteur décalé ou mal câblé.
+
+32
+00:02:09,289 --> 00:02:14,715
+Après consignation, on le réajuste, on le resserre et on vérifie son câblage.
+
+33
+00:02:14,715 --> 00:02:22,115
+Les codes 43 et 45, inondation, concernent un capteur qui n'est probablement pas présent sur notre borne.
+
+34
+00:02:22,715 --> 00:02:25,654
+Passons aux protections d'entrée et au réseau.
+
+35
+00:02:25,654 --> 00:02:29,168
+Le code 2 signale un défaut du disjoncteur alternatif :
+
+36
+00:02:29,168 --> 00:02:35,686
+il a déclenché suite à une surintensité ou un court-circuit, ou son contact auxiliaire est défaillant.
+
+37
+00:02:35,686 --> 00:02:40,350
+On vérifie l'aval avant de réarmer, ou on remplace le contact auxiliaire.
+
+38
+00:02:40,950 --> 00:02:43,588
+Le code 7 signale un parafoudre endommagé :
+
+39
+00:02:43,588 --> 00:02:46,471
+son témoin est rouge, on remplace la cartouche.
+
+40
+00:02:46,471 --> 00:02:51,011
+Les codes 15 et 16 signalent une surtension ou une sous-tension d'entrée :
+
+41
+00:02:51,011 --> 00:02:55,059
+le réseau est hors plage, ou le câblage de détection est desserré.
+
+42
+00:02:55,059 --> 00:02:58,679
+On mesure la tension au T G B T et on vérifie les serrages.
+
+43
+00:02:59,279 --> 00:03:03,413
+Les codes 38 et 39 signalent un défaut du contacteur d'entrée :
+
+44
+00:03:03,413 --> 00:03:05,710
+contact collé ou erreur de câblage.
+
+45
+00:03:05,710 --> 00:03:11,091
+Le code 40 signale un défaut de l'alimentation auxiliaire, qui relève du niveau 3.
+
+46
+00:03:11,091 --> 00:03:15,160
+Le code 62, enfin, signale un conducteur de terre déconnecté :
+
+47
+00:03:15,160 --> 00:03:19,492
+c'est un défaut de sécurité, on vérifie et on reconnecte la terre.
+
+48
+00:03:20,092 --> 00:03:23,361
+La sortie continue concentre plusieurs codes importants.
+
+49
+00:03:23,361 --> 00:03:28,965
+Les codes 3 et 33 signalent un contacteur de sortie hors service, souvent des contacts collés ou
+
+50
+00:03:28,965 --> 00:03:31,533
+dégradés par des arrêts d'urgence fréquents.
+
+51
+00:03:31,533 --> 00:03:33,051
+On remplace le contacteur.
+
+52
+00:03:33,051 --> 00:03:38,772
+C'est une raison de plus pour ne pas utiliser l'arrêt d'urgence comme un bouton d'arrêt ordinaire.
+
+53
+00:03:39,372 --> 00:03:44,421
+Le code 4 signale un fusible de sortie fondu, suite à un court-circuit en aval :
+
+54
+00:03:44,421 --> 00:03:48,081
+on cherche le court-circuit avant de remplacer le fusible.
+
+55
+00:03:48,081 --> 00:03:51,300
+Le code 5 signale un défaut du verrou électronique.
+
+56
+00:03:51,300 --> 00:03:55,402
+Les codes 8 et 34 signalent un défaut ou une alarme d'isolement :
+
+57
+00:03:55,402 --> 00:03:59,504
+on mesure l'isolement des câbles continus et on contrôle l'I M D.
+
+58
+00:04:00,104 --> 00:04:05,882
+Le code 9 signale une inversion de polarité, à vérifier sur le raccordement continu.
+
+59
+00:04:05,882 --> 00:04:09,459
+Le code 35 signale un défaut du circuit de décharge.
+
+60
+00:04:09,459 --> 00:04:15,719
+Les codes 57 et 58, enfin, signalent un défaut de décharge d'un module ou un contact collé.
+
+61
+00:04:16,319 --> 00:04:23,098
+Les codes 17, 18 et 19 signalent une surtension, une sous-tension ou une surintensité sur le bus continu.
+
+62
+00:04:23,098 --> 00:04:29,232
+La cause est souvent un défaut de régulation d'un module, ou un appel de courant excessif de la
+
+63
+00:04:29,232 --> 00:04:30,588
+batterie du véhicule.
+
+64
+00:04:31,188 --> 00:04:34,838
+Les codes 20 à 30 concernent les modules de puissance.
+
+65
+00:04:34,838 --> 00:04:39,908
+Les codes 21 à 24 signalent un défaut sur l'entrée alternative d'un module.
+
+66
+00:04:39,908 --> 00:04:42,747
+Le 25 un court-circuit en sortie continue.
+
+67
+00:04:42,747 --> 00:04:46,938
+Les codes 26 à 28 une surintensité ou une surtension continue.
+
+68
+00:04:46,938 --> 00:04:49,033
+Le 29 une surchauffe du module.
+
+69
+00:04:49,033 --> 00:04:52,481
+Et le 30 un défaut de communication avec le module.
+
+70
+00:04:53,081 --> 00:04:56,639
+Un module en défaut peut être isolé sans bloquer les autres.
+
+71
+00:04:56,639 --> 00:04:59,961
+La borne continue à charger, avec une puissance réduite.
+
+72
+00:04:59,961 --> 00:05:03,460
+Le niveau 2 vérifie la communication ou remplace le module.
+
+73
+00:05:04,060 --> 00:05:10,095
+Côté thermique, les codes 6 et 31 signalent un défaut de ventilateur, de la borne ou d'un module :
+
+74
+00:05:10,095 --> 00:05:12,804
+contact défectueux ou ventilateur endommagé.
+
+75
+00:05:12,804 --> 00:05:16,622
+Les ventilateurs sont commandés par les relais K A 1 et K A 2.
+
+76
+00:05:17,222 --> 00:05:23,000
+Les codes 11 et 36 signalent une surchauffe de la station, due à une sonde défaillante ou à une
+
+77
+00:05:23,000 --> 00:05:26,649
+ventilation insuffisante, typiquement des filtres encrassés.
+
+78
+00:05:26,649 --> 00:05:32,488
+Les codes 12 et 37 signalent une surchauffe de l'interface de charge, c'est-à-dire du pistolet :
+
+79
+00:05:32,488 --> 00:05:34,799
+câble endommagé ou contacts encrassés.
+
+80
+00:05:34,799 --> 00:05:37,110
+On nettoie ou on remplace le pistolet.
+
+81
+00:05:37,710 --> 00:05:41,251
+Viennent ensuite les codes liés au dialogue avec le véhicule.
+
+82
+00:05:41,251 --> 00:05:44,269
+Le code 10 signale un défaut du pilote de contrôle :
+
+83
+00:05:44,269 --> 00:05:49,320
+débranchement pendant la charge, alimentation auxiliaire anormale ou données invalides.
+
+84
+00:05:49,320 --> 00:05:52,687
+Le code 13 signale un pistolet non remis sur son support :
+
+85
+00:05:52,687 --> 00:05:54,776
+il suffit de l'insérer complètement.
+
+86
+00:05:55,377 --> 00:05:59,556
+Le code 14 signale un échec de communication avec le B M S :
+
+87
+00:05:59,556 --> 00:06:07,079
+batterie défaillante, problème d'alimentation auxiliaire, câble mal branché ou incompatibilité de protocole.
+
+88
+00:06:07,079 --> 00:06:13,349
+Les codes 55 et 56, enfin, signalent un défaut remonté par le B M S du véhicule lui-même :
+
+89
+00:06:13,349 --> 00:06:18,225
+c'est le véhicule qu'il faut faire contrôler, ce qui relève du client.
+
+90
+00:06:18,825 --> 00:06:22,065
+Enfin, les codes de communication et de comptage.
+
+91
+00:06:22,065 --> 00:06:25,966
+Le code 63, réseau hors ligne, est l'un des plus fréquents.
+
+92
+00:06:25,966 --> 00:06:28,479
+Les causes possibles sont nombreuses :
+
+93
+00:06:28,479 --> 00:06:35,025
+pas de carte SIM ou pas de réseau, mauvaise adresse I P, borne non déclarée dans eRiparto, mauvaise
+
+94
+00:06:35,025 --> 00:06:37,669
+adresse du serveur ou mauvais protocole.
+
+95
+00:06:37,669 --> 00:06:42,033
+Un arbre de dépannage spécifique lui est consacré dans la série D.
+
+96
+00:06:42,633 --> 00:06:46,049
+Le code 64 signale une anomalie du lecteur de cartes.
+
+97
+00:06:46,049 --> 00:06:52,107
+Le code 65 concerne le terminal de paiement bancaire, qui n'est pas activé sur le parc de S D.
+
+98
+00:06:52,107 --> 00:06:57,971
+Le code 66 signale une anomalie du compteur, souvent liée à un mauvais réglage du protocole
+
+99
+00:06:57,971 --> 00:07:00,420
+compteur dans le paramétrage du T C U.
+
+100
+00:07:01,020 --> 00:07:08,500
+Le code 67, C C U hors ligne, signale une rupture de la liaison canne interne entre le T C U et un C C U.
+
+101
+00:07:08,500 --> 00:07:13,844
+On vérifie le câble et la configuration du port canne, après consignation :
+
+102
+00:07:13,844 --> 00:07:16,693
+c'est une intervention de niveau 2 ou 3.
+
+103
+00:07:17,293 --> 00:07:21,898
+Pour terminer, voici les codes qui sont probablement sans objet sur notre borne.
+
+104
+00:07:21,898 --> 00:07:26,388
+Les codes 41 et 42 visent un contacteur de couplage entre groupes de modules :
+
+105
+00:07:26,388 --> 00:07:30,993
+l'entrée correspondante n'est pas câblée, et nos deux groupes sont indépendants.
+
+106
+00:07:31,593 --> 00:07:37,334
+Certains codes visent une armoire de charge séparée, alors que notre borne est monobloc.
+
+107
+00:07:37,334 --> 00:07:43,661
+Les codes 47 à 54 visent des modules de contrôle de puissance et de commutation qui n'ont pas été
+
+108
+00:07:43,661 --> 00:07:50,315
+identifiés sur la borne, tout comme l'unité de distribution et le pistolet esclave des codes 58 et 59.
+
+109
+00:07:50,315 --> 00:07:53,120
+Cette liste reste à confirmer par l'UFMEEG.
+
+110
+00:07:53,120 --> 00:07:57,425
+Si l'un de ces codes apparaît, photographiez l'écran et escaladez.
+
+111
+00:07:58,025 --> 00:07:59,750
+Un dernier point important.
+
+112
+00:07:59,750 --> 00:08:06,265
+Dans le paramétrage des C C U, on définit pour chaque organe comment son retour d'information est lu :
+
+113
+00:08:06,265 --> 00:08:09,268
+retour positif, retour négatif, ou sans retour.
+
+114
+00:08:09,268 --> 00:08:14,953
+Cela concerne le verrou électronique, la porte, les contacteurs et le détecteur de fumée.
+
+115
+00:08:15,553 --> 00:08:22,002
+Si un organe est réglé sans retour, la borne ne contrôle plus son état, et ses défauts ne remontent jamais.
+
+116
+00:08:22,002 --> 00:08:25,919
+Selon le manuel, c'est le réglage d'usine du verrou électronique.
+
+117
+00:08:25,919 --> 00:08:29,535
+La configuration réelle des bornes de S D doit être relevée.
+
+118
+00:08:29,535 --> 00:08:34,779
+Ne concluez donc jamais qu'un organe va bien simplement parce qu'aucun code n'apparaît.
+
+119
+00:08:35,379 --> 00:08:36,360
+Récapitulons.
+
+120
+00:08:36,360 --> 00:08:42,098
+La famille B décrit les défauts d'équipement, en décimal, organe par organe.
+
+121
+00:08:42,098 --> 00:08:43,230
+Côté sécurité :
+
+122
+00:08:43,230 --> 00:08:50,024
+0 pour l'arrêt d'urgence, 1 et 46 pour la fumée, 32 et 44 pour la porte, 62 pour la terre.
+
+123
+00:08:50,024 --> 00:08:51,685
+Côté sortie continue :
+
+124
+00:08:51,685 --> 00:08:58,856
+3 et 33 pour les contacteurs, 4 pour le fusible, 8 et 34 pour l'isolement, 35 pour la décharge.
+
+125
+00:08:58,856 --> 00:09:01,801
+Les modules occupent les codes 20 à 30.
+
+126
+00:09:01,801 --> 00:09:06,028
+Les températures, les codes 6, 11, 12 et leurs doublons.
+
+127
+00:09:06,028 --> 00:09:09,350
+Et la communication, les codes 63, 66 et 67.
+
+128
+00:09:09,950 --> 00:09:15,603
+Dans la prochaine vidéo, nous utiliserons ces codes dans une méthode de diagnostic structurée, avec
+
+129
+00:09:15,603 --> 00:09:17,659
+des arbres de décision par symptôme.
+

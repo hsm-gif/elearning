@@ -1,0 +1,520 @@
+1
+00:00:00,000 --> 00:00:04,232
+Bienvenue dans la série B, consacrée à la sécurité et à la maintenance.
+
+2
+00:00:04,232 --> 00:00:08,285
+Cette vidéo est sans doute la plus importante de toute la formation.
+
+3
+00:00:08,285 --> 00:00:13,114
+Une borne de recharge rapide concentre des tensions et des courants très élevés :
+
+4
+00:00:13,114 --> 00:00:19,075
+400 volts alternatifs sous près de 500 ampères à l'entrée, et jusqu'à 1000 volts continus en sortie.
+
+5
+00:00:19,675 --> 00:00:25,078
+Nous allons voir les risques spécifiques de la SAIEGADCE1, l'habilitation électrique, les
+
+6
+00:00:25,078 --> 00:00:31,029
+équipements de protection et l'outillage, les règles d'or du technicien, et la conduite à tenir en
+
+7
+00:00:31,029 --> 00:00:32,243
+situation d'urgence.
+
+8
+00:00:32,243 --> 00:00:36,068
+La procédure de consignation fait l'objet de la vidéo suivante.
+
+9
+00:00:36,668 --> 00:00:38,355
+Commençons par les risques.
+
+10
+00:00:38,355 --> 00:00:41,917
+Le premier est le choc électrique en courant alternatif :
+
+11
+00:00:41,917 --> 00:00:47,666
+la borne est alimentée en 400 volts triphasé, avec un courant pouvant atteindre 493 ampères.
+
+12
+00:00:47,666 --> 00:00:50,978
+Le second est le choc électrique en courant continu :
+
+13
+00:00:50,978 --> 00:00:56,977
+la sortie peut atteindre 1000 volts, et le bus continu interne est sous haute tension pendant le
+
+14
+00:00:56,977 --> 00:00:57,914
+fonctionnement.
+
+15
+00:00:58,514 --> 00:01:00,909
+Le troisième risque est moins intuitif :
+
+16
+00:01:00,909 --> 00:01:02,166
+l'énergie résiduelle.
+
+17
+00:01:02,166 --> 00:01:07,792
+Les condensateurs des modules de puissance et du bus continu restent chargés après la coupure.
+
+18
+00:01:07,792 --> 00:01:12,342
+Une tension dangereuse peut donc être présente alors que tout semble éteint.
+
+19
+00:01:12,942 --> 00:01:17,606
+Viennent ensuite l'arc électrique et les brûlures, liés aux courants très élevés ;
+
+20
+00:01:17,606 --> 00:01:22,440
+l'incendie, qu'il vienne d'un composant de la borne ou de la batterie d'un véhicule ;
+
+21
+00:01:22,440 --> 00:01:27,331
+la manutention, puisque la borne pèse 550 kilogrammes et que les modules sont lourds ;
+
+22
+00:01:27,331 --> 00:01:29,038
+et enfin le véhicule lui-même.
+
+23
+00:01:29,038 --> 00:01:33,190
+Dans le cadre de cette formation, on n'intervient jamais sur un véhicule.
+
+24
+00:01:33,790 --> 00:01:38,287
+L'habilitation électrique est un prérequis pour les techniciens de l'annexe 2.
+
+25
+00:01:38,287 --> 00:01:43,823
+Elle est délivrée par l'employeur, selon le recueil de prescriptions de sécurité en vigueur chez
+
+26
+00:01:43,823 --> 00:01:47,629
+Sonelgaz, généralement aligné sur la norme française N F C 18-510.
+
+27
+00:01:48,229 --> 00:01:54,772
+Le référentiel exact et les titres requis pour chaque tâche doivent être confirmés par la structure
+
+28
+00:01:54,772 --> 00:01:55,829
+Sécurité de S D.
+
+29
+00:01:55,829 --> 00:02:00,059
+Ce que nous présentons ici est une proposition, à faire valider.
+
+30
+00:02:00,659 --> 00:02:02,587
+La règle de base ne change pas :
+
+31
+00:02:02,587 --> 00:02:08,972
+chacun intervient uniquement dans les limites de son titre d'habilitation et de son niveau de maintenance.
+
+32
+00:02:09,572 --> 00:02:13,985
+Voici les principaux symboles de la norme, avec une proposition d'affectation.
+
+33
+00:02:13,985 --> 00:02:19,077
+B 0 et H 0 V concernent les non-électriciens qui effectuent des travaux non électriques au
+
+34
+00:02:19,077 --> 00:02:22,924
+voisinage, par exemple des agents d'agence présents près des bornes.
+
+35
+00:02:23,524 --> 00:02:26,599
+B S autorise des interventions élémentaires simples.
+
+36
+00:02:26,599 --> 00:02:29,084
+Attention, le B S a des limites strictes :
+
+37
+00:02:29,084 --> 00:02:33,875
+il ne permet pas de consigner l'armoire d'une borne ni d'y réaliser un dépannage.
+
+38
+00:02:33,875 --> 00:02:38,548
+B R correspond au chargé d'intervention générale, qui peut dépanner et mesurer.
+
+39
+00:02:38,548 --> 00:02:40,973
+B C correspond au chargé de consignation.
+
+40
+00:02:41,573 --> 00:02:48,045
+B 1 V et B 2 V concernent l'exécutant et le chargé de travaux, par exemple pour remplacer un module
+
+41
+00:02:48,045 --> 00:02:49,156
+ou un contacteur.
+
+42
+00:02:49,156 --> 00:02:56,150
+Enfin, B E manœuvre ou essai concerne les manœuvres, essais et mesurages, comme lors d'une mise en service.
+
+43
+00:02:56,150 --> 00:03:00,138
+Encore une fois, cette affectation doit être validée par S D.
+
+44
+00:03:00,738 --> 00:03:04,366
+Les équipements de protection individuelle sont obligatoires.
+
+45
+00:03:04,366 --> 00:03:10,075
+Pour les mains, des gants isolants de classe 0, prévus pour 1000 volts alternatifs et 1500 volts
+
+46
+00:03:10,075 --> 00:03:14,536
+continus, portés avec des surgants en cuir qui les protègent mécaniquement.
+
+47
+00:03:14,536 --> 00:03:16,974
+Pour le visage, un écran facial anti-arc.
+
+48
+00:03:16,974 --> 00:03:23,041
+Des vêtements non propagateurs de flamme, des chaussures de sécurité et un casque complètent la tenue.
+
+49
+00:03:23,641 --> 00:03:29,506
+La protection collective comprend un tapis isolant, le balisage de la zone de travail, et le
+
+50
+00:03:29,506 --> 00:03:31,163
+matériel de consignation :
+
+51
+00:03:31,163 --> 00:03:32,502
+cadenas et pancartes.
+
+52
+00:03:32,502 --> 00:03:35,371
+Vérifiez vos gants avant chaque utilisation :
+
+53
+00:03:35,371 --> 00:03:38,049
+un gant percé ou craquelé ne protège plus.
+
+54
+00:03:38,649 --> 00:03:42,371
+L'outillage doit être adapté aux tensions de la borne.
+
+55
+00:03:42,371 --> 00:03:49,126
+Le vérificateur d'absence de tension, le V A T, doit être conforme à la norme 61243 partie 3, avec
+
+56
+00:03:49,126 --> 00:03:53,813
+un calibre d'au moins 1000 volts alternatifs et 1500 volts continus.
+
+57
+00:03:53,813 --> 00:03:57,259
+On le contrôle avant et après chaque vérification.
+
+58
+00:03:57,859 --> 00:04:01,614
+Le multimètre doit être au minimum de catégorie 3, 1000 volts.
+
+59
+00:04:01,614 --> 00:04:07,547
+On utilise aussi une pince ampèremétrique alternative et continue, un mégohmmètre pour les mesures
+
+60
+00:04:07,547 --> 00:04:13,057
+d'isolement, en respectant les précautions du constructeur, et une caméra thermique pour la
+
+61
+00:04:13,057 --> 00:04:14,450
+maintenance préventive.
+
+62
+00:04:15,050 --> 00:04:17,550
+Les outils à main sont isolés 1000 volts.
+
+63
+00:04:17,550 --> 00:04:23,221
+On prévoit enfin une clé dynamométrique pour les serrages, une clé U S B contenant le fichier
+
+64
+00:04:23,221 --> 00:04:28,344
+sanway pour l'extraction des logs, et un ordinateur portable avec un câble Ethernet.
+
+65
+00:04:28,944 --> 00:04:31,491
+Voici les six règles d'or du technicien.
+
+66
+00:04:31,491 --> 00:04:32,510
+Première règle :
+
+67
+00:04:32,510 --> 00:04:36,076
+jamais d'intervention dans l'armoire pendant une charge.
+
+68
+00:04:36,076 --> 00:04:37,094
+Deuxième règle :
+
+69
+00:04:37,094 --> 00:04:41,552
+on ne shunte jamais le contact de porte, ni aucun capteur de sécurité.
+
+70
+00:04:42,152 --> 00:04:43,248
+Troisième règle :
+
+71
+00:04:43,248 --> 00:04:47,051
+un disjoncteur qui déclenche ne se réarme pas à répétition.
+
+72
+00:04:47,051 --> 00:04:48,856
+On cherche d'abord la cause.
+
+73
+00:04:48,856 --> 00:04:49,952
+Quatrième règle :
+
+74
+00:04:49,952 --> 00:04:56,850
+on n'ouvre jamais la borne sous la pluie, car l'indice de protection I P 54 n'est garanti que porte fermée.
+
+75
+00:04:57,450 --> 00:04:58,624
+Cinquième règle :
+
+76
+00:04:58,624 --> 00:05:05,458
+un pistolet endommagé est mis hors service immédiatement, en le passant indisponible dans eRiparto.
+
+77
+00:05:05,458 --> 00:05:06,494
+Sixième règle :
+
+78
+00:05:06,494 --> 00:05:12,845
+toute intervention est tracée, par une fiche d'intervention et par sa clôture dans eRiparto.
+
+79
+00:05:13,445 --> 00:05:15,531
+Revenons sur la deuxième règle.
+
+80
+00:05:15,531 --> 00:05:20,510
+Le contact de porte est un micro-interrupteur à contact normalement fermé.
+
+81
+00:05:20,510 --> 00:05:26,969
+Quand la porte s'ouvre, il le signale à la carte de contrôle, ce qui arrête la charge et affiche
+
+82
+00:05:26,969 --> 00:05:28,248
+les codes 32 ou 44.
+
+83
+00:05:28,848 --> 00:05:33,880
+Ce contact protège directement la personne qui ouvrirait la porte pendant le fonctionnement.
+
+84
+00:05:33,880 --> 00:05:37,436
+Le shunter, c'est autoriser la borne à fonctionner porte ouverte.
+
+85
+00:05:37,436 --> 00:05:42,632
+Un défaut de contact de porte se traite en le réajustant, en le resserrant ou en le remplaçant,
+
+86
+00:05:42,632 --> 00:05:45,531
+toujours après consignation, et jamais en le pontant.
+
+87
+00:05:46,131 --> 00:05:49,529
+Un disjoncteur qui déclenche protège quelque chose.
+
+88
+00:05:49,529 --> 00:05:51,328
+Il y a toujours une cause :
+
+89
+00:05:51,328 --> 00:05:55,060
+un court-circuit, une surcharge ou une fuite à la terre.
+
+90
+00:05:55,060 --> 00:06:01,190
+Avant de le réarmer, on observe, on recherche la cause en aval et, si nécessaire, on mesure.
+
+91
+00:06:01,790 --> 00:06:07,231
+Pour Q F 1, après un déclenchement différentiel, on appuie d'abord sur le bouton-voyant de
+
+92
+00:06:07,231 --> 00:06:09,588
+réarmement, puis on referme la manette.
+
+93
+00:06:09,588 --> 00:06:15,332
+Si les déclenchements se répètent sans cause visible, on escalade au niveau supérieur, et on ne
+
+94
+00:06:15,332 --> 00:06:16,662
+modifie aucun réglage.
+
+95
+00:06:17,262 --> 00:06:19,740
+En cas de fumée ou de feu sur la borne :
+
+96
+00:06:19,740 --> 00:06:25,441
+on appuie sur l'arrêt d'urgence, on coupe l'alimentation en amont au T G B T, on éloigne les
+
+97
+00:06:25,441 --> 00:06:31,513
+personnes, on utilise un extincteur au dioxyde de carbone ou à poudre adapté aux feux électriques,
+
+98
+00:06:31,513 --> 00:06:33,992
+et on alerte la Protection civile au 14.
+
+99
+00:06:34,592 --> 00:06:38,192
+Si c'est la batterie du véhicule qui brûle, on n'intervient pas :
+
+100
+00:06:38,192 --> 00:06:42,401
+un feu de batterie est très difficile à éteindre et dégage des gaz toxiques.
+
+101
+00:06:42,401 --> 00:06:46,887
+On évacue, on coupe l'alimentation de la borne et on alerte la Protection civile.
+
+102
+00:06:47,487 --> 00:06:51,515
+En cas d'inondation ou de présence d'eau au sol, on n'approche pas.
+
+103
+00:06:51,515 --> 00:06:54,883
+On coupe en amont, et l'intervention relève du niveau 2.
+
+104
+00:06:55,483 --> 00:07:00,951
+Face à une personne électrisée, la première règle est de ne pas la toucher, sous peine de devenir
+
+105
+00:07:00,951 --> 00:07:01,910
+soi-même victime.
+
+106
+00:07:01,910 --> 00:07:06,082
+On coupe l'alimentation, par l'arrêt d'urgence et par la coupure en amont.
+
+107
+00:07:06,082 --> 00:07:07,322
+On alerte les secours.
+
+108
+00:07:07,322 --> 00:07:11,551
+Et on pratique les gestes de premiers secours uniquement si l'on est formé.
+
+109
+00:07:12,151 --> 00:07:17,317
+Les numéros d'urgence locaux définis par S D doivent être affichés sur chaque site.
+
+110
+00:07:17,917 --> 00:07:19,113
+Deux derniers points.
+
+111
+00:07:19,113 --> 00:07:20,309
+D'abord le véhicule :
+
+112
+00:07:20,309 --> 00:07:25,776
+le technicien n'intervient jamais sur la batterie ni sur le circuit haute tension d'un véhicule.
+
+113
+00:07:25,776 --> 00:07:28,794
+Si un pistolet reste verrouillé, on ne le force pas :
+
+114
+00:07:28,794 --> 00:07:33,521
+on arrête la session, puis on demande un déverrouillage à distance depuis eRiparto.
+
+115
+00:07:34,121 --> 00:07:35,526
+Ensuite la manutention.
+
+116
+00:07:35,526 --> 00:07:39,800
+La borne pèse 550 kilogrammes et les modules de puissance sont lourds.
+
+117
+00:07:39,800 --> 00:07:43,647
+On utilise des moyens de levage adaptés et on travaille à deux.
+
+118
+00:07:43,647 --> 00:07:49,693
+Et comme la borne est installée sur un parking, on balise la zone de travail pour se protéger de la
+
+119
+00:07:49,693 --> 00:07:51,281
+circulation des véhicules.
+
+120
+00:07:51,881 --> 00:07:52,711
+Récapitulons.
+
+121
+00:07:52,711 --> 00:07:58,463
+Les risques sont le courant alternatif à 400 volts, le courant continu jusqu'à 1000 volts,
+
+122
+00:07:58,463 --> 00:08:04,086
+l'énergie résiduelle des condensateurs après coupure, l'arc électrique, l'incendie et la
+
+123
+00:08:04,086 --> 00:08:06,834
+manutention d'une borne de 550 kilogrammes.
+
+124
+00:08:07,434 --> 00:08:12,093
+On intervient avec une habilitation valide, dans les limites de son titre.
+
+125
+00:08:12,093 --> 00:08:18,074
+On porte des gants de classe 0 avec surgants, un écran facial et des vêtements ignifugés, et on
+
+126
+00:08:18,074 --> 00:08:19,585
+utilise un V A T adapté.
+
+127
+00:08:19,585 --> 00:08:21,600
+On respecte les six règles d'or.
+
+128
+00:08:21,600 --> 00:08:22,922
+Et en cas d'urgence :
+
+129
+00:08:22,922 --> 00:08:27,392
+arrêt d'urgence, coupure en amont, éloignement des personnes et alerte.
+
+130
+00:08:27,992 --> 00:08:33,031
+Dans la prochaine vidéo, nous détaillerons pas à pas la consignation de la SAIEGADCE1.
+

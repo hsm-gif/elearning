@@ -1,0 +1,524 @@
+1
+00:00:00,000 --> 00:00:05,340
+La consignation est l'ensemble des opérations qui permettent de mettre un équipement en sécurité
+
+2
+00:00:05,340 --> 00:00:10,736
+avant d'y travailler, et de garantir qu'il ne sera pas remis sous tension pendant l'intervention.
+
+3
+00:00:10,736 --> 00:00:15,743
+Sur la SAIEGADCE1, elle présente des particularités importantes, liées à son architecture.
+
+4
+00:00:16,343 --> 00:00:22,676
+Cette vidéo détaille la procédure adaptée à la borne, étape par étape, puis la remise sous tension.
+
+5
+00:00:22,676 --> 00:00:29,329
+Elle a été relue par un relecteur indépendant à partir du schéma électrique et de la norme N F C 18-510.
+
+6
+00:00:29,329 --> 00:00:33,679
+Certains points restent à confirmer par le constructeur et par S D :
+
+7
+00:00:33,679 --> 00:00:35,534
+ils sont signalés comme tels.
+
+8
+00:00:36,134 --> 00:00:39,726
+On consigne avant toute ouverture de l'armoire au-delà de l'écran :
+
+9
+00:00:39,726 --> 00:00:44,766
+avant tout remplacement de composant, tout resserrage, toute mesure à l'intérieur de la borne.
+
+10
+00:00:44,766 --> 00:00:49,323
+C'est aussi le cas lors des scénarios d'évaluation qui impliquent d'ouvrir l'armoire.
+
+11
+00:00:49,923 --> 00:00:52,502
+Rappelez-vous la leçon de l'architecture :
+
+12
+00:00:52,502 --> 00:00:55,387
+ouvrir Q F 1 ne met pas l'armoire hors tension.
+
+13
+00:00:55,387 --> 00:01:00,361
+Q F 2, Q F 4 et Q F 5 sont raccordés en amont de Q F 1, sur ses bornes d'arrivée.
+
+14
+00:01:00,361 --> 00:01:04,352
+Ils restent sous tension tant que le départ du T G B T est fermé.
+
+15
+00:01:04,352 --> 00:01:09,079
+La séparation se fait donc au T G B T, et avant toute ouverture de l'armoire.
+
+16
+00:01:09,679 --> 00:01:12,144
+Voici les étapes de la consignation.
+
+17
+00:01:12,144 --> 00:01:13,581
+Étape zéro, préparer.
+
+18
+00:01:13,581 --> 00:01:15,634
+Étape un, séparer, au T G B T.
+
+19
+00:01:15,634 --> 00:01:18,715
+Étape deux, condamner l'organe de séparation.
+
+20
+00:01:18,715 --> 00:01:22,822
+Étape trois, identifier l'équipement sur le lieu de travail.
+
+21
+00:01:22,822 --> 00:01:27,887
+Étape quatre, attendre la décharge des condensateurs, au moins une minute.
+
+22
+00:01:27,887 --> 00:01:30,762
+Étape cinq, vérifier l'absence de tension.
+
+23
+00:01:30,762 --> 00:01:36,580
+Étape six, mettre à la terre et en court-circuit, lorsque le recueil de S D l'impose.
+
+24
+00:01:37,180 --> 00:01:39,304
+Reprenons chaque étape en détail.
+
+25
+00:01:39,904 --> 00:01:42,978
+Avant de toucher quoi que ce soit, on prépare.
+
+26
+00:01:42,978 --> 00:01:49,525
+On identifie la borne par son numéro, celui qui s'affiche à l'écran et dans eRiparto, et on repère
+
+27
+00:01:49,525 --> 00:01:51,863
+le départ correspondant au T G B T.
+
+28
+00:01:52,463 --> 00:01:57,806
+On prévient la Direction de Distribution, et on passe la borne indisponible dans eRiparto, pour
+
+29
+00:01:57,806 --> 00:02:01,124
+qu'aucun client ne tente de charger pendant l'intervention.
+
+30
+00:02:01,724 --> 00:02:06,622
+On vérifie qu'aucune charge n'est en cours et qu'aucun véhicule n'est raccordé.
+
+31
+00:02:06,622 --> 00:02:08,606
+Enfin, on prépare son matériel :
+
+32
+00:02:08,606 --> 00:02:13,938
+équipements de protection, V A T, cadenas personnel, pancartes et balisage de la zone.
+
+33
+00:02:14,538 --> 00:02:15,568
+Première étape :
+
+34
+00:02:15,568 --> 00:02:19,885
+séparer, c'est-à-dire ouvrir l'organe qui isole la borne du réseau.
+
+35
+00:02:19,885 --> 00:02:23,880
+Pour la SAIEGADCE1, cet organe est le départ amont au T G B T.
+
+36
+00:02:23,880 --> 00:02:29,549
+C'est cette séparation qui fait foi, et elle se fait avant toute ouverture de l'armoire.
+
+37
+00:02:30,149 --> 00:02:35,167
+L'ouverture des disjoncteurs internes, de Q F 1 à Q F 5, est facultative.
+
+38
+00:02:35,167 --> 00:02:41,354
+Elle peut être faite en complément, mais elle ne remplace jamais la séparation au T G B T.
+
+39
+00:02:41,354 --> 00:02:45,891
+L'ordre logique proposé est l'inverse de l'ordre d'enclenchement :
+
+40
+00:02:45,891 --> 00:02:48,572
+Q F 2, Q F 3, Q F 1, Q F 5, puis Q F 4.
+
+41
+00:02:48,572 --> 00:02:51,872
+Cet ordre reste à confirmer par le constructeur.
+
+42
+00:02:52,472 --> 00:02:53,412
+Deuxième étape :
+
+43
+00:02:53,412 --> 00:02:53,999
+condamner.
+
+44
+00:02:53,999 --> 00:02:59,347
+On bloque l'organe de séparation du T G B T en position ouverte, avec un cadenas personnel.
+
+45
+00:02:59,347 --> 00:03:03,343
+Chaque intervenant pose son propre cadenas et garde sa clé sur lui :
+
+46
+00:03:03,343 --> 00:03:07,750
+personne ne peut ainsi refermer le départ tant qu'un intervenant travaille.
+
+47
+00:03:08,350 --> 00:03:10,949
+On appose aussi une pancarte bien visible :
+
+48
+00:03:10,949 --> 00:03:13,064
+ne pas manœuvrer, travaux en cours.
+
+49
+00:03:13,664 --> 00:03:14,630
+Troisième étape :
+
+50
+00:03:14,630 --> 00:03:15,255
+identifier.
+
+51
+00:03:15,255 --> 00:03:20,599
+On s'assure que la borne sur laquelle on va travailler est bien celle qui est alimentée par le
+
+52
+00:03:20,599 --> 00:03:22,588
+départ que l'on vient de condamner.
+
+53
+00:03:22,588 --> 00:03:27,306
+On compare le numéro de la borne, le repère du départ et le plan de l'installation.
+
+54
+00:03:27,906 --> 00:03:33,570
+Sur un site équipé de plusieurs bornes, la confusion entre deux départs est le risque principal.
+
+55
+00:03:33,570 --> 00:03:35,812
+Ne vous fiez jamais à une supposition.
+
+56
+00:03:36,412 --> 00:03:37,393
+Quatrième étape :
+
+57
+00:03:37,393 --> 00:03:37,912
+attendre.
+
+58
+00:03:37,912 --> 00:03:43,332
+Les condensateurs des modules de puissance et du bus continu restent chargés après la coupure.
+
+59
+00:03:43,332 --> 00:03:46,101
+SAIEG indique un temps de décharge d'une minute.
+
+60
+00:03:46,101 --> 00:03:50,483
+On attend donc au moins une minute après la coupure avant d'aller plus loin.
+
+61
+00:03:51,083 --> 00:03:52,119
+Mais attention :
+
+62
+00:03:52,119 --> 00:03:56,328
+ce délai ne remplace jamais la vérification d'absence de tension.
+
+63
+00:03:56,328 --> 00:04:02,737
+Si, à l'étape suivante, on mesure encore une tension sur le bus continu, on attend et on recommence
+
+64
+00:04:02,737 --> 00:04:03,773
+la vérification.
+
+65
+00:04:04,373 --> 00:04:05,380
+Cinquième étape :
+
+66
+00:04:05,380 --> 00:04:07,570
+la vérification d'absence de tension.
+
+67
+00:04:07,570 --> 00:04:13,608
+On utilise un V A T conforme, que l'on contrôle avant et après la vérification, sur une source connue.
+
+68
+00:04:13,608 --> 00:04:19,173
+Tant que l'absence de tension n'est pas vérifiée, l'installation est considérée sous tension :
+
+69
+00:04:19,173 --> 00:04:22,903
+on porte donc les gants isolants de classe 0 et l'écran facial.
+
+70
+00:04:23,503 --> 00:04:29,515
+Côté alternatif, on vérifie entre phases, entre chaque phase et le neutre, entre chaque phase et la
+
+71
+00:04:29,515 --> 00:04:31,823
+terre, et entre le neutre et la terre.
+
+72
+00:04:31,823 --> 00:04:37,593
+On vérifie en particulier sur les bornes d'arrivée de Q F 1, en bas de l'appareil, puisqu'elles
+
+73
+00:04:37,593 --> 00:04:39,536
+alimentent aussi Q F 2 et Q F 5.
+
+74
+00:04:40,136 --> 00:04:45,935
+Côté continu, on vérifie entre le plus et le moins, entre le plus et la terre, et entre le moins et
+
+75
+00:04:45,935 --> 00:04:49,157
+la terre, sur le bus continu et sur la sortie pistolet.
+
+76
+00:04:49,757 --> 00:04:50,581
+Sixième étape :
+
+77
+00:04:50,581 --> 00:04:55,967
+la mise à la terre et en court-circuit des conducteurs, lorsque le recueil de prescriptions de S D
+
+78
+00:04:55,967 --> 00:05:00,309
+l'impose, par exemple en cas de risque de réalimentation ou de tension induite.
+
+79
+00:05:00,309 --> 00:05:05,749
+Elle garantit qu'une remise sous tension accidentelle provoquerait le déclenchement des protections
+
+80
+00:05:05,749 --> 00:05:07,288
+plutôt qu'une électrisation.
+
+81
+00:05:07,888 --> 00:05:12,486
+Retenez que ces dispositifs devront être retirés avant toute remise sous tension.
+
+82
+00:05:13,086 --> 00:05:15,855
+La remise sous tension suit un ordre précis.
+
+83
+00:05:15,855 --> 00:05:16,106
+Un :
+
+84
+00:05:16,106 --> 00:05:22,274
+on retire les dispositifs de mise à la terre et en court-circuit, les outils et le matériel, et on
+
+85
+00:05:22,274 --> 00:05:24,539
+fait sortir le personnel de la zone.
+
+86
+00:05:24,539 --> 00:05:24,917
+Deux :
+
+87
+00:05:24,917 --> 00:05:27,749
+chaque intervenant retire son propre cadenas.
+
+88
+00:05:27,749 --> 00:05:30,329
+Personne ne retire le cadenas d'un autre.
+
+89
+00:05:30,329 --> 00:05:32,091
+On retire aussi la pancarte.
+
+90
+00:05:32,691 --> 00:05:33,199
+Trois :
+
+91
+00:05:33,199 --> 00:05:35,522
+on referme le départ au T G B T.
+
+92
+00:05:35,522 --> 00:05:36,103
+Quatre :
+
+93
+00:05:36,103 --> 00:05:43,288
+on réenclenche les disjoncteurs internes, avec les équipements de protection, dans l'ordre normal :
+
+94
+00:05:43,288 --> 00:05:46,119
+Q F 4, Q F 5, Q F 1, Q F 3, puis Q F 2.
+
+95
+00:05:46,119 --> 00:05:53,086
+Si Q F 1 a déclenché sur un défaut différentiel, on aura recherché la cause, puis appuyé sur son
+
+96
+00:05:53,086 --> 00:05:57,223
+bouton-voyant de réarmement avant de refermer la manette.
+
+97
+00:05:57,823 --> 00:05:58,203
+Cinq :
+
+98
+00:05:58,203 --> 00:06:01,496
+on referme l'armoire et on réarme l'arrêt d'urgence.
+
+99
+00:06:01,496 --> 00:06:01,812
+Six :
+
+100
+00:06:01,812 --> 00:06:07,575
+on contrôle que l'écran démarre et que le voyant vert est allumé, puis que la borne revient
+
+101
+00:06:07,575 --> 00:06:10,931
+disponible dans eRiparto, avec ses trois connecteurs.
+
+102
+00:06:11,531 --> 00:06:12,815
+Pourquoi cet ordre ?
+
+103
+00:06:12,815 --> 00:06:15,960
+On commence par Q F 4, qui alimente la commande :
+
+104
+00:06:15,960 --> 00:06:20,647
+les cartes démarrent, et la borne reprend le contrôle de ses contacteurs.
+
+105
+00:06:20,647 --> 00:06:25,718
+Puis Q F 5, qui remet en service le parafoudre, avant d'alimenter la puissance.
+
+106
+00:06:26,318 --> 00:06:32,176
+Viennent ensuite Q F 1, qui alimente les modules continus, puis la branche alternative :
+
+107
+00:06:32,176 --> 00:06:35,970
+d'abord le différentiel Q F 3, puis le disjoncteur Q F 2.
+
+108
+00:06:35,970 --> 00:06:40,030
+C'est l'ordre indiqué par la fiche technique du constructeur.
+
+109
+00:06:40,630 --> 00:06:43,126
+Résumons les erreurs à ne jamais commettre.
+
+110
+00:06:43,126 --> 00:06:45,158
+Considérer que Q F 1 ouvert suffit.
+
+111
+00:06:45,158 --> 00:06:48,002
+Ouvrir l'armoire avant d'avoir séparé au T G B T.
+
+112
+00:06:48,002 --> 00:06:54,329
+Supprimer l'attente de décharge, ou au contraire remplacer la vérification d'absence de tension par ce délai.
+
+113
+00:06:54,329 --> 00:06:57,522
+Oublier le neutre dans la vérification côté alternatif.
+
+114
+00:06:57,522 --> 00:06:59,438
+Retirer le cadenas d'un collègue.
+
+115
+00:06:59,438 --> 00:07:04,372
+Et remettre sous tension avec la mise à la terre et en court-circuit encore en place.
+
+116
+00:07:04,972 --> 00:07:10,394
+Lors de l'évaluation pratique, toute faute de sécurité de ce type est éliminatoire.
+
+117
+00:07:10,994 --> 00:07:13,906
+Quelques points sont encore en attente de validation :
+
+118
+00:07:13,906 --> 00:07:18,651
+l'ordre d'ouverture des disjoncteurs internes, le référentiel d'habilitation de S D, les
+
+119
+00:07:18,651 --> 00:07:23,666
+précautions à prendre avant un essai d'isolement au mégohmmètre, puisque l'étiquette de Q F 1
+
+120
+00:07:23,666 --> 00:07:28,789
+avertit qu'un essai diélectrique mal réalisé peut endommager son électronique, et les cas où la
+
+121
+00:07:28,789 --> 00:07:31,323
+mise à la terre et en court-circuit est exigée.
+
+122
+00:07:31,923 --> 00:07:37,484
+En attendant ces validations, appliquez la procédure la plus protectrice, celle que nous venons de présenter.
+
+123
+00:07:38,084 --> 00:07:38,877
+Récapitulons.
+
+124
+00:07:38,877 --> 00:07:43,512
+On sépare au T G B T avant toute ouverture, car Q F 1 seul ne suffit jamais.
+
+125
+00:07:43,512 --> 00:07:48,330
+On s'assure qu'aucun véhicule n'est raccordé et on passe la borne indisponible.
+
+126
+00:07:48,330 --> 00:07:53,636
+On condamne avec son cadenas personnel et une pancarte, et on identifie la bonne borne.
+
+127
+00:07:53,636 --> 00:07:59,186
+On attend au moins une minute, puis on vérifie l'absence de tension côté alternatif, neutre
+
+128
+00:07:59,186 --> 00:08:02,419
+compris, et côté continu, avec gants et écran facial.
+
+129
+00:08:03,019 --> 00:08:09,740
+À la remise sous tension, on retire la mise à la terre et les outils, chacun retire son cadenas, on
+
+130
+00:08:09,740 --> 00:08:17,073
+referme le départ, on réenclenche dans l'ordre Q F 4, Q F 5, Q F 1, Q F 3, Q F 2, puis on referme l'armoire.
+
+131
+00:08:17,073 --> 00:08:20,875
+Dans la prochaine vidéo, nous aborderons la maintenance.
+

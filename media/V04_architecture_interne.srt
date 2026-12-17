@@ -1,0 +1,656 @@
+1
+00:00:00,000 --> 00:00:05,448
+Dans cette vidéo, nous ouvrons l'armoire de la borne SAIEGADCE1, pour comprendre comment l'énergie
+
+2
+00:00:05,448 --> 00:00:10,785
+circule depuis le réseau jusqu'aux trois pistolets, et comment l'électronique pilote l'ensemble.
+
+3
+00:00:11,385 --> 00:00:13,929
+Cette connaissance est la base du diagnostic :
+
+4
+00:00:13,929 --> 00:00:19,294
+quand un code s'affiche, vous devez savoir à quel organe il correspond et où se trouve cet organe
+
+5
+00:00:19,294 --> 00:00:20,124
+dans l'armoire.
+
+6
+00:00:20,124 --> 00:00:21,120
+Rappel important :
+
+7
+00:00:21,120 --> 00:00:24,936
+aucune ouverture de l'armoire ne se fait sans consignation préalable.
+
+8
+00:00:24,936 --> 00:00:27,314
+La procédure est détaillée dans la série B.
+
+9
+00:00:27,914 --> 00:00:34,618
+L'énergie arrive du tableau général basse tension, le T G B T, en triphasé 400 volts avec neutre et terre.
+
+10
+00:00:34,618 --> 00:00:40,753
+Derrière l'arrivée, on trouve cinq appareils de protection, repérés Q F 1 à Q F 5, qui alimentent
+
+11
+00:00:40,753 --> 00:00:41,765
+quatre branches.
+
+12
+00:00:42,365 --> 00:00:48,362
+La branche des auxiliaires, protégée par Q F 4, alimente toute l'électronique de commande.
+
+13
+00:00:48,362 --> 00:00:51,561
+La branche du parafoudre est protégée par Q F 5.
+
+14
+00:00:51,561 --> 00:00:57,958
+La branche de puissance continue, protégée par Q F 1, alimente les dix modules qui produisent le
+
+15
+00:00:57,958 --> 00:01:00,824
+courant continu pour le CCS2 et le Chadémo.
+
+16
+00:01:00,824 --> 00:01:06,688
+Enfin, la branche alternative, protégée par Q F 2 et Q F 3, alimente le pistolet Type 2.
+
+17
+00:01:07,288 --> 00:01:09,674
+Voici les cinq protections d'entrée.
+
+18
+00:01:09,674 --> 00:01:16,038
+Q F 4 est un disjoncteur différentiel de 16 ampères, 30 milliampères, qui protège l'alimentation
+
+19
+00:01:16,038 --> 00:01:17,563
+auxiliaire de commande.
+
+20
+00:01:17,563 --> 00:01:22,601
+Q F 5 est un disjoncteur tripolaire de 32 ampères qui protège le parafoudre.
+
+21
+00:01:23,201 --> 00:01:25,837
+Q F 1 est le gros appareil de l'armoire :
+
+22
+00:01:25,837 --> 00:01:31,494
+un disjoncteur différentiel Nader de 630 ampères, tripolaire, 30 milliampères de type A.
+
+23
+00:01:31,494 --> 00:01:34,451
+Il alimente les modules de puissance continue.
+
+24
+00:01:35,051 --> 00:01:41,847
+Côté alternatif, Q F 3 est un interrupteur différentiel de type B, de 40 ampères, tétrapolaire, 30
+
+25
+00:01:41,847 --> 00:01:42,749
+milliampères.
+
+26
+00:01:42,749 --> 00:01:48,019
+Attention, une ancienne version de la fiche technique indiquait 63 ampères :
+
+27
+00:01:48,019 --> 00:01:53,012
+la valeur correcte, lue sur l'appareil et sur le schéma, est 40 ampères.
+
+28
+00:01:53,012 --> 00:01:59,669
+Q F 2 est un disjoncteur tétrapolaire de 63 ampères, courbe C, qui protège la branche contre les
+
+29
+00:01:59,669 --> 00:02:00,640
+surintensités.
+
+30
+00:02:01,240 --> 00:02:06,303
+Retenez maintenant un point de sécurité capital, confirmé par le schéma électrique.
+
+31
+00:02:06,303 --> 00:02:09,169
+Ouvrir Q F 1 ne met pas l'armoire hors tension.
+
+32
+00:02:09,769 --> 00:02:16,775
+En effet, Q F 1 est alimenté par le bas, et sur ses bornes d'arrivée sont aussi raccordés Q F 2 et Q F 5.
+
+33
+00:02:16,775 --> 00:02:20,244
+Q F 4, lui, est alimenté depuis Q F 5, côté arrivée.
+
+34
+00:02:20,244 --> 00:02:23,446
+Les trois appareils sont donc en amont de Q F 1.
+
+35
+00:02:24,046 --> 00:02:24,807
+Conséquence :
+
+36
+00:02:24,807 --> 00:02:28,317
+ouvrir Q F 1 ne coupe que les modules de puissance continue.
+
+37
+00:02:28,317 --> 00:02:34,110
+La branche alternative, les auxiliaires et le parafoudre restent sous tension tant que le départ du
+
+38
+00:02:34,110 --> 00:02:35,163
+T G B T est fermé.
+
+39
+00:02:35,163 --> 00:02:40,838
+C'est pourquoi la séparation se fait toujours au T G B T, comme nous le verrons dans la vidéo sur
+
+40
+00:02:40,838 --> 00:02:41,775
+la consignation.
+
+41
+00:02:42,375 --> 00:02:44,129
+Arrêtons-nous sur Q F 1.
+
+42
+00:02:44,129 --> 00:02:51,364
+C'est un Nader N D M 3 L 800, de calibre 630 ampères, avec un pouvoir de coupure de 70 kiloampères.
+
+43
+00:02:51,364 --> 00:02:58,234
+Sa fonction différentielle est de 30 milliampères, type A, réglable de 30 à 1000 milliampères.
+
+44
+00:02:58,834 --> 00:03:01,319
+Deux pièges de lecture sur son étiquette.
+
+45
+00:03:01,319 --> 00:03:06,835
+La mention Cat A désigne la catégorie d'emploi du disjoncteur, pas le type de différentiel.
+
+46
+00:03:06,835 --> 00:03:12,534
+Et une inscription en chinois indique que l'appareil doit être alimenté par le bas uniquement.
+
+47
+00:03:13,134 --> 00:03:18,788
+Après un déclenchement différentiel, il faut d'abord appuyer sur le bouton-voyant de réarmement,
+
+48
+00:03:18,788 --> 00:03:20,260
+puis refermer la manette.
+
+49
+00:03:20,260 --> 00:03:21,556
+Et une règle absolue :
+
+50
+00:03:21,556 --> 00:03:26,562
+les techniciens ne touchent jamais aux sélecteurs de sensibilité et de temporisation.
+
+51
+00:03:26,562 --> 00:03:28,447
+Leur réglage appartient à SAIEG.
+
+52
+00:03:28,447 --> 00:03:33,688
+Les modules de puissance ont des filtres qui créent un petit courant de fuite permanent :
+
+53
+00:03:33,688 --> 00:03:38,989
+si des déclenchements surviennent sans défaut apparent, on le signale, on ne modifie rien.
+
+54
+00:03:39,589 --> 00:03:42,589
+La branche alternative est la plus simple.
+
+55
+00:03:42,589 --> 00:03:49,518
+Le courant passe par Q F 2, puis par le différentiel Q F 3, puis par le compteur alternatif, puis
+
+56
+00:03:49,518 --> 00:03:55,019
+par le contacteur K M 3, avant d'arriver au pistolet Type 2, sous 32 ampères.
+
+57
+00:03:55,619 --> 00:03:57,728
+Pourquoi un différentiel de type B ?
+
+58
+00:03:57,728 --> 00:04:02,941
+Parce qu'un véhicule en charge peut produire des fuites de courant à composante continue.
+
+59
+00:04:02,941 --> 00:04:08,038
+Ces fuites pourraient aveugler un différentiel de type A, qui ne détecterait plus rien.
+
+60
+00:04:08,038 --> 00:04:09,678
+Le type B, lui, les détecte.
+
+61
+00:04:10,278 --> 00:04:13,079
+Le contacteur K M 3 possède quatre pôles :
+
+62
+00:04:13,079 --> 00:04:15,680
+il coupe les trois phases et le neutre.
+
+63
+00:04:15,680 --> 00:04:18,080
+Il est commandé par le relais K A 5.
+
+64
+00:04:18,080 --> 00:04:24,549
+L'ensemble est piloté par la carte alternative, repérée A N 3, qui gère aussi le signal pilote et
+
+65
+00:04:24,549 --> 00:04:26,149
+le contact de proximité.
+
+66
+00:04:26,749 --> 00:04:32,566
+Derrière Q F 1, la puissance continue se divise en deux groupes totalement indépendants.
+
+67
+00:04:33,166 --> 00:04:38,312
+Le groupe CCS2 est alimenté par le contacteur K M 1, de 450 ampères.
+
+68
+00:04:38,312 --> 00:04:45,805
+Il comprend les huit modules A U 1 à A U 8, soit 240 kilowatts, et absorbe environ 368 ampères côté
+
+69
+00:04:45,805 --> 00:04:46,638
+alternatif.
+
+70
+00:04:46,638 --> 00:04:54,130
+En sortie, on trouve le fusible F U 11 de 400 ampères, le shunt de mesure R S 1, et les contacteurs
+
+71
+00:04:54,130 --> 00:04:55,871
+de sortie K 11 et K 12.
+
+72
+00:04:55,871 --> 00:04:59,277
+Il est piloté par la carte de contrôle A N 1.
+
+73
+00:04:59,877 --> 00:05:05,270
+Le groupe Chadémo est alimenté par le contacteur K M 2, de 150 ampères.
+
+74
+00:05:05,270 --> 00:05:12,487
+Il comprend les deux modules A U 9 et A U 10, soit 60 kilowatts, et absorbe environ 92 ampères.
+
+75
+00:05:12,487 --> 00:05:19,475
+En sortie, le fusible F U 21 de 200 ampères, le shunt R S 2 et les contacteurs K 21 et K 22.
+
+76
+00:05:19,475 --> 00:05:21,982
+Il est piloté par la carte A N 2.
+
+77
+00:05:22,582 --> 00:05:23,885
+Vérification :
+
+78
+00:05:23,885 --> 00:05:32,631
+368 plus 92 plus 32 ampères, on obtient environ 492 ampères, ce qui correspond bien au courant
+
+79
+00:05:32,631 --> 00:05:35,609
+d'entrée maximal de 493 ampères.
+
+80
+00:05:36,209 --> 00:05:38,346
+Les dix modules sont identiques :
+
+81
+00:05:38,346 --> 00:05:43,983
+référence T H 30 F, 30 kilowatts chacun, à puissance constante entre 300 et 1000 volts.
+
+82
+00:05:43,983 --> 00:05:50,202
+Ils convertissent le courant alternatif du réseau en courant continu, à la tension et au courant
+
+83
+00:05:50,202 --> 00:05:52,405
+demandés par le B M S du véhicule.
+
+84
+00:05:53,005 --> 00:05:56,402
+Chaque module possède un petit afficheur en façade.
+
+85
+00:05:56,402 --> 00:06:03,262
+Sur la borne d'atelier, on a observé la valeur 299 pendant une charge, et l'indication oFF sans charge.
+
+86
+00:06:03,262 --> 00:06:07,525
+La signification exacte de ces afficheurs n'est pas documentée :
+
+87
+00:06:07,525 --> 00:06:11,255
+les photos servent de référence d'une borne en bon état.
+
+88
+00:06:11,855 --> 00:06:15,238
+Un module en défaut peut être isolé sans bloquer les autres.
+
+89
+00:06:15,238 --> 00:06:18,734
+La borne continue alors à charger, avec une puissance réduite.
+
+90
+00:06:18,734 --> 00:06:22,850
+Nous verrons l'impact de cette situation dans la vidéo sur le diagnostic.
+
+91
+00:06:23,450 --> 00:06:26,761
+L'énergie facturée est mesurée par deux compteurs.
+
+92
+00:06:26,761 --> 00:06:31,462
+Le compteur alternatif, un Acrel A D L 400, mesure l'énergie du Type 2.
+
+93
+00:06:31,462 --> 00:06:36,361
+Il porte un marquage de métrologie légale et il est scellé par des plombs.
+
+94
+00:06:36,361 --> 00:06:40,533
+Son index E P donne l'énergie active cumulée en kilowattheures.
+
+95
+00:06:40,533 --> 00:06:45,300
+Un technicien doit savoir le lire et le comparer aux données d'eRiparto.
+
+96
+00:06:45,900 --> 00:06:51,100
+Le compteur continu, un Acrel à deux voies, mesure l'énergie des deux sorties continues :
+
+97
+00:06:51,100 --> 00:06:54,021
+la voie 1 pour le CCS2, la voie 2 pour le Chadémo.
+
+98
+00:06:54,021 --> 00:06:56,299
+Le courant est mesuré grâce aux shunts.
+
+99
+00:06:56,299 --> 00:06:57,701
+Conséquence importante :
+
+100
+00:06:57,701 --> 00:07:01,791
+une panne de ce compteur touche les deux pistolets continus à la fois.
+
+101
+00:07:01,791 --> 00:07:04,128
+C'est une pièce de rechange prioritaire.
+
+102
+00:07:04,728 --> 00:07:05,596
+Règle absolue :
+
+103
+00:07:05,596 --> 00:07:08,199
+on ne rompt jamais les scellés des compteurs.
+
+104
+00:07:08,799 --> 00:07:14,657
+Le parafoudre protège la borne contre les surtensions d'origine atmosphérique, la foudre par exemple.
+
+105
+00:07:14,657 --> 00:07:20,282
+Il s'agit d'un parafoudre de type 2, avec trois cartouches pour les phases et une cartouche entre
+
+106
+00:07:20,282 --> 00:07:21,210
+neutre et terre.
+
+107
+00:07:21,810 --> 00:07:23,966
+Chaque cartouche porte un témoin :
+
+108
+00:07:23,966 --> 00:07:25,233
+vert, tout va bien ;
+
+109
+00:07:25,233 --> 00:07:28,783
+rouge, la cartouche a fonctionné et doit être remplacée.
+
+110
+00:07:28,783 --> 00:07:31,192
+Contrôlez ces témoins à chaque visite.
+
+111
+00:07:31,192 --> 00:07:37,341
+Le parafoudre informe aussi la carte de contrôle par un contact de signalisation, ce qui provoque
+
+112
+00:07:37,341 --> 00:07:39,307
+les codes de défaut parafoudre.
+
+113
+00:07:39,907 --> 00:07:44,092
+L'électronique de commande s'organise autour de plusieurs cartes.
+
+114
+00:07:44,092 --> 00:07:47,119
+Le T C U est le cerveau commercial de la borne.
+
+115
+00:07:47,119 --> 00:07:53,107
+Il gère l'écran, le lecteur de cartes, le comptage et la facturation, le modem 4 G et le port
+
+116
+00:07:53,107 --> 00:07:56,327
+Ethernet, et il dialogue avec eRiparto en O C P P.
+
+117
+00:07:56,327 --> 00:07:57,937
+Il stocke aussi les logs.
+
+118
+00:07:58,537 --> 00:08:04,861
+Les deux C C U, A N 1 pour le CCS2 et A N 2 pour le Chadémo, pilotent la partie puissance :
+
+119
+00:08:04,861 --> 00:08:10,629
+modules, contacteurs, contrôle d'isolement, températures et dialogue avec le B M S.
+
+120
+00:08:10,629 --> 00:08:13,340
+La carte A N 3 gère le pistolet Type 2.
+
+121
+00:08:13,940 --> 00:08:19,603
+Le convertisseur de protocole, repéré A X 1, assure le dialogue avec le véhicule :
+
+122
+00:08:19,603 --> 00:08:24,161
+en courant porteur pour le CCS2, et par bus canne pour le Chadémo.
+
+123
+00:08:24,161 --> 00:08:30,031
+Le boîtier R Z, monté sur la porte et étiqueté Log collection box, collecte les logs.
+
+124
+00:08:30,031 --> 00:08:35,418
+Enfin, deux alimentations 12 volts, U P 1 et U P 2, alimentent l'électronique.
+
+125
+00:08:36,018 --> 00:08:38,667
+Voyons comment ces cartes communiquent.
+
+126
+00:08:38,667 --> 00:08:42,470
+Le véhicule dialogue avec le convertisseur de protocole.
+
+127
+00:08:42,470 --> 00:08:48,514
+Celui-ci échange avec les C C U, qui eux-mêmes dialoguent avec le T C U par un bus canne.
+
+128
+00:08:48,514 --> 00:08:51,366
+Le T C U, enfin, communique avec eRiparto.
+
+129
+00:08:51,966 --> 00:08:58,297
+Pour la collecte des logs, le convertisseur de protocole est relié au boîtier R Z par une liaison
+
+130
+00:08:58,297 --> 00:09:02,474
+série, et le boîtier R Z est relié au T C U par un câble réseau.
+
+131
+00:09:03,074 --> 00:09:05,938
+Chaque liaison a son code de défaut.
+
+132
+00:09:05,938 --> 00:09:13,896
+Si le bus canne entre le T C U et un C C U est rompu, la borne affiche le code 67, C C U hors ligne.
+
+133
+00:09:13,896 --> 00:09:20,500
+Si la liaison vers eRiparto est perdue, elle affiche le code 63, réseau hors ligne.
+
+134
+00:09:21,100 --> 00:09:23,845
+La borne est truffée de capteurs de sécurité.
+
+135
+00:09:23,845 --> 00:09:29,518
+Le bouton d'arrêt d'urgence, le contact de porte, un micro-interrupteur à contact normalement
+
+136
+00:09:29,518 --> 00:09:35,009
+fermé, le contrôleur d'isolement de la sortie continue, le capteur de fumée, les sondes de
+
+137
+00:09:35,009 --> 00:09:39,096
+température de l'armoire et des pistolets, et les six ventilateurs.
+
+138
+00:09:39,696 --> 00:09:42,836
+Chacun de ces organes est associé à des codes de défaut.
+
+139
+00:09:42,836 --> 00:09:45,809
+Le tableau à l'écran vous donne les correspondances :
+
+140
+00:09:45,809 --> 00:09:48,389
+nous les étudierons en détail dans la série C.
+
+141
+00:09:48,389 --> 00:09:54,278
+Retenez déjà qu'on ne shunte jamais un capteur de sécurité, et en particulier jamais le contact de porte.
+
+142
+00:09:54,878 --> 00:09:58,106
+Deux organes méritent une attention particulière.
+
+143
+00:09:58,106 --> 00:09:59,819
+D'abord l'arrêt d'urgence.
+
+144
+00:09:59,819 --> 00:10:02,717
+Son action ne passe pas par l'électronique :
+
+145
+00:10:02,717 --> 00:10:09,305
+son contact coupe directement le 12 volts qui alimente les bobines des relais K A 3, K A 4 et K A 5.
+
+146
+00:10:09,305 --> 00:10:16,419
+Les contacteurs d'entrée K M 1, K M 2 et K M 3 s'ouvrent donc, même si une carte électronique est en défaut.
+
+147
+00:10:16,419 --> 00:10:21,360
+Un second contact informe les cartes, pour que le code s'affiche à l'écran.
+
+148
+00:10:21,960 --> 00:10:22,887
+Ensuite Q F 4.
+
+149
+00:10:22,887 --> 00:10:24,940
+Il alimente toute la commande :
+
+150
+00:10:24,940 --> 00:10:31,627
+les alimentations 12 volts, les cartes, le T C U, l'écran, les relais et les bobines des contacteurs.
+
+151
+00:10:31,627 --> 00:10:36,726
+Si Q F 4 déclenche, la borne est entièrement à l'arrêt et l'écran est éteint.
+
+152
+00:10:36,726 --> 00:10:40,699
+C'est le premier appareil à vérifier devant une borne morte.
+
+153
+00:10:41,299 --> 00:10:42,170
+Récapitulons.
+
+154
+00:10:42,170 --> 00:10:43,979
+Cinq protections d'entrée :
+
+155
+00:10:43,979 --> 00:10:50,611
+Q F 4 pour les auxiliaires, Q F 5 pour le parafoudre, Q F 1 pour les modules continus, Q F 3 et Q F
+
+156
+00:10:50,611 --> 00:10:52,621
+2 pour la branche alternative.
+
+157
+00:10:52,621 --> 00:10:56,842
+Q F 1 ouvert ne suffit jamais à mettre l'armoire hors tension :
+
+158
+00:10:56,842 --> 00:10:58,249
+on sépare au T G B T.
+
+159
+00:10:58,849 --> 00:11:04,918
+Le groupe CCS2 comprend K M 1, huit modules, les contacteurs K 11 et K 12 et la carte A N 1.
+
+160
+00:11:04,918 --> 00:11:11,186
+Le groupe Chadémo comprend K M 2, deux modules, les contacteurs K 21 et K 22 et la carte A N 2.
+
+161
+00:11:11,186 --> 00:11:17,321
+Le compteur continu est commun aux deux pistolets continus, et ses scellés sont intouchables.
+
+162
+00:11:17,921 --> 00:11:23,778
+Enfin, le T C U gère le commerce et la communication avec eRiparto, les C C U gèrent la puissance
+
+163
+00:11:23,778 --> 00:11:28,850
+et le dialogue avec la batterie, et le convertisseur de protocole parle au véhicule.
+
+164
+00:11:28,850 --> 00:11:34,767
+Dans la prochaine vidéo, nous apprendrons à lire le schéma électrique et les repères de l'armoire.
+

@@ -1,0 +1,568 @@
+1
+00:00:00,000 --> 00:00:06,768
+Une borne publique sans communication ne peut ni authentifier les cartes, ni facturer, ni être supervisée.
+
+2
+00:00:06,768 --> 00:00:12,770
+Cette vidéo explique comment la borne SAIEGADCE1 dialogue avec la plateforme eRiparto grâce au
+
+3
+00:00:12,770 --> 00:00:18,837
+protocole O C P P, comment raccorder une nouvelle borne, et comment dépanner méthodiquement une
+
+4
+00:00:18,837 --> 00:00:19,922
+borne hors ligne.
+
+5
+00:00:20,522 --> 00:00:23,844
+Elle s'adresse aux administrateurs et aux techniciens.
+
+6
+00:00:23,844 --> 00:00:27,720
+Les écrans d'eRiparto cités ici sont détaillés dans la série E.
+
+7
+00:00:28,320 --> 00:00:36,109
+O C P P, pour Open Charge Point Protocol, est le langage commun entre une borne et son système central.
+
+8
+00:00:36,109 --> 00:00:39,965
+Notre borne utilise la version 1.6, au format JSON.
+
+9
+00:00:40,565 --> 00:00:42,831
+C'est la borne qui est le client :
+
+10
+00:00:42,831 --> 00:00:50,093
+elle ouvre elle-même une connexion permanente, de type WebSocket, vers eRiparto, qui joue le rôle de serveur.
+
+11
+00:00:50,093 --> 00:00:56,689
+Chaque borne s'identifie par son identifiant, qui correspond au numéro de borne paramétré dans le T
+
+12
+00:00:56,689 --> 00:00:59,687
+C U, et au nom logique déclaré dans eRiparto.
+
+13
+00:01:00,287 --> 00:01:05,629
+Sur la plateforme de production, la connexion est chiffrée, en w s s, sur le réseau privé.
+
+14
+00:01:05,629 --> 00:01:11,328
+Sur la plateforme de test, elle n'est pas chiffrée, ce qui n'est acceptable que pour des essais.
+
+15
+00:01:11,928 --> 00:01:15,102
+Voici les principaux messages envoyés par la borne.
+
+16
+00:01:15,102 --> 00:01:18,276
+Au démarrage, la borne envoie un Boot Notification.
+
+17
+00:01:18,276 --> 00:01:20,579
+La plateforme doit répondre accepté ;
+
+18
+00:01:20,579 --> 00:01:25,371
+sinon, c'est que la borne n'est pas déclarée ou que son identité est erronée.
+
+19
+00:01:25,371 --> 00:01:30,038
+Ensuite, la borne envoie régulièrement un Heartbeat, un battement de cœur :
+
+20
+00:01:30,038 --> 00:01:32,652
+tant qu'il arrive, la liaison est vivante.
+
+21
+00:01:33,252 --> 00:01:39,576
+À chaque changement d'état d'un connecteur, la borne envoie un Status Notification, avec le statut
+
+22
+00:01:39,576 --> 00:01:41,448
+et un éventuel code d'erreur.
+
+23
+00:01:41,448 --> 00:01:47,514
+Au passage d'une carte, elle envoie un Authorize, auquel la plateforme répond accepté, bloqué,
+
+24
+00:01:47,514 --> 00:01:48,740
+expiré ou invalide.
+
+25
+00:01:49,340 --> 00:01:54,854
+Au début et à la fin d'une session, elle envoie Start Transaction et Stop Transaction, avec les
+
+26
+00:01:54,854 --> 00:01:57,293
+index du compteur et la raison de l'arrêt.
+
+27
+00:01:57,293 --> 00:02:01,646
+Pendant la charge, elle envoie des relevés de mesure, appelés Meter Values.
+
+28
+00:02:01,646 --> 00:02:06,871
+Enfin, deux messages permettent de suivre un envoi de logs ou une mise à jour du logiciel.
+
+29
+00:02:07,471 --> 00:02:10,295
+Chaque connecteur a un statut O C P P.
+
+30
+00:02:10,295 --> 00:02:11,558
+Available, libre.
+
+31
+00:02:11,558 --> 00:02:15,795
+Preparing, pistolet branché et authentification en cours.
+
+32
+00:02:15,795 --> 00:02:17,727
+Charging, charge en cours.
+
+33
+00:02:17,727 --> 00:02:25,233
+Suspended E V ou Suspended E V S E, charge suspendue, respectivement par le véhicule ou par la borne.
+
+34
+00:02:25,233 --> 00:02:29,692
+Finishing, session terminée mais pistolet pas encore retiré.
+
+35
+00:02:30,292 --> 00:02:32,223
+Reserved, connecteur réservé.
+
+36
+00:02:32,223 --> 00:02:35,952
+Unavailable, indisponible, par exemple pour maintenance.
+
+37
+00:02:35,952 --> 00:02:37,416
+Et Faulted, en défaut.
+
+38
+00:02:37,416 --> 00:02:41,611
+La correspondance avec les voyants de la borne est indicative :
+
+39
+00:02:41,611 --> 00:02:45,606
+vert pour libre, rouge pour en charge, jaune pour en défaut.
+
+40
+00:02:46,206 --> 00:02:49,972
+Le protocole définit une liste de codes d'erreur standard :
+
+41
+00:02:49,972 --> 00:02:56,100
+défaut de verrou, erreur de communication avec le véhicule, défaut de terre, température élevée,
+
+42
+00:02:56,100 --> 00:03:02,420
+erreur interne, surintensité, surtension, défaut du compteur, défaut du lecteur, et ainsi de suite.
+
+43
+00:03:02,420 --> 00:03:04,654
+eRiparto affiche ce code générique.
+
+44
+00:03:05,254 --> 00:03:11,168
+Le code précis, de la famille A ou B, se lit sur l'écran de la borne ou dans ses logs.
+
+45
+00:03:11,168 --> 00:03:15,294
+Le protocole prévoit aussi un champ réservé au constructeur.
+
+46
+00:03:15,294 --> 00:03:19,351
+Un essai simple permettra de savoir si la borne l'utilise :
+
+47
+00:03:19,351 --> 00:03:25,884
+pendant une session de test, on enfonce l'arrêt d'urgence, puis on lit le message correspondant
+
+48
+00:03:25,884 --> 00:03:28,291
+dans le journal O C P P d'eRiparto.
+
+49
+00:03:28,291 --> 00:03:32,692
+Si le champ est vide, le code précis n'est visible qu'à l'écran.
+
+50
+00:03:32,692 --> 00:03:36,956
+S'il contient 136, 88 ou zéro x 88, il s'agit de la famille A.
+
+51
+00:03:36,956 --> 00:03:39,225
+S'il contient 0, de la famille B.
+
+52
+00:03:39,825 --> 00:03:44,254
+Dans l'autre sens, la plateforme peut envoyer des commandes à la borne.
+
+53
+00:03:44,254 --> 00:03:50,366
+Au niveau du connecteur, eRiparto propose le déverrouillage du connecteur, la mise hors service ou
+
+54
+00:03:50,366 --> 00:03:53,610
+en service, et le démarrage d'une charge à distance.
+
+55
+00:03:53,610 --> 00:03:59,224
+Attention, ce démarrage se fait sur le compte de l'administrateur qui envoie la commande :
+
+56
+00:03:59,224 --> 00:04:02,093
+il est réservé aux essais et à la maintenance.
+
+57
+00:04:02,693 --> 00:04:05,409
+Le protocole prévoit d'autres commandes :
+
+58
+00:04:05,409 --> 00:04:11,968
+redémarrage, récupération des logs, mise à jour du logiciel, limitation de la puissance, ou demande
+
+59
+00:04:11,968 --> 00:04:13,359
+d'envoi d'un message.
+
+60
+00:04:13,359 --> 00:04:18,262
+Leur disponibilité dans eRiparto au niveau de la borne reste à documenter.
+
+61
+00:04:18,862 --> 00:04:24,681
+Pour raccorder une nouvelle borne, le parcours recommandé, celui suivi sur le terrain, consiste à
+
+62
+00:04:24,681 --> 00:04:26,961
+laisser la borne se connecter d'abord.
+
+63
+00:04:26,961 --> 00:04:32,901
+On paramètre la borne, on la redémarre, et elle apparaît d'elle-même dans eRiparto, dans le panneau
+
+64
+00:04:32,901 --> 00:04:35,421
+des bornes à approuver du tableau de bord.
+
+65
+00:04:35,421 --> 00:04:40,340
+L'administrateur complète alors sa fiche, l'approuve, puis on vérifie et on teste.
+
+66
+00:04:40,940 --> 00:04:46,763
+Ce parcours évite les erreurs de saisie de l'identifiant, puisque c'est la borne elle-même qui le transmet.
+
+67
+00:04:46,763 --> 00:04:48,069
+Détaillons chaque étape.
+
+68
+00:04:48,669 --> 00:04:53,045
+Première étape, sur la borne, dans le paramétrage du T C U.
+
+69
+00:04:53,045 --> 00:04:53,861
+En page 1 :
+
+70
+00:04:53,861 --> 00:05:01,130
+le numéro de borne, qui deviendra l'identifiant O C P P, le nombre de pistolets, l'adresse O C P P
+
+71
+00:05:01,130 --> 00:05:08,325
+de production, le type de protocole à 5, et le réseau, Ethernet ou 4 G avec la carte SIM insérée.
+
+72
+00:05:08,925 --> 00:05:11,646
+En page 4, le symbole monétaire à 6.
+
+73
+00:05:11,646 --> 00:05:17,695
+En page 5, le mot de passe d'authentification H T T P, si la plateforme l'exige.
+
+74
+00:05:17,695 --> 00:05:20,417
+En page 6, le décalage horaire à 60.
+
+75
+00:05:20,417 --> 00:05:24,424
+Puis on redémarre la borne, depuis la boîte à outils.
+
+76
+00:05:25,024 --> 00:05:30,298
+Dans eRiparto, la borne apparaît, non approuvée, dans le panneau des bornes à approuver.
+
+77
+00:05:30,298 --> 00:05:33,175
+L'administrateur ouvre sa fiche et la complète :
+
+78
+00:05:33,175 --> 00:05:38,748
+adresse et coordonnées, Région et Direction de Distribution, les trois connecteurs avec leurs
+
+79
+00:05:38,748 --> 00:05:42,404
+puissances, la position sur la carte et le modèle de produit.
+
+80
+00:05:43,004 --> 00:05:47,361
+Il vérifie que le nom logique reçu correspond bien au numéro de la borne.
+
+81
+00:05:47,361 --> 00:05:50,643
+Attention, ce nom n'est plus modifiable après création.
+
+82
+00:05:50,643 --> 00:05:56,193
+Puis il approuve la borne en passant son statut d'enregistrement à accepté, et il enregistre.
+
+83
+00:05:56,793 --> 00:05:58,066
+Il reste à vérifier.
+
+84
+00:05:58,066 --> 00:06:04,365
+Dans le journal des messages O C P P, on doit voir un Boot Notification accepté, puis des Heartbeat
+
+85
+00:06:04,365 --> 00:06:08,883
+réguliers, puis un statut disponible pour chacun des trois connecteurs.
+
+86
+00:06:08,883 --> 00:06:11,173
+La fiche de la borne doit indiquer :
+
+87
+00:06:11,173 --> 00:06:14,800
+enregistrement accepté, réseau connecté, état disponible.
+
+88
+00:06:15,400 --> 00:06:17,147
+On termine par un test réel :
+
+89
+00:06:17,147 --> 00:06:23,051
+une carte de test est présentée, l'autorisation est acceptée, on réalise une courte session, et on
+
+90
+00:06:23,051 --> 00:06:28,473
+vérifie qu'elle apparaît bien dans la liste des sessions, avec son énergie et son montant.
+
+91
+00:06:29,073 --> 00:06:31,192
+Il existe un parcours alternatif :
+
+92
+00:06:31,192 --> 00:06:36,990
+créer d'abord la fiche de la borne dans eRiparto, en saisissant soi-même le nom logique, puis
+
+93
+00:06:36,990 --> 00:06:39,109
+paramétrer et redémarrer la borne.
+
+94
+00:06:39,109 --> 00:06:45,093
+Il fonctionne, mais une seule erreur de saisie de l'identifiant suffit à ce que la borne ne soit
+
+95
+00:06:45,093 --> 00:06:46,091
+jamais reconnue.
+
+96
+00:06:46,091 --> 00:06:48,833
+D'où la préférence pour le premier parcours.
+
+97
+00:06:49,433 --> 00:06:56,110
+Passons au dépannage d'une borne hors ligne, signalée par les codes 63 ou C 7, ou par le tableau de
+
+98
+00:06:56,110 --> 00:06:57,189
+bord d'eRiparto.
+
+99
+00:06:57,189 --> 00:07:01,101
+On procède couche par couche, toujours dans le même ordre.
+
+100
+00:07:01,701 --> 00:07:03,057
+Couche 1, physique :
+
+101
+00:07:03,057 --> 00:07:05,023
+la borne est-elle alimentée ?
+
+102
+00:07:05,023 --> 00:07:10,990
+La carte SIM est-elle présente et active, l'antenne 4 G raccordée, le signal suffisant ?
+
+103
+00:07:10,990 --> 00:07:15,125
+On le vérifie dans les informations 4 G de la boîte à outils.
+
+104
+00:07:15,125 --> 00:07:19,465
+En Ethernet, on contrôle le câble et les voyants du commutateur.
+
+105
+00:07:20,065 --> 00:07:21,276
+Couche 2, réseau :
+
+106
+00:07:21,276 --> 00:07:27,803
+l'adresse I P, le masque, la passerelle, le D N S, l'attribution automatique d'adresse, et, selon
+
+107
+00:07:27,803 --> 00:07:32,782
+l'architecture retenue, le point d'accès privé et le réseau privé virtuel.
+
+108
+00:07:32,782 --> 00:07:34,329
+Couche 3, application :
+
+109
+00:07:34,329 --> 00:07:40,923
+l'adresse du serveur exacte, le type de protocole à 5, l'identifiant identique à celui d'eRiparto,
+
+110
+00:07:40,923 --> 00:07:44,422
+le mot de passe éventuel, et la borne bien déclarée.
+
+111
+00:07:45,022 --> 00:07:46,840
+Couche 4, vérification :
+
+112
+00:07:46,840 --> 00:07:50,552
+dans eRiparto, le Boot Notification est-il reçu ?
+
+113
+00:07:50,552 --> 00:07:52,522
+Est-il accepté ou rejeté ?
+
+114
+00:07:52,522 --> 00:07:55,704
+Les Heartbeat arrivent-ils régulièrement ?
+
+115
+00:07:56,304 --> 00:08:02,369
+Dans eRiparto, le motif de déconnexion le plus fréquent est Peer not responding, avec le code 1006.
+
+116
+00:08:02,369 --> 00:08:06,718
+C'est un code standard des WebSockets qui signifie fermeture anormale :
+
+117
+00:08:06,718 --> 00:08:09,781
+la liaison est tombée sans être fermée proprement.
+
+118
+00:08:09,781 --> 00:08:15,479
+Les causes typiques sont une coupure d'alimentation, une perte de la 4 G, une interruption du
+
+119
+00:08:15,479 --> 00:08:17,500
+réseau privé, ou une borne figée.
+
+120
+00:08:17,500 --> 00:08:21,544
+On commence donc l'arbre par l'alimentation et la couche physique.
+
+121
+00:08:22,144 --> 00:08:24,521
+Attention à un piège du tableau de bord :
+
+122
+00:08:24,521 --> 00:08:28,697
+les connecteurs d'une borne déconnectée gardent leur dernier état connu.
+
+123
+00:08:28,697 --> 00:08:31,597
+Une borne hors ligne peut donc sembler disponible.
+
+124
+00:08:31,597 --> 00:08:34,381
+Lisez toujours le panneau des bornes hors ligne.
+
+125
+00:08:34,981 --> 00:08:36,664
+Le code 67 est un cas à part.
+
+126
+00:08:36,664 --> 00:08:42,933
+Il ne concerne pas la liaison avec eRiparto, mais la liaison canne interne entre le T C U et l'un des C C U.
+
+127
+00:08:42,933 --> 00:08:48,622
+La borne peut donc être parfaitement connectée à la plateforme, tout en étant incapable de charger
+
+128
+00:08:48,622 --> 00:08:50,074
+sur le pistolet concerné.
+
+129
+00:08:50,674 --> 00:08:56,793
+Le contrôle porte sur le câble et les connecteurs canne, et sur la configuration du port canne,
+
+130
+00:08:56,793 --> 00:08:58,016
+après consignation.
+
+131
+00:08:58,016 --> 00:09:00,593
+C'est une intervention de niveau 2 ou 3.
+
+132
+00:09:00,593 --> 00:09:02,074
+Et attention au piège :
+
+133
+00:09:02,074 --> 00:09:07,485
+67 en décimal ne doit pas être confondu avec le code hexadécimal 43 de la famille A.
+
+134
+00:09:08,085 --> 00:09:08,931
+Récapitulons.
+
+135
+00:09:08,931 --> 00:09:15,633
+La borne ouvre une connexion vers eRiparto, avec un identifiant qui doit être identique des deux côtés.
+
+136
+00:09:15,633 --> 00:09:22,076
+Un Boot Notification accepté suivi de Heartbeat réguliers signifie que la borne est bien raccordée.
+
+137
+00:09:22,076 --> 00:09:28,518
+Pour raccorder une borne, on la paramètre, on la redémarre, on l'approuve dans eRiparto, on vérifie
+
+138
+00:09:28,518 --> 00:09:29,299
+et on teste.
+
+139
+00:09:29,299 --> 00:09:35,611
+Pour une borne hors ligne, on examine les couches physique, réseau, application, puis on vérifie,
+
+140
+00:09:35,611 --> 00:09:36,587
+dans cet ordre.
+
+141
+00:09:37,187 --> 00:09:42,831
+Dans la prochaine vidéo, nous assemblerons tout cela dans la check-list complète de mise en service
+
+142
+00:09:42,831 --> 00:09:43,515
+d'une borne.
+

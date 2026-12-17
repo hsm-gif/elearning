@@ -1,0 +1,508 @@
+1
+00:00:00,000 --> 00:00:02,852
+Cette vidéo couvre trois domaines d'eRiparto.
+
+2
+00:00:02,852 --> 00:00:06,085
+D'abord la gestion des utilisateurs et des clients.
+
+3
+00:00:06,085 --> 00:00:09,889
+Ensuite le suivi des sessions de charge et des statistiques.
+
+4
+00:00:09,889 --> 00:00:13,249
+Enfin, les outils d'administration et de diagnostic :
+
+5
+00:00:13,249 --> 00:00:19,525
+le journal des messages O C P P, le journal de l'application, les adresses bloquées, les paramètres
+
+6
+00:00:19,525 --> 00:00:22,442
+de la plateforme et le catalogue des produits.
+
+7
+00:00:23,042 --> 00:00:25,922
+Elle s'adresse aux administrateurs et aux superviseurs.
+
+8
+00:00:25,922 --> 00:00:30,739
+Les agents d'agence y trouveront la création des comptes clients et la lecture des sessions.
+
+9
+00:00:31,339 --> 00:00:37,442
+Le menu Users, dans Administration, contient une seule liste, qui regroupe à la fois les agents,
+
+10
+00:00:37,442 --> 00:00:42,019
+administrateurs et superviseurs, et les clients, qui ont le rôle Driver.
+
+11
+00:00:42,019 --> 00:00:47,105
+On peut rechercher par nom, prénom ou e-mail, et filtrer par rôle et par statut.
+
+12
+00:00:47,705 --> 00:00:54,081
+Pour chaque compte, on lit le nom, l'e-mail, le téléphone, le rôle, la Région et la Direction de
+
+13
+00:00:54,081 --> 00:01:00,987
+Distribution, l'indicateur de blocage, la date de dernière mise à jour, et l'agent qui a créé le compte.
+
+14
+00:01:01,587 --> 00:01:04,436
+Pour créer un utilisateur, on clique sur New.
+
+15
+00:01:04,436 --> 00:01:05,955
+L'e-mail est essentiel :
+
+16
+00:01:05,955 --> 00:01:10,893
+il reçoit les messages d'activation et, pour les agents, le code de connexion.
+
+17
+00:01:10,893 --> 00:01:17,034
+Il n'est plus modifiable une fois validé, donc on le vérifie avec la personne, lettre par lettre.
+
+18
+00:01:17,034 --> 00:01:20,326
+On saisit ensuite le nom, le prénom et le téléphone.
+
+19
+00:01:20,926 --> 00:01:22,632
+Attention au piège du rôle :
+
+20
+00:01:22,632 --> 00:01:25,619
+la valeur proposée par défaut est administrateur.
+
+21
+00:01:25,619 --> 00:01:30,556
+Un client créé sans y prendre garde deviendrait administrateur de la plateforme !
+
+22
+00:01:30,556 --> 00:01:33,909
+Choisissez toujours le bon rôle, Driver pour un client.
+
+23
+00:01:33,909 --> 00:01:39,943
+On renseigne toujours la Région et la Direction de Distribution, et on laisse le compte non bloqué.
+
+24
+00:01:40,543 --> 00:01:44,428
+Le formulaire de création ne contient pas de champ mot de passe.
+
+25
+00:01:44,428 --> 00:01:49,831
+Après la création, c'est l'utilisateur qui se connecte et crée lui-même son mot de passe.
+
+26
+00:01:50,431 --> 00:01:51,740
+Consigne pour l'agent :
+
+27
+00:01:51,740 --> 00:01:57,831
+prévenir le client qu'il va recevoir un e-mail, et lui demander de vérifier aussi son courrier indésirable.
+
+28
+00:01:57,831 --> 00:02:03,068
+Pour les agents, chaque connexion au portail administrateurs demandera ensuite le code à six
+
+29
+00:02:03,068 --> 00:02:04,491
+chiffres reçu par e-mail.
+
+30
+00:02:05,091 --> 00:02:06,803
+Quelques règles de gestion.
+
+31
+00:02:06,803 --> 00:02:10,163
+Le formulaire actuel ne contient pas de champ agence.
+
+32
+00:02:10,163 --> 00:02:16,187
+Une fois le compte validé, l'e-mail est figé, mais le nom, le prénom, la Région et la Direction
+
+33
+00:02:16,187 --> 00:02:17,455
+restent modifiables.
+
+34
+00:02:18,055 --> 00:02:19,756
+Règle transitoire importante :
+
+35
+00:02:19,756 --> 00:02:23,497
+on ne supprime jamais le compte d'un client qui a encore un solde.
+
+36
+00:02:23,497 --> 00:02:27,521
+La plateforme le permet, mais le solde et l'historique seraient perdus.
+
+37
+00:02:27,521 --> 00:02:29,278
+On bloque le compte à la place.
+
+38
+00:02:29,278 --> 00:02:35,343
+Cette consigne est à valider par S D, et la désactivation des comptes fait partie des évolutions demandées.
+
+39
+00:02:35,943 --> 00:02:38,761
+Enfin, la traçabilité actuelle est partielle :
+
+40
+00:02:38,761 --> 00:02:44,826
+on sait qui a créé un compte, qui a saisi un tarif et quel agent a fait une recharge, mais il n'y a
+
+41
+00:02:44,826 --> 00:02:47,889
+pas encore d'historique complet des modifications.
+
+42
+00:02:48,489 --> 00:02:54,513
+Le menu Vehicle Charges liste toutes les sessions de charge, avec des filtres par Région, Direction
+
+43
+00:02:54,513 --> 00:02:56,825
+de Distribution, borne, mois et année.
+
+44
+00:02:57,425 --> 00:03:03,937
+Pour chaque session, on lit le début et la fin, l'état, le motif d'arrêt et le niveau de charge final ;
+
+45
+00:03:03,937 --> 00:03:06,845
+la borne, le numéro de connecteur et le site ;
+
+46
+00:03:06,845 --> 00:03:10,828
+la carte, son type, le numéro de transaction et le conducteur ;
+
+47
+00:03:10,828 --> 00:03:12,218
+les tarifs appliqués ;
+
+48
+00:03:12,218 --> 00:03:13,672
+l'énergie et la durée ;
+
+49
+00:03:13,672 --> 00:03:17,592
+et enfin le montant facturé, le coût de l'énergie et la marge.
+
+50
+00:03:18,192 --> 00:03:20,652
+Attention à l'unité de l'énergie :
+
+51
+00:03:20,652 --> 00:03:23,402
+l'index du compteur est en wattheures.
+
+52
+00:03:23,402 --> 00:03:28,757
+Par exemple, 1048 moins 848 donne 200 wattheures, soit 0,20 kilowattheure.
+
+53
+00:03:29,357 --> 00:03:35,013
+La colonne motif affiche la raison d'arrêt telle que définie par le protocole O C P P.
+
+54
+00:03:35,013 --> 00:03:38,170
+Local signifie un arrêt par l'usager à la borne.
+
+55
+00:03:38,170 --> 00:03:42,839
+Remote, un arrêt à distance, par exemple depuis le portail conducteurs.
+
+56
+00:03:42,839 --> 00:03:45,799
+EV Disconnected, le véhicule a été débranché.
+
+57
+00:03:45,799 --> 00:03:48,035
+Emergency Stop, l'arrêt d'urgence.
+
+58
+00:03:48,035 --> 00:03:50,600
+Power Loss, une coupure d'alimentation.
+
+59
+00:03:50,600 --> 00:03:54,744
+Les motifs de redémarrage indiquent un redémarrage de la borne.
+
+60
+00:03:54,744 --> 00:03:58,229
+De Authorized, une carte refusée en cours de session.
+
+61
+00:03:58,229 --> 00:04:01,189
+Unlock Command, un déverrouillage à distance.
+
+62
+00:04:01,189 --> 00:04:04,872
+Et Other, un autre motif, souvent un échec au démarrage.
+
+63
+00:04:05,472 --> 00:04:06,901
+Un repère de diagnostic :
+
+64
+00:04:06,901 --> 00:04:13,017
+une session courte, à zéro kilowattheure, avec le motif Other, correspond à une charge qui n'a pas démarré.
+
+65
+00:04:13,017 --> 00:04:17,591
+On applique alors l'arbre de diagnostic correspondant, et on rassure le client :
+
+66
+00:04:17,591 --> 00:04:20,449
+aucun montant ne lui a été facturé pour l'énergie.
+
+67
+00:04:21,049 --> 00:04:24,089
+Le menu Trend présente deux courbes journalières :
+
+68
+00:04:24,089 --> 00:04:26,521
+le montant des recharges et leur nombre.
+
+69
+00:04:26,521 --> 00:04:29,014
+On peut filtrer par borne et par période.
+
+70
+00:04:29,014 --> 00:04:33,270
+C'est un outil simple pour suivre l'activité d'une borne ou d'un site.
+
+71
+00:04:33,270 --> 00:04:36,797
+Le paramétrage de la devise est en cours de finalisation :
+
+72
+00:04:36,797 --> 00:04:40,019
+vérifiez l'unité affichée avant toute interprétation.
+
+73
+00:04:40,619 --> 00:04:45,523
+Côté états, la plateforme permet aujourd'hui de consulter des listes filtrables :
+
+74
+00:04:45,523 --> 00:04:47,885
+sessions, recharges, paiements, cartes.
+
+75
+00:04:47,885 --> 00:04:50,488
+Mais aucun bouton d'export n'a été observé.
+
+76
+00:04:51,088 --> 00:04:56,876
+Les états demandés par S D, comme les recharges du jour par mode de paiement, les soldes des
+
+77
+00:04:56,876 --> 00:05:03,105
+avances, les prestations de recharge, les consommations ou l'état par utilisateur, avec des exports
+
+78
+00:05:03,105 --> 00:05:06,943
+en Excel, P D F et C S V, font partie des évolutions prévues.
+
+79
+00:05:06,943 --> 00:05:10,906
+En attendant, on enseigne la consultation des listes actuelles.
+
+80
+00:05:11,506 --> 00:05:17,010
+Le journal OCPP Messages affiche tous les échanges entre les bornes et la plateforme.
+
+81
+00:05:17,010 --> 00:05:20,054
+On le filtre par type, par borne et par action.
+
+82
+00:05:20,054 --> 00:05:25,946
+La colonne Direction indique s'il s'agit d'une requête, CALL, ou d'une réponse, CALLRESULT.
+
+83
+00:05:25,946 --> 00:05:31,580
+La colonne Action indique le type de message, et le détail affiche son contenu complet.
+
+84
+00:05:32,180 --> 00:05:35,782
+C'est l'outil de diagnostic le plus précieux de la plateforme.
+
+85
+00:05:35,782 --> 00:05:41,533
+On y vérifie qu'une borne envoie régulièrement ses Heartbeat, on y lit les Status Notification avec
+
+86
+00:05:41,533 --> 00:05:46,762
+leurs codes d'erreur, et on y contrôle un raccordement, avec un Boot Notification accepté.
+
+87
+00:05:47,362 --> 00:05:51,358
+Le bouton rouge Delete Messages efface ces traces de diagnostic.
+
+88
+00:05:51,358 --> 00:05:56,290
+Son utilisation est à proscrire, et il est réservé à l'administrateur national.
+
+89
+00:05:56,890 --> 00:06:01,074
+Le journal Application Log est le journal technique de l'application.
+
+90
+00:06:01,074 --> 00:06:04,227
+Il est plutôt destiné à l'éditeur et à la D C D S I.
+
+91
+00:06:04,227 --> 00:06:07,502
+Son bouton de suppression est, lui aussi, à proscrire.
+
+92
+00:06:08,102 --> 00:06:13,675
+La rubrique Ip Locked liste les adresses bloquées après cinq échecs de connexion, avec le pays, le
+
+93
+00:06:13,675 --> 00:06:19,931
+nombre d'échecs, la date de la dernière tentative et la date de déblocage automatique, cinq minutes plus tard.
+
+94
+00:06:19,931 --> 00:06:25,391
+Un administrateur peut débloquer une adresse manuellement avec le bouton cadenas, ou bloquer une
+
+95
+00:06:25,391 --> 00:06:26,358
+adresse suspecte.
+
+96
+00:06:26,358 --> 00:06:32,216
+Si plusieurs utilisateurs se retrouvent bloqués en même temps, signalez-le à l'administrateur national.
+
+97
+00:06:32,816 --> 00:06:37,116
+Le menu Settings regroupe les paramètres de la plateforme, en six onglets.
+
+98
+00:06:37,116 --> 00:06:42,287
+Application contient les adresses des deux portails, l'adresse O C P P à reporter dans le
+
+99
+00:06:42,287 --> 00:06:45,948
+paramétrage des bornes, et les liens vers les documents légaux.
+
+100
+00:06:45,948 --> 00:06:51,642
+Support contient le numéro et l'e-mail du support, dont le numéro ouvert par le bouton WhatsApp du
+
+101
+00:06:51,642 --> 00:06:56,465
+portail conducteurs, et le serveur de messagerie qui envoie les codes de connexion.
+
+102
+00:06:57,065 --> 00:07:01,099
+Integrations contient les connexions avec les services externes :
+
+103
+00:07:01,099 --> 00:07:05,568
+paiement électronique, facture électronique, cartographie et itinérance.
+
+104
+00:07:05,568 --> 00:07:11,588
+Billing contient l'identité de facturation, le taux de taxe, le montant de pré-autorisation et le
+
+105
+00:07:11,588 --> 00:07:13,201
+prix de la carte physique.
+
+106
+00:07:13,201 --> 00:07:16,491
+Language and Currency règle les langues et la devise.
+
+107
+00:07:16,491 --> 00:07:22,387
+Security règle la protection contre les attaques par force brute et la double authentification.
+
+108
+00:07:22,987 --> 00:07:27,964
+Ces paramètres relèvent de l'administrateur national, de l'éditeur et de la D C D S I.
+
+109
+00:07:27,964 --> 00:07:33,173
+Les administrateurs de Direction de Distribution les consultent, sans jamais les modifier.
+
+110
+00:07:33,173 --> 00:07:38,614
+Plusieurs valeurs doivent encore être adaptées au contexte de S D avant l'ouverture au public.
+
+111
+00:07:39,214 --> 00:07:43,125
+Le menu Products contient le catalogue des modèles de bornes.
+
+112
+00:07:43,125 --> 00:07:49,410
+Chaque fiche indique la marque, le modèle, la description, le type de montage, au sol ou mural, le
+
+113
+00:07:49,410 --> 00:07:55,630
+mode d'autorisation, la présence d'un lecteur de cartes, l'alimentation et la puissance maximale.
+
+114
+00:07:56,230 --> 00:08:00,728
+Chaque borne y est rattachée par le champ Product de sa fiche.
+
+115
+00:08:00,728 --> 00:08:03,557
+La fiche du modèle SAIEG reste à créer.
+
+116
+00:08:03,557 --> 00:08:04,935
+Valeurs proposées :
+
+117
+00:08:04,935 --> 00:08:11,754
+marque SAIEG, modèle SAIEGADCE1, montage au sol, autorisation par carte R F I D et plateforme,
+
+118
+00:08:11,754 --> 00:08:18,138
+lecteur présent, alimentation 400 volts triphasé et puissance maximale de 322 kilowatts.
+
+119
+00:08:18,738 --> 00:08:19,557
+Récapitulons.
+
+120
+00:08:19,557 --> 00:08:22,267
+La liste Users regroupe agents et clients :
+
+121
+00:08:22,267 --> 00:08:27,434
+vigilance sur le rôle proposé par défaut, sur l'e-mail, la Région et la Direction.
+
+122
+00:08:27,434 --> 00:08:31,845
+Le compte d'un client qui a un solde se bloque, il ne se supprime pas.
+
+123
+00:08:31,845 --> 00:08:37,957
+Dans Vehicle Charges, l'énergie de l'index est en wattheures, et une session à zéro avec le motif
+
+124
+00:08:37,957 --> 00:08:40,099
+Other est une charge non démarrée.
+
+125
+00:08:40,099 --> 00:08:46,023
+Le journal O C P P est l'outil de diagnostic principal, et on ne supprime jamais les journaux.
+
+126
+00:08:46,023 --> 00:08:50,875
+Enfin, les administrateurs de Direction consultent Settings sans le modifier.
+
+127
+00:08:51,475 --> 00:08:57,663
+Dans la prochaine vidéo, nous passerons du côté du client, avec le portail conducteurs et l'accueil en agence.
+

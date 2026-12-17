@@ -1,0 +1,480 @@
+1
+00:00:00,000 --> 00:00:03,057
+Cette vidéo couvre le volet commercial d'eRiparto :
+
+2
+00:00:03,057 --> 00:00:08,574
+comment les tarifs sont définis, comment une carte R F I D est enregistrée et rattachée à un
+
+3
+00:00:08,574 --> 00:00:13,130
+client, comment son crédit est rechargé, et comment consulter les paiements.
+
+4
+00:00:13,730 --> 00:00:16,998
+Elle s'adresse aux administrateurs et aux agents d'agence.
+
+5
+00:00:16,998 --> 00:00:19,365
+Nous présentons les procédures actuelles ;
+
+6
+00:00:19,365 --> 00:00:24,661
+le futur circuit d'encaissement des avances, avec bon de confirmation et ticket de caisse, est
+
+7
+00:00:24,661 --> 00:00:29,056
+présenté dans la dernière vidéo de la série, consacrée aux évolutions prévues.
+
+8
+00:00:29,656 --> 00:00:33,025
+Dans eRiparto, la tarification existe à deux niveaux.
+
+9
+00:00:33,025 --> 00:00:39,065
+Au niveau global, pour tout le réseau, on fixe un prix par kilowattheure pour chacune des trois
+
+10
+00:00:39,065 --> 00:00:40,782
+catégories de connecteurs :
+
+11
+00:00:40,782 --> 00:00:44,660
+courant continu, alternatif triphasé et alternatif monophasé.
+
+12
+00:00:44,660 --> 00:00:50,890
+Au niveau de chaque connecteur, dans la fiche de la borne, on peut fixer un prix par kilowattheure
+
+13
+00:00:50,890 --> 00:00:52,225
+et un prix par heure.
+
+14
+00:00:52,825 --> 00:00:58,385
+C'est la catégorie d'énergie déclarée sur le connecteur qui détermine le tarif appliqué.
+
+15
+00:00:58,385 --> 00:01:03,629
+D'où l'importance, vue dans la vidéo précédente, de déclarer le Type 2 en triphasé.
+
+16
+00:01:03,629 --> 00:01:07,419
+Le prix par heure, lui, n'existe qu'au niveau du connecteur.
+
+17
+00:01:08,019 --> 00:01:13,770
+Pour modifier le tarif global, on ouvre Rates History, on clique sur Change Rates, on saisit les
+
+18
+00:01:13,770 --> 00:01:17,005
+trois prix par kilowattheure, puis on clique sur Send.
+
+19
+00:01:17,605 --> 00:01:18,901
+L'application prévient :
+
+20
+00:01:18,901 --> 00:01:24,085
+l'opération modifie les tarifs de toutes les bornes du réseau, elle ne peut pas être interrompue
+
+21
+00:01:24,085 --> 00:01:27,000
+une fois lancée, et elle peut durer plusieurs minutes.
+
+22
+00:01:27,000 --> 00:01:31,968
+On vérifie donc soigneusement les valeurs avant d'envoyer, et cette opération est réservée à
+
+23
+00:01:31,968 --> 00:01:33,372
+l'administrateur national.
+
+24
+00:01:33,972 --> 00:01:39,577
+Chaque modification est conservée dans l'historique, avec la date, les prix des trois catégories et
+
+25
+00:01:39,577 --> 00:01:41,559
+l'utilisateur qui a fait la saisie.
+
+26
+00:01:41,559 --> 00:01:44,560
+On peut filtrer cet historique par mois et par année.
+
+27
+00:01:45,160 --> 00:01:50,627
+Le montant d'une session se calcule en multipliant l'énergie par le prix au kilowattheure.
+
+28
+00:01:50,627 --> 00:01:56,763
+Par exemple, avec un tarif de test de 500 dinars, une session de 0,20 kilowattheure coûte 100 dinars.
+
+29
+00:01:56,763 --> 00:02:00,954
+Retenez que les tarifs actuellement saisis sont des valeurs de test :
+
+30
+00:02:00,954 --> 00:02:03,991
+ils seront remplacés par le tarif officiel de S D.
+
+31
+00:02:04,591 --> 00:02:06,765
+Plusieurs points restent à confirmer :
+
+32
+00:02:06,765 --> 00:02:11,169
+le taux de T V A applicable et sa prise en compte dans le prix des sessions ;
+
+33
+00:02:11,169 --> 00:02:16,832
+l'articulation entre les tarifs d'eRiparto et les tarifs locaux réglables sur l'écran de la borne ;
+
+34
+00:02:16,832 --> 00:02:22,437
+et le fait de savoir si une modification globale écrase les prix saisis connecteur par connecteur.
+
+35
+00:02:22,437 --> 00:02:26,383
+En attendant, ne modifiez jamais un tarif de votre propre initiative.
+
+36
+00:02:26,983 --> 00:02:32,010
+Avant d'enregistrer une carte, il faut lire son identifiant unique, appelé U I D.
+
+37
+00:02:32,010 --> 00:02:35,610
+C'est un code hexadécimal, gravé dans la puce de la carte.
+
+38
+00:02:36,210 --> 00:02:42,840
+L'agent pose la carte sur le lecteur de bureau relié à son poste, et l'utilitaire de lecture affiche l'U I D.
+
+39
+00:02:42,840 --> 00:02:48,133
+Sur les cartes physiques observées, il compte huit ou quatorze caractères hexadécimaux.
+
+40
+00:02:48,133 --> 00:02:49,410
+La règle est simple :
+
+41
+00:02:49,410 --> 00:02:53,972
+saisir exactement ce qu'affiche l'utilitaire, sans rien ajouter ni retirer.
+
+42
+00:02:53,972 --> 00:02:58,048
+Une seule erreur de caractère, et la carte sera refusée à la borne.
+
+43
+00:02:58,648 --> 00:03:02,416
+Pour créer une carte, on ouvre Rfid Cards, puis New.
+
+44
+00:03:02,416 --> 00:03:07,344
+On saisit l'U I D dans le champ Serial Card, et on choisit le type :
+
+45
+00:03:07,344 --> 00:03:10,026
+physique pour une carte, ou digitale.
+
+46
+00:03:10,626 --> 00:03:16,365
+Pour le crédit restant, la règle proposée est de laisser zéro, puis de créditer la carte par le
+
+47
+00:03:16,365 --> 00:03:17,573
+menu des recharges :
+
+48
+00:03:17,573 --> 00:03:20,593
+ainsi, chaque montant est tracé comme un paiement.
+
+49
+00:03:20,593 --> 00:03:23,915
+Le champ Holder rattache la carte au compte du client ;
+
+50
+00:03:23,915 --> 00:03:26,392
+laissé non assigné, la carte est anonyme.
+
+51
+00:03:26,992 --> 00:03:29,643
+Attention au piège de la date d'expiration :
+
+52
+00:03:29,643 --> 00:03:32,414
+la date proposée par défaut est celle du jour.
+
+53
+00:03:32,414 --> 00:03:36,992
+Si on ne la change pas, la carte expire aussitôt et sera refusée à la borne.
+
+54
+00:03:36,992 --> 00:03:39,823
+Saisissez la durée de validité retenue par S D.
+
+55
+00:03:39,823 --> 00:03:41,992
+Enfin, le statut doit être accepté ;
+
+56
+00:03:41,992 --> 00:03:44,883
+le statut bloqué sert en cas de perte ou de vol.
+
+57
+00:03:45,483 --> 00:03:52,389
+La liste Rfid Cards permet de rechercher une carte par son U I D, et de filtrer par statut et par type.
+
+58
+00:03:52,389 --> 00:03:58,893
+Pour chaque carte, on lit son titulaire, son solde, son groupe, sa date d'expiration, son statut,
+
+59
+00:03:58,893 --> 00:04:02,782
+la date de dernière mise à jour, et l'agent qui l'a créée.
+
+60
+00:04:03,382 --> 00:04:08,843
+Chaque compte conducteur dispose aussi d'une carte digitale, avec un identifiant de vingt
+
+61
+00:04:08,843 --> 00:04:11,113
+caractères, visible dans son portail.
+
+62
+00:04:11,113 --> 00:04:15,224
+Le prix éventuel d'une carte physique relève d'une décision de S D.
+
+63
+00:04:15,824 --> 00:04:21,388
+Pour enregistrer un stock de cartes en une seule opération, on utilise l'import.
+
+64
+00:04:21,388 --> 00:04:28,133
+Dans Rfid Cards, on clique sur Import Rfid File, on indique le crédit initial de chaque carte, de
+
+65
+00:04:28,133 --> 00:04:35,018
+préférence zéro, on choisit un fichier texte ou C S V contenant uniquement les U I D, un par ligne,
+
+66
+00:04:35,018 --> 00:04:36,200
+puis on confirme.
+
+67
+00:04:36,800 --> 00:04:41,784
+Cette fonction sert à constituer un stock de cartes anonymes, qui seront ensuite remises aux
+
+68
+00:04:41,784 --> 00:04:44,277
+clients en agence et rattachées à leur compte.
+
+69
+00:04:44,877 --> 00:04:48,193
+Voici la procédure complète pour un nouveau client.
+
+70
+00:04:48,193 --> 00:04:48,454
+Un :
+
+71
+00:04:48,454 --> 00:04:54,827
+créer son compte dans Users, avec son e-mail, son nom, son prénom, le rôle Driver, la Région et la
+
+72
+00:04:54,827 --> 00:04:56,518
+Direction de Distribution.
+
+73
+00:04:56,518 --> 00:04:56,908
+Deux :
+
+74
+00:04:56,908 --> 00:05:00,225
+lire l'U I D de la carte avec le lecteur de bureau.
+
+75
+00:05:00,825 --> 00:05:01,244
+Trois :
+
+76
+00:05:01,244 --> 00:05:07,163
+créer la carte dans Rfid Cards, avec l'U I D, le type physique, le client comme titulaire, la bonne
+
+77
+00:05:07,163 --> 00:05:09,495
+date d'expiration et le statut accepté.
+
+78
+00:05:09,495 --> 00:05:09,974
+Quatre :
+
+79
+00:05:09,974 --> 00:05:13,860
+créditer la carte du montant encaissé, par le menu des recharges.
+
+80
+00:05:13,860 --> 00:05:14,219
+Cinq :
+
+81
+00:05:14,219 --> 00:05:19,900
+remettre la carte au client, et lui expliquer qu'il va recevoir un e-mail pour créer son mot de
+
+82
+00:05:19,900 --> 00:05:23,906
+passe, en lui demandant de vérifier aussi son courrier indésirable.
+
+83
+00:05:24,506 --> 00:05:29,089
+Pour recharger le crédit d'une carte, on ouvre Cards Refill, puis New.
+
+84
+00:05:29,089 --> 00:05:35,505
+On saisit l'U I D de la carte, physique ou digitale, on choisit le montant dans la liste proposée,
+
+85
+00:05:35,505 --> 00:05:36,749
+puis on enregistre.
+
+86
+00:05:36,749 --> 00:05:43,558
+Le message Charging Completed Successfully confirme l'opération, et le solde de la carte est mis à jour.
+
+87
+00:05:44,158 --> 00:05:49,812
+La liste des recharges indique pour chacune la date, le canal, le montant, le statut payé, la
+
+88
+00:05:49,812 --> 00:05:54,250
+carte, et le point de vente, c'est-à-dire l'agent qui a fait la recharge.
+
+89
+00:05:54,250 --> 00:05:58,689
+Les montants proposés dans la liste sont ceux de l'environnement actuel ;
+
+90
+00:05:58,689 --> 00:06:00,330
+ils seront adaptés par S D.
+
+91
+00:06:00,930 --> 00:06:03,048
+Deux limites actuelles à connaître.
+
+92
+00:06:03,048 --> 00:06:06,072
+D'abord, les colonnes reçu et facture sont vides :
+
+93
+00:06:06,072 --> 00:06:09,460
+la plateforme ne produit aujourd'hui aucun justificatif.
+
+94
+00:06:09,460 --> 00:06:13,271
+Ensuite, la recharge est immédiatement considérée comme payée :
+
+95
+00:06:13,271 --> 00:06:17,324
+le rapprochement avec la caisse se fait en dehors de la plateforme.
+
+96
+00:06:17,924 --> 00:06:24,025
+Le conducteur, lui, retrouve chaque recharge faite en agence dans son portail, rubrique paiements.
+
+97
+00:06:24,025 --> 00:06:29,878
+La consigne transitoire d'encaissement en agence, c'est-à-dire qui encaisse, quel justificatif
+
+98
+00:06:29,878 --> 00:06:34,921
+remettre et comment rapprocher la caisse et eRiparto, doit être précisée par S D.
+
+99
+00:06:35,521 --> 00:06:41,036
+Le menu Payments liste tous les paiements, avec des filtres par statut, canal, mois et année.
+
+100
+00:06:41,036 --> 00:06:46,848
+Pour chaque paiement, on lit la date, le canal, le montant, le statut ou le numéro d'autorisation,
+
+101
+00:06:46,848 --> 00:06:49,279
+la carte, le titulaire et la transaction.
+
+102
+00:06:49,279 --> 00:06:52,007
+Les recharges faites en agence y apparaissent.
+
+103
+00:06:52,607 --> 00:06:56,707
+Retenez qu'aujourd'hui, le seul moyen actif est la recharge en agence.
+
+104
+00:06:56,707 --> 00:07:01,158
+La plateforme prévoit un paiement en ligne, mais il n'est pas opérationnel :
+
+105
+00:07:01,158 --> 00:07:03,033
+ne le présentez pas aux clients.
+
+106
+00:07:03,633 --> 00:07:09,238
+Quand un client déclare sa carte perdue ou volée, on passe immédiatement la carte au statut bloqué.
+
+107
+00:07:09,238 --> 00:07:11,163
+Elle ne pourra plus être utilisée.
+
+108
+00:07:11,163 --> 00:07:14,730
+On peut créer une nouvelle carte selon la procédure habituelle.
+
+109
+00:07:14,730 --> 00:07:20,618
+Le report du solde de l'ancienne carte sur la nouvelle doit faire l'objet d'une procédure fixée par S D.
+
+110
+00:07:21,218 --> 00:07:26,440
+Quand une carte est refusée à la borne, on vérifie trois choses dans eRiparto :
+
+111
+00:07:26,440 --> 00:07:32,190
+son statut, sa date d'expiration, en pensant au piège de la date du jour, et son solde.
+
+112
+00:07:32,790 --> 00:07:33,673
+Récapitulons.
+
+113
+00:07:33,673 --> 00:07:41,149
+Les tarifs se fixent au niveau global, par kilowattheure et par catégorie, et au niveau de chaque connecteur ;
+
+114
+00:07:41,149 --> 00:07:45,567
+la modification globale est réservée à l'administrateur national.
+
+115
+00:07:45,567 --> 00:07:52,160
+Une carte s'enregistre avec son U I D exact, une date d'expiration corrigée, le statut accepté et
+
+116
+00:07:52,160 --> 00:07:53,655
+un crédit initial nul.
+
+117
+00:07:53,655 --> 00:07:56,305
+Le crédit se recharge par Cards Refill.
+
+118
+00:07:56,305 --> 00:08:03,510
+Une carte perdue est bloquée, et une carte refusée se vérifie sur son statut, son expiration et son solde.
+
+119
+00:08:04,110 --> 00:08:09,402
+Dans la prochaine vidéo, nous verrons la gestion des utilisateurs, le suivi des sessions et les
+
+120
+00:08:09,402 --> 00:08:10,739
+outils d'administration.
+

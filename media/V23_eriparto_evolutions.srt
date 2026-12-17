@@ -1,0 +1,528 @@
+1
+00:00:00,000 --> 00:00:05,377
+Cette dernière vidéo présente les évolutions de la plateforme eRiparto demandées par Sonelgaz
+
+2
+00:00:05,377 --> 00:00:09,251
+Distribution, pour adapter l'application à ses procédures internes.
+
+3
+00:00:09,251 --> 00:00:14,802
+Ces adaptations constituent la première mise à jour de la plateforme, préalable à son ouverture.
+
+4
+00:00:15,402 --> 00:00:16,989
+Un avertissement essentiel :
+
+5
+00:00:16,989 --> 00:00:19,312
+tout ce qui est présenté ici est à venir.
+
+6
+00:00:19,312 --> 00:00:24,468
+Ces fonctions ne sont pas encore disponibles, et certains points sont encore en discussion.
+
+7
+00:00:24,468 --> 00:00:29,681
+En formation, elles sont présentées dans un encadré « Évolutions prévues », jamais comme des
+
+8
+00:00:29,681 --> 00:00:30,927
+fonctions utilisables.
+
+9
+00:00:30,927 --> 00:00:33,874
+Les supports seront mis à jour après leur livraison.
+
+10
+00:00:34,474 --> 00:00:39,891
+La plateforme a passé la validation de l'équipe de sécurité, ainsi que les tests de communication
+
+11
+00:00:39,891 --> 00:00:41,957
+et de fonctionnement avec les bornes.
+
+12
+00:00:41,957 --> 00:00:45,811
+Sonelgaz Distribution l'adapte maintenant à ses procédures internes :
+
+13
+00:00:45,811 --> 00:00:50,670
+son organisation territoriale, le travail de ses agences, sa caisse et sa comptabilité.
+
+14
+00:00:51,270 --> 00:00:53,460
+Trois principes guident ces évolutions :
+
+15
+00:00:53,460 --> 00:00:58,718
+une traçabilité totale des opérations, le rattachement de chaque opération à une agence et à une
+
+16
+00:00:58,718 --> 00:01:02,880
+Direction de Distribution, et l'assurance qu'aucun client ne perd son solde.
+
+17
+00:01:03,480 --> 00:01:05,274
+Première série d'évolutions :
+
+18
+00:01:05,274 --> 00:01:07,440
+le référentiel et l'administration.
+
+19
+00:01:07,440 --> 00:01:10,101
+Le référentiel complet de S D sera chargé :
+
+20
+00:01:10,101 --> 00:01:15,979
+six pôles, soixante-seize Directions de Distribution et trois cent quatre-vingt-treize agences,
+
+21
+00:01:15,979 --> 00:01:20,558
+chacune identifiée par un code à trois caractères, parfois alphanumérique.
+
+22
+00:01:21,158 --> 00:01:26,748
+C'est le super-administrateur central qui gérera les agences, les Directions et les pôles.
+
+23
+00:01:26,748 --> 00:01:33,021
+Chaque utilisateur d'agence sera automatiquement rattaché à son agence, à sa Direction et à son pôle.
+
+24
+00:01:33,021 --> 00:01:36,810
+Les privilèges seront redéfinis par catégorie d'utilisateur :
+
+25
+00:01:36,810 --> 00:01:43,146
+par exemple, un administrateur ne créera ni carte ni rechargement, ce qui sépare clairement les rôles.
+
+26
+00:01:43,146 --> 00:01:48,674
+Enfin, toutes les listes pourront être filtrées par agence, Direction, pôle et catégorie.
+
+27
+00:01:49,274 --> 00:01:50,345
+Deuxième série :
+
+28
+00:01:50,345 --> 00:01:51,684
+les comptes clients.
+
+29
+00:01:51,684 --> 00:01:58,112
+Un champ N I N, le numéro d'identification national à dix-huit chiffres, sera ajouté, facultatif
+
+30
+00:01:58,112 --> 00:01:59,585
+pour les particuliers.
+
+31
+00:01:59,585 --> 00:02:05,946
+Le numéro d'identification fiscale sera facultatif pour les entreprises et les administrations.
+
+32
+00:02:06,546 --> 00:02:11,529
+La fiche client aura un mode consultation et un mode modification contrôlée.
+
+33
+00:02:11,529 --> 00:02:18,021
+Seuls le nom, le prénom, le N I N et l'e-mail pourront être modifiés, jamais l'identifiant de carte
+
+34
+00:02:18,021 --> 00:02:18,808
+ni le solde.
+
+35
+00:02:18,808 --> 00:02:22,152
+Toute modification exigera un motif et sera tracée.
+
+36
+00:02:22,152 --> 00:02:26,480
+L'agence, la Direction et le pôle seront affichés automatiquement.
+
+37
+00:02:27,080 --> 00:02:30,668
+Surtout, il n'y aura plus aucune suppression de compte.
+
+38
+00:02:30,668 --> 00:02:32,364
+Un compte sera désactivé :
+
+39
+00:02:32,364 --> 00:02:38,039
+son solde sera conservé, avec un éventuel remboursement, et ses cartes seront bloquées.
+
+40
+00:02:38,039 --> 00:02:42,997
+Enfin, on pourra rechercher un client par son numéro de carte, même partiel.
+
+41
+00:02:43,597 --> 00:02:44,644
+Troisième série :
+
+42
+00:02:44,644 --> 00:02:45,568
+la traçabilité.
+
+43
+00:02:45,568 --> 00:02:51,666
+Toutes les actions réalisées sur la plateforme seront tracées, avec le nom de l'utilisateur qui les
+
+44
+00:02:51,666 --> 00:02:55,300
+a faites, et ce journal sera conservé sans limite de durée.
+
+45
+00:02:55,900 --> 00:02:59,097
+Cette exigence a une conséquence pratique dès aujourd'hui :
+
+46
+00:02:59,097 --> 00:03:03,702
+on ne supprime jamais un journal ni un compte, même si la version actuelle le permet.
+
+47
+00:03:04,302 --> 00:03:07,809
+Quatrième série, la plus importante pour les agences :
+
+48
+00:03:07,809 --> 00:03:09,303
+le circuit de l'avance.
+
+49
+00:03:09,303 --> 00:03:14,564
+Aujourd'hui, l'agent saisit directement la recharge, qui est immédiatement payée.
+
+50
+00:03:14,564 --> 00:03:17,421
+Demain, le circuit comportera quatre étapes.
+
+51
+00:03:18,021 --> 00:03:18,213
+A :
+
+52
+00:03:18,213 --> 00:03:24,269
+à l'accueil, l'agent saisit le montant de l'avance et édite un bon de confirmation de paiement.
+
+53
+00:03:24,269 --> 00:03:24,460
+B :
+
+54
+00:03:24,460 --> 00:03:26,883
+le client présente ce bon à la caisse.
+
+55
+00:03:26,883 --> 00:03:27,074
+C :
+
+56
+00:03:27,074 --> 00:03:30,963
+le caissier encaisse le montant et remet un ticket de caisse.
+
+57
+00:03:30,963 --> 00:03:31,154
+D :
+
+58
+00:03:31,154 --> 00:03:35,680
+sur présentation du ticket, le rechargement est confirmé dans eRiparto.
+
+59
+00:03:36,280 --> 00:03:42,488
+Il y aura un seul rôle d'agence, l'accueil, et un état par utilisateur, retraçant ses opérations,
+
+60
+00:03:42,488 --> 00:03:46,648
+les montants, la période, les clients, les cartes et l'opérateur.
+
+61
+00:03:47,248 --> 00:03:50,463
+S D a précisé le contenu du bon de confirmation :
+
+62
+00:03:50,463 --> 00:03:57,551
+identifiant du client, nom, prénom, numéro du bon, date, heure, montant en chiffres et en lettres, et logos.
+
+63
+00:03:57,551 --> 00:03:59,651
+Le bon est valable le jour même.
+
+64
+00:03:59,651 --> 00:04:06,607
+Son numéro est construit à partir du code de l'agence, de l'année et du mois, puis d'un numéro séquentiel.
+
+65
+00:04:06,607 --> 00:04:10,282
+Les bons non encaissés sont annulés à l'arrêt de caisse.
+
+66
+00:04:10,882 --> 00:04:17,097
+Pour valider le rechargement, l'agent saisira le numéro, la date et le montant du ticket de caisse.
+
+67
+00:04:17,097 --> 00:04:20,236
+Le numéro d'avance sera le numéro du bon eRiparto.
+
+68
+00:04:20,236 --> 00:04:26,074
+Quelques points de détail restent en discussion, comme la validité au-delà du jour même ou la
+
+69
+00:04:26,074 --> 00:04:28,146
+remise à zéro de la numérotation.
+
+70
+00:04:28,746 --> 00:04:29,714
+Cinquième série :
+
+71
+00:04:29,714 --> 00:04:30,965
+les modes de paiement.
+
+72
+00:04:30,965 --> 00:04:36,087
+S D a décidé que les espèces, le chèque et le virement seraient acceptés dès le démarrage.
+
+73
+00:04:36,087 --> 00:04:40,241
+Le chèque et le virement ne seront crédités qu'à l'encaissement effectif.
+
+74
+00:04:40,241 --> 00:04:44,338
+Le circuit de confirmation de cet encaissement est encore en discussion.
+
+75
+00:04:44,938 --> 00:04:49,896
+Le paiement électronique est prévu dans une phase ultérieure, avec l'intégration aux systèmes de
+
+76
+00:04:49,896 --> 00:04:50,929
+gestion de Sonelgaz.
+
+77
+00:04:51,529 --> 00:04:52,441
+Sixième série :
+
+78
+00:04:52,441 --> 00:04:54,022
+les cartes et les flottes.
+
+79
+00:04:54,022 --> 00:04:57,427
+Le cycle de vie complet des cartes physiques sera géré :
+
+80
+00:04:57,427 --> 00:05:04,055
+réception par lots, affectation aux agences, remise au client, déclaration de perte, remplacement et blocage.
+
+81
+00:05:04,055 --> 00:05:09,466
+En cas de perte ou de remplacement, le solde pourra être transféré sur la nouvelle carte.
+
+82
+00:05:10,067 --> 00:05:15,851
+Le prix de la carte physique sera géré par le super-administrateur, et un inventaire mensuel des
+
+83
+00:05:15,851 --> 00:05:19,768
+cartes sera réalisé sous la responsabilité du directeur d'agence.
+
+84
+00:05:19,768 --> 00:05:23,444
+Enfin, les entreprises pourront disposer d'un compte flotte :
+
+85
+00:05:23,444 --> 00:05:28,144
+un solde commun, que le client répartit lui-même entre ses différentes cartes.
+
+86
+00:05:28,144 --> 00:05:31,278
+Certaines modalités de détail restent en discussion.
+
+87
+00:05:31,878 --> 00:05:32,805
+Septième série :
+
+88
+00:05:32,805 --> 00:05:33,384
+les états.
+
+89
+00:05:33,384 --> 00:05:39,119
+Un état journalier détaillera chaque rechargement en agence, et les regroupera par mode de paiement
+
+90
+00:05:39,119 --> 00:05:41,552
+au niveau de la Direction de Distribution.
+
+91
+00:05:41,552 --> 00:05:44,390
+Il sera édité en P D F et signé par le directeur.
+
+92
+00:05:44,390 --> 00:05:48,097
+On pourra aussi éditer les soldes des avances à une date donnée.
+
+93
+00:05:48,697 --> 00:05:55,167
+Les montants seront présentés hors taxe, T V A et toutes taxes comprises, avec un taux de T V A paramétrable.
+
+94
+00:05:55,167 --> 00:06:00,687
+Pour la comptabilité, la prestation de recharge sera imputée à la Direction de la borne où la
+
+95
+00:06:00,687 --> 00:06:06,148
+charge a eu lieu, et la consommation à la Direction où l'avance a été versée, selon la règle
+
+96
+00:06:06,148 --> 00:06:07,869
+premier entré, premier sorti.
+
+97
+00:06:07,869 --> 00:06:11,371
+Tous les états seront exportables en Excel, P D F et C S V.
+
+98
+00:06:11,971 --> 00:06:16,704
+Prenons un exemple pour comprendre la règle premier entré, premier sorti.
+
+99
+00:06:16,704 --> 00:06:22,863
+Un client verse une avance de 2000 dinars dans une agence de la Direction A, puis une avance de
+
+100
+00:06:22,863 --> 00:06:25,845
+1500 dinars dans une agence de la Direction B.
+
+101
+00:06:26,445 --> 00:06:29,249
+Il réalise ensuite une charge de 2500 dinars.
+
+102
+00:06:29,249 --> 00:06:32,800
+Cette charge consomme d'abord l'avance la plus ancienne :
+
+103
+00:06:32,800 --> 00:06:37,847
+les 2000 dinars de la Direction A, puis 500 dinars de l'avance de la Direction B.
+
+104
+00:06:37,847 --> 00:06:43,953
+Chaque part de la consommation est imputée à la Direction où l'avance correspondante a été versée.
+
+105
+00:06:43,953 --> 00:06:47,192
+Il reste 1000 dinars sur l'avance de la Direction B.
+
+106
+00:06:47,792 --> 00:06:53,013
+Côté technique, plusieurs évolutions intéresseront les superviseurs et les techniciens.
+
+107
+00:06:53,013 --> 00:06:58,414
+La fiche de la borne indiquera la source d'électricité et le départ d'alimentation, ce qui
+
+108
+00:06:58,414 --> 00:07:00,934
+facilitera la consignation au bon T G B T.
+
+109
+00:07:00,934 --> 00:07:04,175
+Un centre d'alarmes regroupera les alertes des bornes.
+
+110
+00:07:04,175 --> 00:07:07,835
+Le journal des messages O C P P disposera de filtres avancés.
+
+111
+00:07:07,835 --> 00:07:13,596
+Enfin, les modèles d'e-mails et d'états deviendront paramétrables, ce qui permettra notamment de
+
+112
+00:07:13,596 --> 00:07:17,676
+corriger la présentation de l'e-mail récapitulatif de fin de charge.
+
+113
+00:07:18,276 --> 00:07:20,336
+Comment utiliser ces informations ?
+
+114
+00:07:20,336 --> 00:07:23,808
+Les supports de formation sont construits en deux couches :
+
+115
+00:07:23,808 --> 00:07:29,575
+la procédure actuelle, enseignée et pratiquée, et un encadré « Évolutions prévues », présenté mais
+
+116
+00:07:29,575 --> 00:07:30,340
+non pratiqué.
+
+117
+00:07:30,340 --> 00:07:35,401
+Les supports seront mis à jour après la validation et la livraison des développements.
+
+118
+00:07:36,001 --> 00:07:41,547
+En attendant, plusieurs consignes transitoires s'appliquent dès maintenant, sous réserve de
+
+119
+00:07:41,547 --> 00:07:42,766
+validation par S D :
+
+120
+00:07:42,766 --> 00:07:48,799
+bloquer plutôt que supprimer un compte, ne jamais supprimer les journaux, réserver Start Charge aux
+
+121
+00:07:48,799 --> 00:07:54,772
+essais, tenir la liste blanche dans un registre, et n'utiliser que des numéros de service pour les
+
+122
+00:07:54,772 --> 00:07:55,808
+contacts de site.
+
+123
+00:07:56,408 --> 00:07:57,140
+Récapitulons.
+
+124
+00:07:57,140 --> 00:08:00,296
+Ces évolutions sont prévues mais pas encore disponibles.
+
+125
+00:08:00,296 --> 00:08:04,353
+Elles apportent le référentiel complet et des privilèges par catégorie ;
+
+126
+00:08:04,353 --> 00:08:10,270
+des comptes clients avec N I N, des modifications tracées et la désactivation au lieu de la suppression ;
+
+127
+00:08:10,270 --> 00:08:14,834
+un circuit de l'avance avec bon de confirmation, caisse, ticket et confirmation ;
+
+128
+00:08:14,834 --> 00:08:16,243
+trois modes de paiement ;
+
+129
+00:08:16,243 --> 00:08:17,370
+les comptes flotte ;
+
+130
+00:08:17,370 --> 00:08:21,033
+et des états complets avec la règle premier entré, premier sorti.
+
+131
+00:08:21,633 --> 00:08:28,907
+Cette vidéo termine le programme de formation vidéo sur la borne SAIEGADCE1 et la plateforme eRiparto.
+
+132
+00:08:28,907 --> 00:08:32,117
+Merci de votre attention, et bonne formation.
+

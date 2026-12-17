@@ -1,0 +1,548 @@
+1
+00:00:00,000 --> 00:00:04,327
+Bienvenue dans la série C, consacrée aux codes d'erreur et au diagnostic.
+
+2
+00:00:04,327 --> 00:00:08,299
+Lire correctement un code est la première compétence du technicien.
+
+3
+00:00:08,299 --> 00:00:11,737
+Or sur la SAIEGADCE1, c'est plus subtil qu'il n'y paraît :
+
+4
+00:00:11,737 --> 00:00:17,902
+l'écran peut afficher des codes issus de deux familles différentes, avec deux numérotations différentes.
+
+5
+00:00:18,502 --> 00:00:23,886
+Cette vidéo vous apprend à distinguer ces deux familles, à éviter les pièges de lecture, et
+
+6
+00:00:23,886 --> 00:00:26,962
+présente les codes principaux du manuel utilisateur.
+
+7
+00:00:26,962 --> 00:00:31,517
+La vidéo suivante détaillera le référentiel complet des défauts d'équipement.
+
+8
+00:00:32,117 --> 00:00:37,729
+Il existe deux familles de codes, et les deux s'affichent à l'écran de la SAIEGADCE1.
+
+9
+00:00:37,729 --> 00:00:42,813
+La famille A regroupe les raisons d'échec ou d'arrêt d'une session de charge.
+
+10
+00:00:42,813 --> 00:00:48,030
+Elle est numérotée en hexadécimal, et l'écran l'affiche sans le préfixe zéro x.
+
+11
+00:00:48,030 --> 00:00:54,698
+Par exemple, 88 pour un arrêt d'urgence en cours de charge, ou C 5 pour un arrêt normal par l'usager.
+
+12
+00:00:55,298 --> 00:00:58,482
+La famille B regroupe les défauts d'équipement :
+
+13
+00:00:58,482 --> 00:01:01,998
+l'état de défaut ou d'alarme d'un organe de la borne.
+
+14
+00:01:01,998 --> 00:01:04,718
+Elle est numérotée en décimal, de 0 à 70.
+
+15
+00:01:04,718 --> 00:01:09,428
+Par exemple, 0 pour l'arrêt d'urgence, ou 63 pour le réseau hors ligne.
+
+16
+00:01:10,028 --> 00:01:14,057
+Pour éviter toute confusion, cette formation adopte une convention.
+
+17
+00:01:14,057 --> 00:01:19,470
+La famille A est toujours écrite avec le préfixe zéro x, la famille B toujours en décimal.
+
+18
+00:01:19,470 --> 00:01:24,703
+Mais n'oubliez pas que l'écran, lui, affiche les codes de la famille A sans ce préfixe.
+
+19
+00:01:25,303 --> 00:01:28,954
+Notez aussi que la famille A ne décrit pas seulement des pannes :
+
+20
+00:01:28,954 --> 00:01:34,403
+le code C 5, arrêt normal sans aucune opération requise, montre qu'il s'agit bien de la raison de
+
+21
+00:01:34,403 --> 00:01:36,425
+fin de session, quelle qu'elle soit.
+
+22
+00:01:37,025 --> 00:01:42,108
+Comme les deux familles partagent le même écran, les pièges sont réels.
+
+23
+00:01:42,108 --> 00:01:49,052
+Le code hexadécimal 43 signifie arrêt d'urgence au démarrage, mais en décimal, 67, qui vaut 43 en
+
+24
+00:01:49,052 --> 00:01:51,844
+hexadécimal, signifie C C U hors ligne.
+
+25
+00:01:51,844 --> 00:01:59,218
+Le code hexadécimal 46 signifie capteur de fumée, et le code décimal 46 signifie fumée dans l'armoire :
+
+26
+00:01:59,218 --> 00:02:01,151
+proche, mais pas identique.
+
+27
+00:02:01,751 --> 00:02:08,112
+Si vous lisez 88 et que vous l'interprétez à tort comme un décimal dans la famille A, vous obtenez
+
+28
+00:02:08,112 --> 00:02:14,538
+le code hexadécimal 58, surtension en sortie continue, alors qu'il s'agissait d'un arrêt d'urgence.
+
+29
+00:02:14,538 --> 00:02:20,315
+Et le code hexadécimal 0 C signifie fumée, alors que le décimal 12 signifie surchauffe de
+
+30
+00:02:20,315 --> 00:02:21,743
+l'interface de charge.
+
+31
+00:02:22,343 --> 00:02:25,047
+D'où la règle à appliquer systématiquement :
+
+32
+00:02:25,047 --> 00:02:28,918
+notez le code, sa famille et sa base, et photographiez l'écran.
+
+33
+00:02:28,918 --> 00:02:32,421
+La photo permettra au niveau supérieur de lever le doute.
+
+34
+00:02:33,021 --> 00:02:35,184
+Certains points restent à confirmer.
+
+35
+00:02:35,184 --> 00:02:39,871
+On ne sait pas encore exactement comment l'écran distingue les deux familles :
+
+36
+00:02:39,871 --> 00:02:42,034
+page différente, libellé différent ?
+
+37
+00:02:42,034 --> 00:02:46,781
+On ne sait pas non plus si la famille B s'affiche en décimal ou en hexadécimal.
+
+38
+00:02:46,781 --> 00:02:48,403
+Un essai simple est prévu :
+
+39
+00:02:48,403 --> 00:02:54,592
+photographier l'écran avec l'arrêt d'urgence enfoncé, borne au repos, puis pendant une session de test.
+
+40
+00:02:55,192 --> 00:03:00,586
+Ce que l'on sait, en revanche, c'est que l'historique des charges de la borne affiche le code
+
+41
+00:03:00,586 --> 00:03:03,951
+hexadécimal entre crochets, suivi d'un libellé en anglais.
+
+42
+00:03:03,951 --> 00:03:04,705
+Par exemple :
+
+43
+00:03:04,705 --> 00:03:10,215
+crochet A A crochet, BMS Normal Stop Charge, c'est-à-dire arrêt normal demandé par la batterie.
+
+44
+00:03:10,815 --> 00:03:13,223
+La famille A est organisée en plages.
+
+45
+00:03:13,223 --> 00:03:19,535
+La plage de 00 à 27 correspond aux refus ou échecs au lancement de la charge, comme pistolet déjà
+
+46
+00:03:19,535 --> 00:03:21,813
+en charge ou véhicule non connecté.
+
+47
+00:03:21,813 --> 00:03:26,823
+La plage de 41 à 6 A correspond aux échecs pendant la séquence de démarrage :
+
+48
+00:03:26,823 --> 00:03:29,426
+dialogue avec la batterie et pré-charge.
+
+49
+00:03:30,026 --> 00:03:36,283
+La plage de 81 à A E correspond aux raisons d'arrêt en cours de charge, décidées par la borne, le C
+
+50
+00:03:36,283 --> 00:03:37,484
+C U ou la batterie.
+
+51
+00:03:37,484 --> 00:03:42,287
+La plage de B F à E 1 correspond aux raisons d'arrêt décidées par le T C U :
+
+52
+00:03:42,287 --> 00:03:45,700
+action de l'usager, solde, réseau, sortie alternative.
+
+53
+00:03:46,300 --> 00:03:52,001
+Enfin, la plage de 101 à 1 C 9 regroupe les erreurs du convertisseur de protocole, et les refus
+
+54
+00:03:52,001 --> 00:03:57,882
+signalés par le véhicule lui-même, comme le code 1 C 1, levier de vitesse pas en position parking.
+
+55
+00:03:57,882 --> 00:04:02,623
+Le rôle des deux premières plages est déduit des libellés et reste à confirmer.
+
+56
+00:04:03,223 --> 00:04:08,957
+Le manuel utilisateur de la borne liste neuf codes principaux, qui appartiennent tous à la famille A.
+
+57
+00:04:08,957 --> 00:04:11,114
+Le code 88 signale l'arrêt d'urgence :
+
+58
+00:04:11,114 --> 00:04:16,508
+on le réarme en tournant le bouton dans le sens des aiguilles d'une montre, après avoir vérifié
+
+59
+00:04:16,508 --> 00:04:17,643
+l'absence de danger.
+
+60
+00:04:18,243 --> 00:04:21,410
+Le code 8 A signale une défaillance du parafoudre :
+
+61
+00:04:21,410 --> 00:04:26,193
+la cartouche est desserrée ou hors service, on la réinsère ou on la remplace.
+
+62
+00:04:26,193 --> 00:04:31,783
+Le code 8 C signale une défaillance du disjoncteur d'entrée alternatif, souvent suite à un
+
+63
+00:04:31,783 --> 00:04:33,522
+court-circuit ou une fuite :
+
+64
+00:04:33,522 --> 00:04:36,006
+on vérifie l'aval avant de réenclencher.
+
+65
+00:04:36,606 --> 00:04:39,744
+Le code 8 F signale un défaut d'entrée alternative :
+
+66
+00:04:39,744 --> 00:04:43,184
+surtension, sous-tension, perte de phase ou surintensité.
+
+67
+00:04:43,184 --> 00:04:46,805
+Il faut ramener l'alimentation réseau dans la plage normale.
+
+68
+00:04:46,805 --> 00:04:50,425
+Le code 90 signale une température de la borne trop élevée :
+
+69
+00:04:50,425 --> 00:04:52,175
+on attend le refroidissement.
+
+70
+00:04:52,775 --> 00:04:56,946
+Le code 91 signale une température élevée au niveau du connecteur :
+
+71
+00:04:56,946 --> 00:04:59,373
+là aussi, on attend le refroidissement.
+
+72
+00:04:59,373 --> 00:05:05,909
+Le code 9 A signale la défaillance d'un module de puissance, souvent un câble de communication desserré :
+
+73
+00:05:05,909 --> 00:05:08,960
+on reconnecte, ou on isole et remplace le module.
+
+74
+00:05:09,560 --> 00:05:13,394
+Le code C 4 signale une défaillance du compteur d'énergie :
+
+75
+00:05:13,394 --> 00:05:17,099
+câble de communication desserré ou compteur hors service.
+
+76
+00:05:17,099 --> 00:05:19,763
+Le code C 5, enfin, n'est pas un défaut :
+
+77
+00:05:19,763 --> 00:05:22,818
+c'est l'arrêt normal demandé par l'utilisateur.
+
+78
+00:05:23,418 --> 00:05:29,711
+Pour les codes 90 et 91, vérifier les ventilateurs et les filtres, ou nettoyer et remplacer un
+
+79
+00:05:29,711 --> 00:05:32,322
+pistolet usé, sont de bonnes pratiques.
+
+80
+00:05:32,322 --> 00:05:36,607
+Mais ces actions ne figurent pas dans le manuel du constructeur.
+
+81
+00:05:37,207 --> 00:05:43,774
+Voici les principaux codes de fin de session décidés par le T C U, dans la plage B F à E 1.
+
+82
+00:05:43,774 --> 00:05:46,805
+B F, échec d'authentification du véhicule.
+
+83
+00:05:46,805 --> 00:05:48,537
+C 0, échec du règlement.
+
+84
+00:05:48,537 --> 00:05:52,073
+C 2, valeur cible atteinte, et C 3, solde épuisé.
+
+85
+00:05:52,073 --> 00:05:56,619
+C 5, arrêt par carte ou écran, et C 6, arrêt par l'application.
+
+86
+00:05:57,219 --> 00:06:02,268
+C 7, réseau anormal, et C 8, erreur de communication avec le C C U.
+
+87
+00:06:02,268 --> 00:06:07,091
+C 9, perte d'alimentation, et C A, pistolet retiré par l'usager.
+
+88
+00:06:07,091 --> 00:06:11,763
+C B, délai de démarrage dépassé, et C D, courant nul prolongé.
+
+89
+00:06:11,763 --> 00:06:17,792
+C E, protection contre les fuites, et C F, erreur du module de lecture de carte.
+
+90
+00:06:18,392 --> 00:06:21,908
+Les codes D 0 à D 3 concernent la sortie alternative :
+
+91
+00:06:21,908 --> 00:06:27,768
+tension trop basse ou trop haute, courant trop élevé, compteur incohérent avec le courant.
+
+92
+00:06:27,768 --> 00:06:32,521
+Enfin, E 0 signifie fin normale, et E 1 délai dépassé sur le contact S 2.
+
+93
+00:06:33,121 --> 00:06:39,161
+Quelques codes internes entre le T C U et les C C U sont aussi utiles.
+
+94
+00:06:39,161 --> 00:06:42,440
+01, échec de vérification des données.
+
+95
+00:06:42,440 --> 00:06:48,652
+02, 42 ou 86, délai de communication dépassé entre le T C U et le C C U.
+
+96
+00:06:48,652 --> 00:06:52,880
+12, délai de communication dépassé avec le B M S.
+
+97
+00:06:52,880 --> 00:06:56,936
+1 B, 55 ou 98, erreur de la boucle de décharge.
+
+98
+00:06:56,936 --> 00:06:59,093
+23, aucun module utilisé.
+
+99
+00:06:59,693 --> 00:07:06,900
+81 signifie arrêt normal décidé par le T C U, 82 et 83 arrêt sur défaut du T C U ou du C C U.
+
+100
+00:07:06,900 --> 00:07:14,108
+A E signale une incohérence d'état entre le T C U et le C C U, un cas qui relève du niveau 3.
+
+101
+00:07:14,108 --> 00:07:17,828
+B D, enfin, signale une erreur du C C U esclave.
+
+102
+00:07:18,428 --> 00:07:25,711
+Les codes 1 C 0 à 1 C 9 sont des refus signalés par le véhicule, selon la norme DIN 70121.
+
+103
+00:07:25,711 --> 00:07:29,514
+1 C 0, température de la batterie hors limites.
+
+104
+00:07:29,514 --> 00:07:33,560
+1 C 1, levier de vitesse pas en position adéquate.
+
+105
+00:07:33,560 --> 00:07:37,121
+1 C 2, défaut de verrouillage du connecteur.
+
+106
+00:07:37,121 --> 00:07:40,358
+1 C 3, dysfonctionnement de la batterie.
+
+107
+00:07:40,358 --> 00:07:42,300
+1 C 4, écart de courant.
+
+108
+00:07:42,300 --> 00:07:44,404
+1 C 5, tension hors plage.
+
+109
+00:07:44,404 --> 00:07:48,207
+Et 1 C 9, incompatibilité du système de charge.
+
+110
+00:07:48,807 --> 00:07:51,825
+Un refus du véhicule n'est pas une panne de la borne.
+
+111
+00:07:51,825 --> 00:07:57,178
+Pour trancher, la méthode la plus simple est d'essayer un autre véhicule sur le même pistolet.
+
+112
+00:07:57,778 --> 00:08:02,437
+Deux observations faites sur la borne d'atelier méritent d'être connues.
+
+113
+00:08:02,437 --> 00:08:08,909
+D'abord, l'écran a affiché le code 71, General fault, en même temps que le code 32, défaut de porte.
+
+114
+00:08:08,909 --> 00:08:14,927
+Or le code 71 est absent de la table du constructeur, qui place le défaut général au code 68.
+
+115
+00:08:14,927 --> 00:08:20,557
+Ce code est donc noté comme observé, et sa signification doit être expliquée par SAIEG.
+
+116
+00:08:21,157 --> 00:08:27,218
+Ensuite, un écran de commandes, en chinois, listait onze commandes en échec de traitement, avec un
+
+117
+00:08:27,218 --> 00:08:28,702
+bouton pour les traiter.
+
+118
+00:08:28,702 --> 00:08:32,908
+Le rôle de cet écran et l'effet de ce bouton ne sont pas documentés.
+
+119
+00:08:32,908 --> 00:08:33,526
+Consigne :
+
+120
+00:08:33,526 --> 00:08:37,237
+ne pas appuyer sur ce bouton sans procédure écrite de SAIEG.
+
+121
+00:08:37,837 --> 00:08:43,453
+Côté plateforme, eRiparto affiche le code d'erreur standard du protocole O C P P, dans le champ
+
+122
+00:08:43,453 --> 00:08:46,232
+dernier défaut signalé de la fiche de la borne.
+
+123
+00:08:46,232 --> 00:08:51,316
+Il s'agit de codes génériques, comme pas d'erreur, autre erreur ou température élevée.
+
+124
+00:08:51,916 --> 00:08:56,965
+Le code précis, de la famille A ou B, se lit sur l'écran de la borne ou dans ses logs.
+
+125
+00:08:56,965 --> 00:09:02,366
+Un essai est prévu pour vérifier si la borne transmet aussi ce code dans le champ réservé au
+
+126
+00:09:02,366 --> 00:09:04,362
+constructeur des messages O C P P.
+
+127
+00:09:04,362 --> 00:09:06,417
+Nous y reviendrons dans la série D.
+
+128
+00:09:07,017 --> 00:09:07,844
+Récapitulons.
+
+129
+00:09:07,844 --> 00:09:10,771
+Deux familles de codes s'affichent à l'écran :
+
+130
+00:09:10,771 --> 00:09:17,644
+la famille A, raisons d'échec ou d'arrêt, en hexadécimal, et la famille B, défauts d'équipement, en décimal.
+
+131
+00:09:17,644 --> 00:09:19,808
+Les pièges de lecture sont réels :
+
+132
+00:09:19,808 --> 00:09:24,389
+notez toujours le code, sa famille et sa base, et photographiez l'écran.
+
+133
+00:09:24,389 --> 00:09:26,935
+Plusieurs codes sont des arrêts normaux.
+
+134
+00:09:26,935 --> 00:09:30,180
+Les codes 1 C 0 à 1 C 9 sont des refus du véhicule.
+
+135
+00:09:30,180 --> 00:09:35,717
+Et eRiparto montre un code générique, le code précis se lisant sur l'écran de la borne.
+
+136
+00:09:36,317 --> 00:09:41,425
+Dans la prochaine vidéo, nous passerons en revue le référentiel complet des défauts d'équipement,
+
+137
+00:09:41,425 --> 00:09:42,110
+la famille B.
+

@@ -1,0 +1,428 @@
+1
+00:00:00,000 --> 00:00:05,484
+Cette vidéo poursuit le paramétrage de la borne avec les C C U, les cartes qui pilotent la
+
+2
+00:00:05,484 --> 00:00:08,714
+puissance, puis la configuration des trois pistolets.
+
+3
+00:00:08,714 --> 00:00:14,930
+Elle se termine par la collecte des logs, indispensable pour l'analyse des pannes par le constructeur.
+
+4
+00:00:15,530 --> 00:00:18,640
+Ces paramètres relèvent essentiellement des niveaux 2 et 3.
+
+5
+00:00:18,640 --> 00:00:24,121
+L'objectif, pour la plupart d'entre vous, est de savoir les lire et les comprendre, pas de les modifier.
+
+6
+00:00:24,721 --> 00:00:29,379
+Le paramétrage des C C U, appelé ccu param config, comporte quatre pages.
+
+7
+00:00:29,379 --> 00:00:32,313
+La page 1 décrit les modules et les pistolets.
+
+8
+00:00:32,313 --> 00:00:36,397
+La page 2 la matrice de relais, les contacteurs et les capteurs.
+
+9
+00:00:36,397 --> 00:00:41,309
+La page 3 les seuils de température et d'isolement, et les limites de sortie.
+
+10
+00:00:41,309 --> 00:00:44,691
+La page 4 les paramètres généraux et les protections.
+
+11
+00:00:45,291 --> 00:00:47,161
+La page 1 décrit les modules.
+
+12
+00:00:47,161 --> 00:00:49,096
+Module brand donne la marque :
+
+13
+00:00:49,096 --> 00:00:55,095
+la référence des modules installés, qui commence par T H, suggère la marque Tonghe, valeur 4.
+
+14
+00:00:55,095 --> 00:00:57,030
+C'est à vérifier sur la borne.
+
+15
+00:00:57,030 --> 00:00:59,675
+Module type définit le profil du module :
+
+16
+00:00:59,675 --> 00:01:02,578
+puissance, tensions et limitation de courant.
+
+17
+00:01:03,178 --> 00:01:09,103
+Module number donne le nombre de modules, et group module number le nombre de modules par pistolet.
+
+18
+00:01:09,103 --> 00:01:14,609
+Sur notre borne, on s'attend à 8 pour le groupe CCS2 et à 2 pour le groupe Chadémo, mais les
+
+19
+00:01:14,609 --> 00:01:17,841
+valeurs exactes pour chaque C C U restent à confirmer.
+
+20
+00:01:17,841 --> 00:01:23,646
+On trouve aussi les courants nominal et maximal du pistolet, et la tolérance de tension d'entrée,
+
+21
+00:01:23,646 --> 00:01:24,424
+15 pour cent.
+
+22
+00:01:25,024 --> 00:01:31,316
+La page 2 indique d'abord le nombre de C C U, 2 sur notre borne, et le type de shunt, qui doit
+
+23
+00:01:31,316 --> 00:01:36,671
+correspondre aux shunts réellement installés, de 300 ampères pour 75 millivolts.
+
+24
+00:01:36,671 --> 00:01:40,419
+La correspondance exacte de la valeur reste à confirmer.
+
+25
+00:01:41,019 --> 00:01:43,720
+Can port config règle la vitesse du bus canne.
+
+26
+00:01:43,720 --> 00:01:47,066
+Relay type décrit l'architecture de la matrice de relais.
+
+27
+00:01:47,066 --> 00:01:52,879
+On y indique aussi si le C C U est relié à une carte de puissance ou à un ampèremètre, et la source
+
+28
+00:01:52,879 --> 00:01:54,346
+de la mesure de courant :
+
+29
+00:01:54,346 --> 00:01:57,517
+les modules, le convertisseur embarqué ou le compteur.
+
+30
+00:01:58,117 --> 00:02:03,875
+La page 2 définit aussi comment le C C U lit le retour d'information de chaque organe :
+
+31
+00:02:03,875 --> 00:02:10,493
+le verrou électronique, la porte, les contacteurs alternatifs et continus, et le détecteur de fumée.
+
+32
+00:02:10,493 --> 00:02:12,479
+Trois valeurs sont possibles :
+
+33
+00:02:12,479 --> 00:02:15,590
+retour positif, retour négatif, ou sans retour.
+
+34
+00:02:16,190 --> 00:02:17,775
+Nous l'avons déjà signalé :
+
+35
+00:02:17,775 --> 00:02:21,063
+un organe réglé sans retour ne signale jamais de défaut.
+
+36
+00:02:21,063 --> 00:02:24,117
+Selon le manuel, le verrou est réglé ainsi en usine.
+
+37
+00:02:24,117 --> 00:02:29,753
+Le relevé de ces réglages sur les bornes de S D est une action importante, car il conditionne la
+
+38
+00:02:29,753 --> 00:02:31,515
+fiabilité des codes de défaut.
+
+39
+00:02:32,115 --> 00:02:34,659
+La page 3 contient les seuils de sécurité.
+
+40
+00:02:34,659 --> 00:02:40,111
+On y active la mesure de température des pistolets et la mesure de tension de la batterie.
+
+41
+00:02:40,111 --> 00:02:46,290
+On choisit le mode de contrôle d'isolement, et on règle les seuils de défaut et d'alarme d'isolement :
+
+42
+00:02:46,290 --> 00:02:48,532
+100 et 500, dans l'exemple du manuel.
+
+43
+00:02:49,132 --> 00:02:56,873
+Côté température du pistolet, la protection intervient à 110 degrés, avec des alarmes à 70 et 90 degrés.
+
+44
+00:02:56,873 --> 00:02:59,999
+Enfin, les limites de sortie de la borne :
+
+45
+00:02:59,999 --> 00:03:05,954
+1000 volts maximum, 150 volts minimum, 250 ampères maximum et 5 ampères minimum.
+
+46
+00:03:06,554 --> 00:03:08,695
+Ces seuils sont des valeurs de sécurité.
+
+47
+00:03:08,695 --> 00:03:10,943
+Ils ne se modifient jamais sur le terrain.
+
+48
+00:03:11,543 --> 00:03:14,827
+La page 4 rassemble les paramètres généraux :
+
+49
+00:03:14,827 --> 00:03:21,980
+courant nominal de sortie de 250 ampères, puissance maximale de 240 kilowatts pour le groupe CCS2,
+
+50
+00:03:21,980 --> 00:03:29,205
+configuration du contacteur de bus, du disjoncteur alternatif et de l'alimentation auxiliaire, type
+
+51
+00:03:29,205 --> 00:03:32,708
+de borne au standard européen, et type de B M S.
+
+52
+00:03:33,308 --> 00:03:37,080
+Le type de B M S à 0 correspond à la norme chinoise de 2015.
+
+53
+00:03:37,080 --> 00:03:38,023
+Rappelez-vous :
+
+54
+00:03:38,023 --> 00:03:44,057
+la carte de contrôle travaille en interne dans ce format, et c'est le convertisseur de protocole
+
+55
+00:03:44,057 --> 00:03:46,509
+qui traduit vers le CCS2 et le Chadémo.
+
+56
+00:03:46,509 --> 00:03:51,663
+Les valeurs exactes à appliquer pour le parc de S D restent à confirmer par SAIEG.
+
+57
+00:03:52,263 --> 00:03:58,892
+Le paramétrage des pistolets, appelé gun param config, comporte une page par pistolet.
+
+58
+00:03:58,892 --> 00:04:01,127
+Le pistolet 1 est le Type 2 :
+
+59
+00:04:01,127 --> 00:04:05,444
+pistolet alternatif triphasé, 22 kilowatts, adresse e 0.
+
+60
+00:04:05,444 --> 00:04:07,525
+Le pistolet 2 est le CCS2 :
+
+61
+00:04:07,525 --> 00:04:09,837
+pistolet continu, adresse f 8.
+
+62
+00:04:09,837 --> 00:04:12,149
+Le pistolet 3 est le Chadémo :
+
+63
+00:04:12,149 --> 00:04:14,462
+pistolet continu, adresse f 9.
+
+64
+00:04:15,062 --> 00:04:21,645
+Les trois partagent le même bus canne, le même port de compteur et la même version de protocole.
+
+65
+00:04:21,645 --> 00:04:23,977
+Chacun a une adresse de compteur :
+
+66
+00:04:23,977 --> 00:04:24,662
+1, 2 et 3.
+
+67
+00:04:24,662 --> 00:04:30,491
+Les adresses distinctes f 8 et f 9 confirment qu'il y a un C C U par sortie continue.
+
+68
+00:04:31,091 --> 00:04:33,955
+Le gun id est particulièrement important :
+
+69
+00:04:33,955 --> 00:04:37,773
+c'est le numéro du connecteur dans le protocole O C P P.
+
+70
+00:04:37,773 --> 00:04:45,000
+Le connecteur 1 est le Type 2, le 2 le CCS2, le 3 le Chadémo, et le connecteur 0 désigne la borne entière.
+
+71
+00:04:45,600 --> 00:04:50,773
+Dans eRiparto, les connecteurs doivent être déclarés avec exactement les mêmes numéros.
+
+72
+00:04:50,773 --> 00:04:57,016
+Les sessions y sont affichées sous la forme identifiant de la borne, barre oblique, numéro du connecteur.
+
+73
+00:04:57,016 --> 00:05:01,773
+Par exemple, une session terminant par barre oblique 3 a eu lieu sur le Chadémo.
+
+74
+00:05:02,373 --> 00:05:04,378
+Passons à la collecte des logs.
+
+75
+00:05:04,378 --> 00:05:10,005
+La chaîne matérielle part du convertisseur de protocole, qui dialogue avec le véhicule.
+
+76
+00:05:10,005 --> 00:05:16,990
+Il transmet ses informations par une liaison série au boîtier R Z, la Log collection box fixée sur la porte.
+
+77
+00:05:16,990 --> 00:05:21,518
+Le boîtier R Z les transmet par câble réseau au T C U, qui les stocke.
+
+78
+00:05:22,118 --> 00:05:26,362
+Le T C U peut conserver jusqu'à 20000 enregistrements de charge.
+
+79
+00:05:26,362 --> 00:05:33,658
+Pour que la chaîne fonctionne, le paramètre log collection doit être activé en page 5 du paramétrage du T C U.
+
+80
+00:05:34,258 --> 00:05:40,887
+Pour extraire les logs, on prépare une clé U S B contenant le fichier nommé sanway, fourni par SAIEG.
+
+81
+00:05:40,887 --> 00:05:45,613
+On l'insère dans le port U S B du T C U, situé sur la porte de la borne.
+
+82
+00:05:45,613 --> 00:05:49,026
+On attend la fin de la copie, puis on retire la clé.
+
+83
+00:05:49,626 --> 00:05:55,142
+Les logs sont ensuite transmis au niveau 3, accompagnés de la fiche d'intervention, des codes
+
+84
+00:05:55,142 --> 00:05:57,099
+relevés et des photos de l'écran.
+
+85
+00:05:57,099 --> 00:05:59,471
+L'accès au T C U se fait porte ouverte :
+
+86
+00:05:59,471 --> 00:06:01,606
+les règles de sécurité s'appliquent.
+
+87
+00:06:01,606 --> 00:06:07,478
+Les logs peuvent aussi être demandés à distance, par une commande du protocole O C P P réservée aux
+
+88
+00:06:07,478 --> 00:06:09,317
+administrateurs et au niveau 3.
+
+89
+00:06:09,917 --> 00:06:11,544
+Quelques limites à connaître.
+
+90
+00:06:11,544 --> 00:06:15,809
+Le schéma du constructeur ne précise pas quels codes figurent dans les logs.
+
+91
+00:06:15,809 --> 00:06:20,691
+Et la signification des voyants du T C U et du boîtier R Z n'est pas encore documentée.
+
+92
+00:06:21,291 --> 00:06:24,966
+La bonne pratique est donc de toujours associer trois éléments :
+
+93
+00:06:24,966 --> 00:06:30,363
+la photo de l'écran, l'heure exacte de l'événement, en tenant compte d'un éventuel décalage de
+
+94
+00:06:30,363 --> 00:06:31,684
+l'horloge, et les logs.
+
+95
+00:06:31,684 --> 00:06:36,163
+Avec ces trois éléments, le constructeur peut analyser un incident rapidement.
+
+96
+00:06:36,763 --> 00:06:42,851
+Enfin, la configuration de la borne doit être sauvegardée à la mise en service, puis une fois par an.
+
+97
+00:06:42,851 --> 00:06:48,759
+À défaut d'outil de sauvegarde documenté, on photographie chaque page de paramétrage et on archive
+
+98
+00:06:48,759 --> 00:06:51,110
+les photos avec le dossier de la borne.
+
+99
+00:06:51,110 --> 00:06:56,837
+En cas de remplacement d'une carte, la configuration pourra ainsi être restaurée à l'identique.
+
+100
+00:06:57,437 --> 00:06:58,253
+Récapitulons.
+
+101
+00:06:58,253 --> 00:07:04,094
+Le paramétrage des C C U décrit les modules, la matrice de relais, le retour d'information de
+
+102
+00:07:04,094 --> 00:07:09,244
+chaque organe, les seuils d'isolement et de température, et les limites de sortie.
+
+103
+00:07:09,244 --> 00:07:13,075
+Les seuils de sécurité ne se modifient jamais sur le terrain.
+
+104
+00:07:13,075 --> 00:07:19,042
+Les pistolets portent les numéros 1, 2 et 3, qui sont aussi les numéros de connecteurs O C P P.
+
+105
+00:07:19,042 --> 00:07:23,501
+Et les logs s'extraient avec une clé U S B contenant le fichier sanway.
+
+106
+00:07:24,101 --> 00:07:29,591
+Dans la prochaine vidéo, nous verrons comment la borne communique avec eRiparto, comment la
+
+107
+00:07:29,591 --> 00:07:32,727
+raccorder, et comment dépanner une borne hors ligne.
+

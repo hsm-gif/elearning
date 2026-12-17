@@ -1,0 +1,14 @@
+{
+  "name": "formation-eriparto",
+  "version": "1.0.0",
+  "description": "Plateforme de formation en ligne à la borne SAIEGADCE1 et à la plateforme eRiparto (SAIEG)",
+  "private": true,
+  "license": "UNLICENSED",
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "demo": "node --disable-warning=ExperimentalWarning scripts/demo.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  }
+}

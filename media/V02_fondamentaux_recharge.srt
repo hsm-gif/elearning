@@ -1,0 +1,480 @@
+1
+00:00:00,000 --> 00:00:04,223
+Dans cette vidéo, nous revenons aux bases de la recharge des véhicules électriques.
+
+2
+00:00:04,223 --> 00:00:09,261
+Ces notions valent pour toutes les bornes, et elles sont indispensables pour comprendre ce que fait
+
+3
+00:00:09,261 --> 00:00:13,688
+la SAIEGADCE1, pour répondre aux questions des clients et pour diagnostiquer une panne.
+
+4
+00:00:14,288 --> 00:00:20,106
+Nous verrons le vocabulaire de base, la différence essentielle entre charge en courant alternatif
+
+5
+00:00:20,106 --> 00:00:25,803
+et en courant continu, les quatre modes de charge, les trois connecteurs de la borne, le signal
+
+6
+00:00:25,803 --> 00:00:30,182
+pilote, la courbe de charge, et enfin comment estimer un temps de charge.
+
+7
+00:00:30,782 --> 00:00:32,758
+Commençons par le vocabulaire.
+
+8
+00:00:32,758 --> 00:00:39,015
+Un véhicule électrique peut être cent pour cent électrique, on parle alors de B E V, ou hybride
+
+9
+00:00:39,015 --> 00:00:41,254
+rechargeable, on parle de P H E V.
+
+10
+00:00:41,254 --> 00:00:47,512
+Sa batterie de traction, dite haute tension, fonctionne typiquement sous 400 ou sous 800 volts.
+
+11
+00:00:48,112 --> 00:00:51,514
+Le B M S est le calculateur de la batterie du véhicule.
+
+12
+00:00:51,514 --> 00:00:55,719
+C'est lui qui pilote la charge et qui impose ses limites à la borne.
+
+13
+00:00:55,719 --> 00:00:59,925
+Le S O C désigne le niveau de charge de la batterie, en pourcentage.
+
+14
+00:00:59,925 --> 00:01:03,080
+L'O B C est le chargeur embarqué dans le véhicule :
+
+15
+00:01:03,080 --> 00:01:05,306
+il ne sert qu'en charge alternative.
+
+16
+00:01:05,906 --> 00:01:12,836
+Côté infrastructure, la borne s'appelle en anglais E V S E, et le système central qui gère les
+
+17
+00:01:12,836 --> 00:01:14,900
+bornes s'appelle un C S M S.
+
+18
+00:01:14,900 --> 00:01:17,702
+Pour nous, le C S M S, c'est eRiparto.
+
+19
+00:01:18,302 --> 00:01:21,046
+Une batterie se charge toujours en courant continu.
+
+20
+00:01:21,046 --> 00:01:22,553
+La vraie question est donc :
+
+21
+00:01:22,553 --> 00:01:26,696
+où se fait la conversion du courant alternatif du réseau en courant continu ?
+
+22
+00:01:27,296 --> 00:01:33,162
+En charge alternative, sur le pistolet Type 2, la conversion se fait dans le véhicule, par son
+
+23
+00:01:33,162 --> 00:01:34,286
+chargeur embarqué.
+
+24
+00:01:34,286 --> 00:01:37,219
+C'est donc ce chargeur qui limite la puissance.
+
+25
+00:01:37,219 --> 00:01:43,086
+Beaucoup de véhicules ont un chargeur de 7,4 ou de 11 kilowatts, quelques-uns de 22 kilowatts.
+
+26
+00:01:43,686 --> 00:01:49,639
+En charge continue, sur les pistolets CCS2 et Chadémo, la conversion se fait dans la borne, grâce à
+
+27
+00:01:49,639 --> 00:01:51,143
+ses modules de puissance.
+
+28
+00:01:51,143 --> 00:01:56,375
+La puissance est alors limitée par le B M S du véhicule et par les limites de la borne.
+
+29
+00:01:56,375 --> 00:02:00,404
+C'est la recharge rapide, typique des axes routiers et des flottes.
+
+30
+00:02:01,004 --> 00:02:04,643
+Voici un point clé que tout formateur doit faire passer.
+
+31
+00:02:04,643 --> 00:02:10,946
+Un véhicule équipé d'un chargeur embarqué monophasé de 7,4 kilowatts ne chargera jamais à plus de
+
+32
+00:02:10,946 --> 00:02:15,299
+7,4 kilowatts sur le Type 2, même si la borne propose 22 kilowatts.
+
+33
+00:02:15,299 --> 00:02:16,793
+Ce n'est pas une panne.
+
+34
+00:02:17,394 --> 00:02:22,982
+La borne annonce une puissance maximale, mais c'est toujours le véhicule qui décide de la puissance
+
+35
+00:02:22,982 --> 00:02:24,111
+réellement absorbée.
+
+36
+00:02:24,111 --> 00:02:29,247
+Savoir l'expliquer au client évite une réclamation inutile et un déplacement de technicien.
+
+37
+00:02:29,847 --> 00:02:34,538
+La norme internationale 61851 partie 1 définit quatre modes de charge.
+
+38
+00:02:34,538 --> 00:02:39,833
+Le mode 1 correspond à une prise domestique sans aucun dispositif de contrôle :
+
+39
+00:02:39,833 --> 00:02:42,178
+il est déconseillé, voire interdit.
+
+40
+00:02:42,178 --> 00:02:48,679
+Le mode 2 utilise un câble avec un boîtier de contrôle intégré, branché sur une prise domestique.
+
+41
+00:02:49,279 --> 00:02:51,868
+Notre borne utilise les deux autres modes.
+
+42
+00:02:51,868 --> 00:02:57,047
+Le mode 3 correspond à une borne alternative dédiée avec un fil pilote de contrôle :
+
+43
+00:02:57,047 --> 00:02:58,773
+c'est notre pistolet Type 2.
+
+44
+00:02:58,773 --> 00:03:04,014
+Le mode 4 correspond à la charge en courant continu, avec le chargeur dans la borne :
+
+45
+00:03:04,014 --> 00:03:06,357
+ce sont nos pistolets CCS2 et Chadémo.
+
+46
+00:03:06,957 --> 00:03:10,274
+Les connecteurs sont définis par la norme 62196.
+
+47
+00:03:10,274 --> 00:03:12,348
+Le Type 2 possède 7 contacts :
+
+48
+00:03:12,348 --> 00:03:18,429
+les trois phases, le neutre, la terre, le fil pilote C P et le contact de proximité P P.
+
+49
+00:03:18,429 --> 00:03:25,893
+La communication avec le véhicule passe par un signal à modulation de largeur d'impulsion sur le fil pilote.
+
+50
+00:03:26,493 --> 00:03:34,324
+Le CCS Combo 2 reprend la partie haute du Type 2, réduite à la terre, au pilote et à la proximité,
+
+51
+00:03:34,324 --> 00:03:39,838
+et y ajoute deux grosses broches pour le plus et le moins du continu.
+
+52
+00:03:39,838 --> 00:03:47,510
+Le dialogue avec le véhicule se fait par courant porteur sur le fil pilote, selon les normes DIN
+
+53
+00:03:47,510 --> 00:03:49,028
+70121 et ISO 15118.
+
+54
+00:03:49,628 --> 00:03:55,832
+Le Chadémo, d'origine japonaise, possède deux contacts de puissance, des contacts de signalisation
+
+55
+00:03:55,832 --> 00:03:56,845
+et un bus canne.
+
+56
+00:03:56,845 --> 00:04:00,390
+C'est par ce bus que la borne dialogue avec le véhicule.
+
+57
+00:04:00,990 --> 00:04:06,809
+Le signal pilote est un signal carré de plus ou moins 12 volts, à 1000 hertz, mesuré côté borne.
+
+58
+00:04:06,809 --> 00:04:09,233
+Sa tension indique l'état de la liaison.
+
+59
+00:04:09,833 --> 00:04:13,397
+À plus 12 volts, état A, aucun véhicule n'est connecté.
+
+60
+00:04:13,397 --> 00:04:17,868
+À plus 9 volts, état B, un véhicule est connecté mais n'est pas prêt.
+
+61
+00:04:17,868 --> 00:04:22,533
+À plus 6 volts, état C, le véhicule est prêt et la charge est autorisée.
+
+62
+00:04:22,533 --> 00:04:26,680
+L'état D, à plus 3 volts, demande une ventilation et reste rare.
+
+63
+00:04:27,280 --> 00:04:33,094
+À zéro volt, état E, il y a un court-circuit du pilote ou la borne n'est pas alimentée :
+
+64
+00:04:33,094 --> 00:04:34,217
+c'est une erreur.
+
+65
+00:04:34,217 --> 00:04:38,511
+À moins 12 volts, état F, la borne est indisponible ou en défaut.
+
+66
+00:04:38,511 --> 00:04:45,647
+Un problème sur ce signal se traduit sur notre borne par le code de défaut 10, défaut du pilote de contrôle.
+
+67
+00:04:46,247 --> 00:04:52,420
+La largeur des impulsions du signal pilote, ce qu'on appelle le rapport cyclique, indique au
+
+68
+00:04:52,420 --> 00:04:55,038
+véhicule le courant qu'il peut prendre.
+
+69
+00:04:55,038 --> 00:05:01,413
+Entre 10 et 85 pour cent, le courant en ampères est égal au rapport cyclique multiplié par 0,6.
+
+70
+00:05:01,413 --> 00:05:08,526
+Par exemple, un rapport cyclique de 53,3 pour cent annonce 32 ampères, la valeur de notre pistolet Type 2.
+
+71
+00:05:09,126 --> 00:05:13,421
+Un rapport cyclique de 5 pour cent a une signification particulière :
+
+72
+00:05:13,421 --> 00:05:16,782
+il annonce qu'une communication numérique est requise.
+
+73
+00:05:16,782 --> 00:05:18,774
+C'est ce qui est utilisé en CCS.
+
+74
+00:05:19,374 --> 00:05:26,946
+Le contact de proximité, enfin, permet de connaître le calibre du câble grâce à une résistance :
+
+75
+00:05:26,946 --> 00:05:35,465
+1,5 kiloohm pour 13 ampères, 680 ohms pour 20 ampères, 220 ohms pour 32 ampères et 100 ohms pour 63 ampères.
+
+76
+00:05:36,065 --> 00:05:39,518
+En courant continu, la charge se déroule en deux phases.
+
+77
+00:05:39,518 --> 00:05:43,525
+D'abord une phase à courant constant, où la puissance est élevée.
+
+78
+00:05:43,525 --> 00:05:49,627
+Ensuite, quand la batterie se remplit, une phase à tension constante, où le courant diminue et donc
+
+79
+00:05:49,627 --> 00:05:50,799
+la puissance chute.
+
+80
+00:05:51,399 --> 00:05:56,794
+En pratique, la puissance baisse nettement au-delà d'environ 80 pour cent de niveau de charge.
+
+81
+00:05:56,794 --> 00:06:01,099
+C'est un comportement normal, voulu par le B M S pour protéger la batterie.
+
+82
+00:06:01,099 --> 00:06:06,782
+C'est d'ailleurs pourquoi on conseille souvent de s'arrêter vers 80 pour cent sur une borne rapide.
+
+83
+00:06:07,382 --> 00:06:13,538
+La puissance en courant continu est égale à la tension de la batterie multipliée par le courant.
+
+84
+00:06:13,538 --> 00:06:16,040
+Or le courant est limité par la borne :
+
+85
+00:06:16,040 --> 00:06:19,503
+250 ampères sur le CCS2 et 125 ampères sur le Chadémo.
+
+86
+00:06:20,103 --> 00:06:26,700
+Avec une batterie de 400 volts, on obtient donc au maximum environ 100 kilowatts sur le CCS2, et
+
+87
+00:06:26,700 --> 00:06:29,174
+environ 50 kilowatts sur le Chadémo.
+
+88
+00:06:29,174 --> 00:06:34,053
+Avec une batterie de 800 volts, on peut monter à environ 200 kilowatts.
+
+89
+00:06:34,053 --> 00:06:39,619
+Pour atteindre les 240 kilowatts, il faudrait environ 960 volts sous 250 ampères.
+
+90
+00:06:40,219 --> 00:06:40,981
+Conclusion :
+
+91
+00:06:40,981 --> 00:06:45,490
+la plupart des véhicules de 400 volts ne dépasseront pas 100 kilowatts.
+
+92
+00:06:45,490 --> 00:06:51,841
+Expliquez aux usagers et aux agents qu'une puissance inférieure à 240 kilowatts n'est pas un défaut.
+
+93
+00:06:52,441 --> 00:06:55,196
+D'autres facteurs peuvent réduire la puissance.
+
+94
+00:06:55,196 --> 00:06:59,709
+Une batterie froide, ou au contraire trop chaude, accepte moins de puissance.
+
+95
+00:06:59,709 --> 00:07:02,171
+Le B M S peut imposer ses propres limites.
+
+96
+00:07:02,171 --> 00:07:08,033
+Un pistolet qui chauffe déclenche une réduction automatique de puissance, qu'on appelle le dérating.
+
+97
+00:07:08,633 --> 00:07:14,774
+Côté borne, un module de puissance en défaut peut être isolé, ce qui réduit la puissance disponible.
+
+98
+00:07:14,774 --> 00:07:17,661
+Nous verrons ces codes 20 à 30 dans la série C.
+
+99
+00:07:17,661 --> 00:07:23,188
+Enfin, la plateforme peut limiter la puissance à distance, grâce à la fonction de pilotage
+
+100
+00:07:23,188 --> 00:07:26,013
+intelligent de la charge du protocole O C P P.
+
+101
+00:07:26,613 --> 00:07:32,481
+Pour estimer un temps de charge, divisez l'énergie à recharger par la puissance moyenne, puis
+
+102
+00:07:32,481 --> 00:07:35,321
+ajoutez environ 10 pour cent pour les pertes.
+
+103
+00:07:35,921 --> 00:07:37,213
+Prenons un exemple.
+
+104
+00:07:37,213 --> 00:07:42,246
+Une batterie de 60 kilowattheures, que l'on recharge de 10 à 80 pour cent.
+
+105
+00:07:42,246 --> 00:07:46,599
+Il faut lui apporter 70 pour cent de 60, soit 42 kilowattheures.
+
+106
+00:07:46,599 --> 00:07:52,789
+En courant continu, avec une puissance moyenne de 80 kilowatts, il faut environ 32 minutes.
+
+107
+00:07:52,789 --> 00:07:57,074
+En courant alternatif à 11 kilowatts, il faut environ 4 heures.
+
+108
+00:07:57,674 --> 00:08:01,990
+Ce calcul simple vous permettra de répondre à la question la plus fréquente des clients :
+
+109
+00:08:01,990 --> 00:08:03,688
+combien de temps vais-je attendre ?
+
+110
+00:08:04,288 --> 00:08:05,286
+Récapitulons.
+
+111
+00:08:05,286 --> 00:08:10,125
+En charge alternative, la conversion se fait dans le véhicule ;
+
+112
+00:08:10,125 --> 00:08:12,736
+en charge continue, dans la borne.
+
+113
+00:08:12,736 --> 00:08:17,651
+Le Type 2 fonctionne en mode 3, le CCS2 et le Chadémo en mode 4.
+
+114
+00:08:18,251 --> 00:08:23,846
+Le signal pilote passe de 12 à 9 puis à 6 volts quand le véhicule est connecté puis prêt.
+
+115
+00:08:23,846 --> 00:08:27,996
+La puissance continue est le produit de la tension et du courant :
+
+116
+00:08:27,996 --> 00:08:32,082
+un véhicule de 400 volts plafonne vers 100 kilowatts sur le CCS2.
+
+117
+00:08:32,082 --> 00:08:35,791
+La baisse de puissance au-delà de 80 pour cent est normale.
+
+118
+00:08:35,791 --> 00:08:40,821
+Et le temps de charge se calcule en divisant l'énergie par la puissance moyenne.
+
+119
+00:08:41,421 --> 00:08:44,791
+Dans la prochaine vidéo, nous passerons à la pratique :
+
+120
+00:08:44,791 --> 00:08:49,815
+comment un client utilise la borne SAIEGADCE1, de l'arrivée à la fin de la charge.
+

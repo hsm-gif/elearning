@@ -1,0 +1,456 @@
+1
+00:00:00,000 --> 00:00:04,617
+La mise en service est le moment où une borne installée devient une borne exploitable.
+
+2
+00:00:04,617 --> 00:00:09,932
+C'est aussi l'épreuve pratique de l'évaluation des administrateurs, réalisée en binôme le troisième
+
+3
+00:00:09,932 --> 00:00:12,294
+jour, et une référence pour les techniciens.
+
+4
+00:00:12,894 --> 00:00:18,223
+Cette vidéo déroule la check-list complète, en huit phases, de A à H :
+
+5
+00:00:18,223 --> 00:00:25,607
+génie civil, raccordement, vérifications hors tension, mise sous tension, configuration du T C U,
+
+6
+00:00:25,607 --> 00:00:30,402
+raccordement à eRiparto, essais fonctionnels, et procès-verbal.
+
+7
+00:00:31,002 --> 00:00:32,791
+Voici les huit phases.
+
+8
+00:00:32,791 --> 00:00:34,255
+A, le génie civil.
+
+9
+00:00:34,255 --> 00:00:36,694
+B, le raccordement électrique.
+
+10
+00:00:36,694 --> 00:00:39,459
+C, les vérifications hors tension.
+
+11
+00:00:39,459 --> 00:00:41,411
+D, la mise sous tension.
+
+12
+00:00:41,411 --> 00:00:43,769
+E, la configuration du T C U.
+
+13
+00:00:43,769 --> 00:00:46,208
+F, le raccordement à eRiparto.
+
+14
+00:00:46,208 --> 00:00:48,404
+G, les essais fonctionnels.
+
+15
+00:00:48,404 --> 00:00:51,575
+H, le procès-verbal de mise en service.
+
+16
+00:00:52,175 --> 00:00:55,606
+Chaque phase doit être validée avant de passer à la suivante.
+
+17
+00:00:55,606 --> 00:01:01,231
+Une phase non conforme se traite immédiatement, ou fait l'objet d'une réserve dans le procès-verbal.
+
+18
+00:01:01,831 --> 00:01:03,259
+Phase A, le génie civil.
+
+19
+00:01:03,259 --> 00:01:09,031
+On vérifie que le socle est conforme, que l'inclinaison de la borne est inférieure à 5 degrés, et
+
+20
+00:01:09,031 --> 00:01:11,292
+que les quatre ancrages sont en place.
+
+21
+00:01:11,292 --> 00:01:16,886
+Le passage de câble central, de 80 millimètres, doit être obturé au béton ignifuge une fois le
+
+22
+00:01:16,886 --> 00:01:17,898
+câblage terminé :
+
+23
+00:01:17,898 --> 00:01:22,241
+c'est une protection contre la propagation du feu et contre les rongeurs.
+
+24
+00:01:22,841 --> 00:01:28,082
+On vérifie aussi les dégagements autour de la borne, nécessaires à la ventilation par air pulsé.
+
+25
+00:01:28,082 --> 00:01:31,139
+Les valeurs minimales restent à obtenir du constructeur.
+
+26
+00:01:31,139 --> 00:01:36,762
+Enfin, on s'assure que la borne est protégée contre les chocs des véhicules et que le site est éclairé.
+
+27
+00:01:37,362 --> 00:01:39,463
+Phase B, le raccordement électrique.
+
+28
+00:01:39,463 --> 00:01:45,182
+Les sections des câbles doivent être conformes au calcul de l'installateur, qui tient compte de la
+
+29
+00:01:45,182 --> 00:01:48,217
+longueur, du mode de pose et de la chute de tension.
+
+30
+00:01:48,217 --> 00:01:53,761
+La fiche technique donne une référence de trois fois 300 millimètres carrés pour les phases, et
+
+31
+00:01:53,761 --> 00:01:56,154
+deux fois 150 pour le neutre et la terre.
+
+32
+00:01:56,154 --> 00:02:01,348
+L'interprétation exacte, un conducteur par phase ou trois en parallèle, reste à préciser.
+
+33
+00:02:01,948 --> 00:02:05,757
+Les connexions sont serrées au couple indiqué par le constructeur.
+
+34
+00:02:05,757 --> 00:02:10,144
+On vérifie que la terre est raccordée et que l'ordre des phases est correct.
+
+35
+00:02:10,144 --> 00:02:10,779
+Et rappel :
+
+36
+00:02:10,779 --> 00:02:14,069
+Q F 1 est conçu pour être alimenté par le bas uniquement.
+
+37
+00:02:14,669 --> 00:02:16,930
+Phase C, les vérifications hors tension.
+
+38
+00:02:16,930 --> 00:02:22,865
+On mesure la continuité du conducteur de protection, la résistance d'isolement et la résistance de terre.
+
+39
+00:02:22,865 --> 00:02:28,404
+Pour l'isolement, on applique les précautions du constructeur avant tout essai au mégohmmètre, car
+
+40
+00:02:28,404 --> 00:02:31,852
+l'électronique peut être endommagée par un essai mal conduit.
+
+41
+00:02:32,452 --> 00:02:36,657
+On vérifie enfin qu'aucun corps étranger ne traîne dans l'armoire :
+
+42
+00:02:36,657 --> 00:02:39,168
+outil oublié, chute de câble, emballage.
+
+43
+00:02:39,168 --> 00:02:44,189
+Un simple morceau de fil peut provoquer un court-circuit à la mise sous tension.
+
+44
+00:02:44,789 --> 00:02:46,724
+Phase D, la mise sous tension.
+
+45
+00:02:46,724 --> 00:02:52,851
+On mesure d'abord la tension du réseau, qui doit être de 400 volts, plus ou moins 10 pour cent.
+
+46
+00:02:52,851 --> 00:02:56,978
+Puis on enclenche les protections dans l'ordre du constructeur :
+
+47
+00:02:56,978 --> 00:03:03,299
+Q F 4 pour la commande, Q F 5 pour le parafoudre, Q F 1 pour les modules, puis Q F 3 et Q F 2 pour
+
+48
+00:03:03,299 --> 00:03:04,782
+la branche alternative.
+
+49
+00:03:05,382 --> 00:03:08,284
+L'écran doit démarrer et le voyant vert s'allumer.
+
+50
+00:03:08,284 --> 00:03:14,380
+On contrôle les témoins du parafoudre, qui doivent être verts, et les voyants des alimentations 12 volts.
+
+51
+00:03:14,980 --> 00:03:17,312
+Phase E, la configuration du T C U.
+
+52
+00:03:17,312 --> 00:03:20,711
+On accède au mode administrateur par le logo SAIEG.
+
+53
+00:03:20,711 --> 00:03:21,844
+Première action :
+
+54
+00:03:21,844 --> 00:03:24,177
+changer le mot de passe par défaut.
+
+55
+00:03:24,177 --> 00:03:25,310
+Deuxième action :
+
+56
+00:03:25,310 --> 00:03:27,042
+régler la date et l'heure.
+
+57
+00:03:27,642 --> 00:03:30,696
+Puis on renseigne les paramètres essentiels :
+
+58
+00:03:30,696 --> 00:03:37,346
+numéro de borne, nombre de pistolets, protocole du compteur, type de carte, qui reste à confirmer,
+
+59
+00:03:37,346 --> 00:03:40,535
+symbole monétaire à 6 et décalage horaire à 60.
+
+60
+00:03:40,535 --> 00:03:46,235
+On configure le réseau, Ethernet ou 4 G, et la langue de l'écran, français ou arabe.
+
+61
+00:03:46,235 --> 00:03:52,546
+Enfin, on sauvegarde la configuration, au minimum en photographiant les pages de paramétrage.
+
+62
+00:03:53,146 --> 00:03:58,779
+Phase F, le raccordement à eRiparto, selon la procédure détaillée dans la vidéo précédente.
+
+63
+00:03:58,779 --> 00:04:03,856
+La borne paramétrée et redémarrée apparaît dans le panneau des bornes à approuver.
+
+64
+00:04:03,856 --> 00:04:09,799
+On complète sa fiche, on l'approuve, puis on vérifie le Boot Notification accepté, les Heartbeat
+
+65
+00:04:09,799 --> 00:04:12,709
+réguliers et les trois connecteurs disponibles.
+
+66
+00:04:13,309 --> 00:04:15,868
+Quelques points de vigilance sur la fiche :
+
+67
+00:04:15,868 --> 00:04:20,214
+choisir le pays Algérie, car la valeur proposée par défaut est l'Italie ;
+
+68
+00:04:20,214 --> 00:04:25,989
+saisir des coordonnées G P S réelles, jamais zéro et zéro, sinon la borne apparaît en plein océan
+
+69
+00:04:25,989 --> 00:04:27,775
+sur la carte des conducteurs ;
+
+70
+00:04:27,775 --> 00:04:30,989
+renseigner la Région et la Direction de Distribution ;
+
+71
+00:04:30,989 --> 00:04:36,526
+déclarer le Type 2 en courant alternatif triphasé, sinon il sera facturé au tarif monophasé ;
+
+72
+00:04:36,526 --> 00:04:42,241
+et saisir uniquement des numéros de téléphone de service, car ils sont affichés aux conducteurs.
+
+73
+00:04:42,841 --> 00:04:44,901
+Phase G, les essais fonctionnels.
+
+74
+00:04:44,901 --> 00:04:48,961
+On commence par une charge de test depuis le mode administrateur.
+
+75
+00:04:48,961 --> 00:04:50,709
+On teste l'arrêt d'urgence :
+
+76
+00:04:50,709 --> 00:04:53,020
+borne au repos, on attend le code 0 ;
+
+77
+00:04:53,020 --> 00:04:56,954
+pendant une session de test, la raison d'arrêt hexadécimale 88.
+
+78
+00:04:56,954 --> 00:05:01,450
+Profitez-en pour noter ce que reçoit eRiparto dans son journal O C P P :
+
+79
+00:05:01,450 --> 00:05:05,759
+c'est l'essai qui permettra de savoir si le code précis est transmis.
+
+80
+00:05:06,359 --> 00:05:08,370
+On teste le contact de porte :
+
+81
+00:05:08,370 --> 00:05:13,063
+son ouverture doit provoquer le code 32 ou 44 et l'arrêt de la charge.
+
+82
+00:05:13,063 --> 00:05:15,142
+On teste le lecteur de cartes :
+
+83
+00:05:15,142 --> 00:05:20,639
+une carte acceptée doit permettre de charger, une carte bloquée doit être refusée.
+
+84
+00:05:21,239 --> 00:05:25,122
+On teste les différentiels avec leurs boutons de test.
+
+85
+00:05:25,122 --> 00:05:31,379
+Puis, si un véhicule est disponible, on réalise une charge réelle sur chaque pistolet :
+
+86
+00:05:31,379 --> 00:05:33,105
+Type 2, CCS2 et Chadémo.
+
+87
+00:05:33,705 --> 00:05:35,898
+On vérifie la cohérence de l'énergie :
+
+88
+00:05:35,898 --> 00:05:41,844
+la différence d'index des compteurs de la borne doit correspondre à l'énergie enregistrée par eRiparto.
+
+89
+00:05:41,844 --> 00:05:47,328
+On s'assure que la session apparaît dans la liste des sessions, et que l'e-mail récapitulatif a
+
+90
+00:05:47,328 --> 00:05:50,272
+bien été reçu par le titulaire de la carte de test.
+
+91
+00:05:50,872 --> 00:05:53,645
+Phase H, le procès-verbal de mise en service.
+
+92
+00:05:53,645 --> 00:05:59,931
+Il identifie la borne, par son numéro et son numéro de série, le site et la Direction de Distribution.
+
+93
+00:05:59,931 --> 00:06:05,847
+Il consigne les mesures relevées, les paramètres essentiels et la version du logiciel, ainsi que
+
+94
+00:06:05,847 --> 00:06:07,881
+les résultats de tous les essais.
+
+95
+00:06:08,481 --> 00:06:11,428
+Il relève les index initiaux des compteurs :
+
+96
+00:06:11,428 --> 00:06:16,385
+l'index E P du compteur alternatif, et les deux voies du compteur continu.
+
+97
+00:06:16,385 --> 00:06:19,065
+Il relève aussi les numéros des scellés.
+
+98
+00:06:19,065 --> 00:06:23,285
+Ces données sont la référence en cas de litige sur le comptage.
+
+99
+00:06:23,285 --> 00:06:28,578
+Enfin, il liste les réserves éventuelles, et il est signé par SAIEG et par S D.
+
+100
+00:06:29,178 --> 00:06:35,144
+Pour les administrateurs, la mise en service d'une borne de test, en binôme, constitue l'épreuve
+
+101
+00:06:35,144 --> 00:06:36,822
+pratique du troisième jour.
+
+102
+00:06:36,822 --> 00:06:42,291
+Le binôme est évalué sur le respect de l'ordre des phases, la sécurité, l'exactitude des
+
+103
+00:06:42,291 --> 00:06:49,065
+paramètres, la réussite du raccordement à eRiparto, l'exhaustivité des essais et la qualité du procès-verbal.
+
+104
+00:06:49,665 --> 00:06:51,901
+Les erreurs les plus classiques sont :
+
+105
+00:06:51,901 --> 00:06:57,550
+conserver le mot de passe par défaut, oublier de régler l'heure, laisser des coordonnées à zéro,
+
+106
+00:06:57,550 --> 00:07:02,611
+déclarer le Type 2 en monophasé, ou avoir un nom logique différent du numéro de borne.
+
+107
+00:07:03,211 --> 00:07:04,119
+Récapitulons.
+
+108
+00:07:04,119 --> 00:07:07,332
+La mise en service suit huit phases, de A à H.
+
+109
+00:07:07,332 --> 00:07:12,640
+On enclenche les protections dans l'ordre Q F 4, Q F 5, Q F 1, Q F 3, Q F 2.
+
+110
+00:07:12,640 --> 00:07:19,904
+Dans le T C U, on change le mot de passe, on règle l'heure, le symbole monétaire et le décalage horaire.
+
+111
+00:07:19,904 --> 00:07:23,117
+Dans eRiparto, on soigne la fiche de la borne.
+
+112
+00:07:23,117 --> 00:07:29,194
+Et le procès-verbal relève les index initiaux des compteurs et les numéros des scellés.
+
+113
+00:07:29,794 --> 00:07:32,007
+Cette vidéo termine la série D.
+
+114
+00:07:32,007 --> 00:07:36,435
+La série E est entièrement consacrée à la plateforme eRiparto.
+
