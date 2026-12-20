@@ -456,7 +456,7 @@ route('GET', '/api/moi', (req) => {
   if (u.role === 'apprenant') {
     const p = CONTENT.pById.get(u.parcours);
     out.parcours = p;
-    out.videos = Object.fromEntries(Object.entries(CONTENT.videos).map(([k, v]) => [k, { ...v, disponible: fs.existsSync(path.join(CONFIG.mediaDir, v.fichier + '.mp4')), webm: fs.existsSync(path.join(CONFIG.mediaDir, v.fichier + '.webm')) }]));
+    out.videos = Object.fromEntries(Object.entries(CONTENT.videos).map(([k, v]) => [k, { ...v, disponible: fs.existsSync(path.join(CONFIG.mediaDir, v.fichier + '.mp4')), webm: fs.existsSync(path.join(CONFIG.mediaDir, v.fichier + '.webm')), jeton: mediaToken(u.id, v.fichier) }]));
     out.progression = getProgress(u.id);
     out.resume = learnerSummary(u);
     out.satisfactionItems = CONTENT.satisfaction;
@@ -855,13 +855,29 @@ route('POST', '/xapi/statements', async (req, _p, res) => {
 route('GET', '/xapi/about', () => ({ version: ['1.0.3'] }));
 
 // ---------------------------------------------------------------- vidéos et sous-titres
+// Jeton signé dans l'adresse des vidéos : certains lecteurs (iPhone/iPad, Firefox selon les réglages)
+// chargent les vidéos sans envoyer le cookie de session. Le jeton suffit alors à prouver l'accès.
+const MEDIA_SECRET = process.env.MEDIA_SECRET || crypto.randomBytes(32).toString('hex');
+const MEDIA_TTL_S = 12 * 3600;
+function mediaToken(userId, fichier) {
+  const exp = Math.floor(Date.now() / 1000) + MEDIA_TTL_S;
+  const sig = crypto.createHmac('sha256', MEDIA_SECRET).update(`${userId}.${exp}.${fichier}`).digest('base64url');
+  return `${userId}.${exp}.${sig}`;
+}
+function checkMediaToken(token, fichier) {
+  const m = /^(\d+)\.(\d+)\.([A-Za-z0-9_-]{43})$/.exec(token || '');
+  if (!m || Number(m[2]) < Date.now() / 1000) return false;
+  const good = crypto.createHmac('sha256', MEDIA_SECRET).update(`${m[1]}.${m[2]}.${fichier}`).digest();
+  const given = Buffer.from(m[3], 'base64url');
+  return given.length === good.length && crypto.timingSafeEqual(given, good) && !!q('SELECT 1 FROM users WHERE id=?').get(Number(m[1]));
+}
 function srtToVtt(srt) {
   return 'WEBVTT\n\n' + srt.replace(/\r/g, '').replace(/^\uFEFF/, '').replace(/(\d{2}:\d{2}:\d{2}),(\d{3})/g, '$1.$2').trim() + '\n';
 }
-function serveMedia(req, res, name) {
-  requireUser(req);
+function serveMedia(req, res, name, token) {
   const m = /^([A-Za-z0-9_-]+)\.(mp4|webm|vtt)$/.exec(name);
   if (!m) throw new HttpError(404, 'Introuvable');
+  if (!checkMediaToken(token, m[1])) requireUser(req);
   const known = Object.values(CONTENT.videos).some((v) => v.fichier === m[1]);
   if (!known) throw new HttpError(404, 'Introuvable');
   if (m[2] === 'vtt') {
@@ -920,7 +936,7 @@ const server = http.createServer(async (req, res) => {
       // protection CSRF : en plus du cookie SameSite=Strict, chaque écriture doit porter l'en-tête X-Requested-With
       if (req.headers['x-requested-with'] !== 'formation-eriparto' && !pathname.startsWith('/xapi/')) throw new HttpError(403, 'Requête refusée');
     }
-    if (pathname.startsWith('/media/') && (req.method === 'GET' || req.method === 'HEAD')) return serveMedia(req, res, pathname.slice(7));
+    if (pathname.startsWith('/media/') && (req.method === 'GET' || req.method === 'HEAD')) return serveMedia(req, res, pathname.slice(7), url.searchParams.get('t'));
     if (pathname.startsWith('/api/') || pathname.startsWith('/xapi/')) {
       for (const r of routes) {
         if (r.method !== req.method) continue;

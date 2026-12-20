@@ -263,16 +263,16 @@ async function viewSequence(id) {
     vInfo.textContent = `${current} · ${v.titre} · ${fmtMin(v.duree)} · vidéo sous-titrée. Elle est comptée comme vue à 90 %.`;
     if (!v.disponible) { playerBox.replaceChildren(el('div', { class: 'video-missing' }, el('div', {}, el('p', {}, el('strong', {}, 'Vidéo non installée sur ce serveur.')), el('p', { class: 'small' }, 'L’administrateur de la plateforme doit copier les vidéos dans le dossier media (voir le guide d’installation).')))); tracker = null; return; }
     const video = el('video', { controls: true, preload: 'metadata', playsinline: true, 'aria-label': v.titre },
-      v.webm ? el('source', { src: `/media/${v.fichier}.webm`, type: 'video/webm; codecs="vp9, opus"' }) : null,
-      el('source', { src: `/media/${v.fichier}.mp4`, type: 'video/mp4' }),
-      el('track', { kind: 'captions', src: `/media/${v.fichier}.vtt`, srclang: 'fr', label: 'Français', default: true }));
+      el('source', { src: `/media/${v.fichier}.mp4?t=${v.jeton}`, type: 'video/mp4; codecs="avc1.640028, mp4a.40.2"' }),
+      v.webm ? el('source', { src: `/media/${v.fichier}.webm?t=${v.jeton}`, type: 'video/webm; codecs="vp9, opus"' }) : null,
+      el('track', { kind: 'captions', src: `/media/${v.fichier}.vtt?t=${v.jeton}`, srclang: 'fr', label: 'Français', default: true }));
     playerBox.replaceChildren(el('div', { class: 'video-wrap' }, video));
     // si la vidéo ne se charge pas, on cherche pourquoi et on l'affiche clairement
     let diagnosed = false;
     const diagnose = async () => {
       if (diagnosed || video.readyState > 0) return;
       diagnosed = true;
-      const url = `/media/${v.fichier}.mp4`;
+      const url = `/media/${v.fichier}.mp4?t=${v.jeton}`;
       let cause = '', detail = '';
       try {
         const r = await fetch(url, { credentials: 'same-origin', headers: { Range: 'bytes=0-11' }, cache: 'no-store' });
