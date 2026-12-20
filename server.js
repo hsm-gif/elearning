@@ -920,7 +920,7 @@ function serveStatic(req, res, pathname) {
     const ext = path.extname(file);
     const etag = `"${st.size.toString(16)}-${st.mtimeMs.toString(16)}"`;
     if (req.headers['if-none-match'] === etag) { res.writeHead(304, SECURITY_HEADERS); return res.end(); }
-    const cache = ext === '.html' || rel === '/sw.js' ? 'no-cache' : 'public, max-age=3600';
+    const cache = ['.html', '.js', '.css', '.webmanifest'].includes(ext) ? 'no-cache' : 'public, max-age=3600';
     res.writeHead(200, { ...SECURITY_HEADERS, 'Content-Type': MIME[ext] || 'application/octet-stream', 'Content-Length': st.size, 'Cache-Control': cache, ETag: etag });
     if (req.method === 'HEAD') return res.end();
     fs.createReadStream(file).pipe(res);
