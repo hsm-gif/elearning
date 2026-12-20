@@ -267,12 +267,36 @@ async function viewSequence(id) {
       el('source', { src: `/media/${v.fichier}.mp4`, type: 'video/mp4' }),
       el('track', { kind: 'captions', src: `/media/${v.fichier}.vtt`, srclang: 'fr', label: 'Français', default: true }));
     playerBox.replaceChildren(el('div', { class: 'video-wrap' }, video));
-    video.querySelector('source:last-of-type').addEventListener('error', () => {
+    // si la vidéo ne se charge pas, on cherche pourquoi et on l'affiche clairement
+    let diagnosed = false;
+    const diagnose = async () => {
+      if (diagnosed || video.readyState > 0) return;
+      diagnosed = true;
+      const url = `/media/${v.fichier}.mp4`;
+      let cause = '', detail = '';
+      try {
+        const r = await fetch(url, { credentials: 'same-origin', headers: { Range: 'bytes=0-11' }, cache: 'no-store' });
+        const type = r.headers.get('content-type') || '?';
+        const head = new Uint8Array(await r.arrayBuffer()).slice(0, 12);
+        const sig = String.fromCharCode(...head.slice(4, 8));
+        detail = `HTTP ${r.status} · ${type} · ${sig === 'ftyp' ? 'fichier vidéo reçu' : 'pas un fichier vidéo'}`;
+        if (r.status === 401) cause = 'Votre session a expiré (le serveur a redémarré). Déconnectez-vous puis reconnectez-vous.';
+        else if (r.status === 404) cause = 'La vidéo est absente du serveur. Prévenez l’administrateur de la plateforme.';
+        else if (sig !== 'ftyp') cause = 'Le réseau de votre poste (pare-feu ou proxy de l’entreprise) bloque ou remplace les fichiers vidéo. Essayez depuis un autre réseau (par exemple le partage de connexion d’un téléphone) ou demandez au service informatique d’autoriser formation-eriparto.onrender.com.';
+        else cause = 'Le serveur envoie bien la vidéo, mais votre navigateur ne sait pas la lire. Mettez le navigateur à jour ou essayez Chrome.';
+      } catch (e) {
+        cause = 'La vidéo n’a pas pu être téléchargée : le réseau de votre poste bloque probablement les fichiers vidéo. Essayez depuis un autre réseau.';
+        detail = String(e && e.message || e);
+      }
       playerBox.replaceChildren(el('div', { class: 'video-missing' }, el('div', {},
-        el('p', {}, el('strong', {}, 'Votre navigateur n’a pas pu lire cette vidéo.')),
-        el('p', { class: 'small' }, 'Rechargez la page (Ctrl+F5) ou essayez un autre navigateur. Vous pouvez aussi ',
-          el('a', { href: `/media/${v.fichier}.mp4`, download: '' }, 'télécharger la vidéo'), '.'))));
-    });
+        el('p', {}, el('strong', {}, 'Cette vidéo ne peut pas être lue sur ce poste.')),
+        el('p', {}, cause),
+        el('p', { class: 'small' }, 'Vous pouvez aussi ', el('a', { href: url, download: '' }, 'télécharger la vidéo'), '. Diagnostic : ', detail))));
+      tracker = null;
+    };
+    video.querySelector('source:last-of-type').addEventListener('error', diagnose);
+    video.addEventListener('error', diagnose);
+    setTimeout(() => { if (video.isConnected && video.readyState === 0) diagnose(); }, 20000);
     tracker = trackVideo(video, s.id, current, v.duree, state.me.progression[`video:${s.id}:${current}`]);
     tracker.onComplete = () => { state.me.progression[`video:${s.id}:${current}`] = { status: 'termine' }; drawTabs(); updateDone(); say('Vidéo terminée'); };
   }
