@@ -263,9 +263,16 @@ async function viewSequence(id) {
     vInfo.textContent = `${current} · ${v.titre} · ${fmtMin(v.duree)} · vidéo sous-titrée. Elle est comptée comme vue à 90 %.`;
     if (!v.disponible) { playerBox.replaceChildren(el('div', { class: 'video-missing' }, el('div', {}, el('p', {}, el('strong', {}, 'Vidéo non installée sur ce serveur.')), el('p', { class: 'small' }, 'L’administrateur de la plateforme doit copier les vidéos dans le dossier media (voir le guide d’installation).')))); tracker = null; return; }
     const video = el('video', { controls: true, preload: 'metadata', playsinline: true, 'aria-label': v.titre },
+      v.webm ? el('source', { src: `/media/${v.fichier}.webm`, type: 'video/webm; codecs="vp9, opus"' }) : null,
       el('source', { src: `/media/${v.fichier}.mp4`, type: 'video/mp4' }),
       el('track', { kind: 'captions', src: `/media/${v.fichier}.vtt`, srclang: 'fr', label: 'Français', default: true }));
     playerBox.replaceChildren(el('div', { class: 'video-wrap' }, video));
+    video.querySelector('source:last-of-type').addEventListener('error', () => {
+      playerBox.replaceChildren(el('div', { class: 'video-missing' }, el('div', {},
+        el('p', {}, el('strong', {}, 'Votre navigateur n’a pas pu lire cette vidéo.')),
+        el('p', { class: 'small' }, 'Rechargez la page (Ctrl+F5) ou essayez un autre navigateur. Vous pouvez aussi ',
+          el('a', { href: `/media/${v.fichier}.mp4`, download: '' }, 'télécharger la vidéo'), '.'))));
+    });
     tracker = trackVideo(video, s.id, current, v.duree, state.me.progression[`video:${s.id}:${current}`]);
     tracker.onComplete = () => { state.me.progression[`video:${s.id}:${current}`] = { status: 'termine' }; drawTabs(); updateDone(); say('Vidéo terminée'); };
   }

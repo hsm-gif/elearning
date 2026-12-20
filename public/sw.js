@@ -1,6 +1,6 @@
 // Service worker : met en cache l'interface pour un chargement rapide et un affichage hors ligne.
 // Les données (API) et les vidéos passent toujours par le réseau.
-const CACHE = 'formation-eriparto-v1';
+const CACHE = 'formation-eriparto-v2';
 const SHELL = ['/', '/index.html', '/styles.css', '/app.js', '/manifest.webmanifest', '/assets/img/logo_saieg_web.png', '/assets/img/icon-192.png',
   '/assets/fonts/Sora-Regular.ttf', '/assets/fonts/Sora-Bold.ttf', '/assets/fonts/DMSans-Regular.ttf', '/assets/fonts/DMSans-Bold.ttf'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });

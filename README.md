@@ -10,7 +10,7 @@ Prérequis : **Node.js 22.13 ou plus récent** (aucune autre installation, aucun
 npm start        # ou : node server.js
 ```
 
-Les 23 vidéos et leurs sous-titres sont fournis dans `media/` (environ 165 Mo). Pour les remplacer par une nouvelle version : `./scripts/copier-videos.sh /chemin/vers/videos`.
+Les 23 vidéos et leurs sous-titres sont fournis dans `media/`, en MP4 et en WebM (environ 385 Mo en tout) : le navigateur choisit le format qu’il sait lire. Pour les remplacer par une nouvelle version : `./scripts/copier-videos.sh /chemin/vers/videos`, puis `./scripts/convertir-webm.sh`.
 
 Ouvrez http://localhost:8080. Au premier lancement, un compte formateur est créé et ses identifiants sont affichés dans la console et écrits dans `data/compte-formateur.txt` (ou utilisez `ADMIN_EMAIL` et `ADMIN_PASSWORD`).
 

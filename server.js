@@ -456,7 +456,7 @@ route('GET', '/api/moi', (req) => {
   if (u.role === 'apprenant') {
     const p = CONTENT.pById.get(u.parcours);
     out.parcours = p;
-    out.videos = Object.fromEntries(Object.entries(CONTENT.videos).map(([k, v]) => [k, { ...v, disponible: fs.existsSync(path.join(CONFIG.mediaDir, v.fichier + '.mp4')) }]));
+    out.videos = Object.fromEntries(Object.entries(CONTENT.videos).map(([k, v]) => [k, { ...v, disponible: fs.existsSync(path.join(CONFIG.mediaDir, v.fichier + '.mp4')), webm: fs.existsSync(path.join(CONFIG.mediaDir, v.fichier + '.webm')) }]));
     out.progression = getProgress(u.id);
     out.resume = learnerSummary(u);
     out.satisfactionItems = CONTENT.satisfaction;
@@ -860,7 +860,7 @@ function srtToVtt(srt) {
 }
 function serveMedia(req, res, name) {
   requireUser(req);
-  const m = /^([A-Za-z0-9_-]+)\.(mp4|vtt)$/.exec(name);
+  const m = /^([A-Za-z0-9_-]+)\.(mp4|webm|vtt)$/.exec(name);
   if (!m) throw new HttpError(404, 'Introuvable');
   const known = Object.values(CONTENT.videos).some((v) => v.fichier === m[1]);
   if (!known) throw new HttpError(404, 'Introuvable');
@@ -874,11 +874,11 @@ function serveMedia(req, res, name) {
     send(res, 200, body, { 'Content-Type': 'text/vtt; charset=utf-8', 'Cache-Control': 'private, max-age=3600' });
     return;
   }
-  const file = path.join(CONFIG.mediaDir, m[1] + '.mp4');
+  const file = path.join(CONFIG.mediaDir, m[1] + '.' + m[2]);
   let stat;
   try { stat = fs.statSync(file); } catch { throw new HttpError(404, 'Vidéo non installée sur ce serveur'); }
   const range = req.headers.range;
-  const base = { ...SECURITY_HEADERS, 'Content-Type': 'video/mp4', 'Accept-Ranges': 'bytes', 'Cache-Control': 'private, max-age=86400' };
+  const base = { ...SECURITY_HEADERS, 'Content-Type': m[2] === 'webm' ? 'video/webm' : 'video/mp4', 'Accept-Ranges': 'bytes', 'Cache-Control': 'private, max-age=86400' };
   if (range) {
     const r = /bytes=(\d*)-(\d*)/.exec(range);
     let start = r && r[1] ? Number(r[1]) : 0;
