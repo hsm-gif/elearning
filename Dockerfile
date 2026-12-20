@@ -5,7 +5,8 @@ COPY package.json server.js ./
 COPY content ./content
 COPY public ./public
 COPY scripts ./scripts
-RUN mkdir -p /app/data /app/media && chown -R node:node /app
+COPY media ./media
+RUN mkdir -p /app/data && chown -R node:node /app
 USER node
 EXPOSE 8080
 HEALTHCHECK --interval=30s --timeout=5s CMD wget -qO- http://127.0.0.1:8080/api/sante || exit 1
