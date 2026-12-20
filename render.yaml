@@ -1,0 +1,25 @@
+# Déploiement Render en un clic : https://render.com/deploy?repo=https://github.com/hsm-gif/elearning
+services:
+  - type: web
+    name: formation-eriparto
+    runtime: node
+    plan: free            # offre gratuite : données effacées à chaque redémarrage (voir README)
+    region: frankfurt
+    branch: main
+    buildCommand: node --version
+    startCommand: npm start
+    healthCheckPath: /api/sante
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: COOKIE_SECURE
+        value: "1"
+      - key: ADMIN_EMAIL
+        value: formateur@formation.local
+      - key: ADMIN_NAME
+        value: Formateur SAIEG
+      - key: ADMIN_PASSWORD
+        generateValue: true   # mot de passe aléatoire, visible dans Render › Environment
+      - key: TEST_ENV_URL
+        sync: false           # adresse de l'environnement de test eRiparto, à saisir dans Render
